@@ -7,9 +7,12 @@ import { resolve } from "node:path";
 // Match the public information routes used by Vercel during local previews too.
 function informationPages() {
   const configure = (server) => {
-    server.middlewares.use((request, _response, next) => {
+    server.middlewares.use((request, response, next) => {
       const url = new URL(request.url, "http://localhost");
-      if (/^\/(support|privacy)\/?$/.test(url.pathname)) {
+      if (/^\/download(?:\/index\.html|\/)?$/.test(url.pathname)) {
+        response.setHeader("Cache-Control", "no-store");
+        request.url = `/download/index.html${url.search}`;
+      } else if (/^\/(support|privacy)\/?$/.test(url.pathname)) {
         request.url = `${url.pathname.replace(/\/$/, "")}/index.html${url.search}`;
       }
       next();
@@ -64,6 +67,7 @@ export default defineConfig({
           "brand/pad-ratnakar.png",
           "data/layout/*.json",
         ],
+        globIgnores: ["download/**"],
         // SPA navigation fallback: serve index.html for any
         // non-asset navigation request so /pad/N and /shodash/N
         // work when offline (or on first install before Vercel
@@ -80,6 +84,7 @@ export default defineConfig({
           /^\/audio\//,
           /^\/android(?:\/|$)/,
           /^\/ios(?:\/|$)/,
+          /^\/download(?:\/|$)/,
           /^\/support(?:\/|$)/,
           /^\/privacy(?:\/|$)/,
           /^\/downloads\//,

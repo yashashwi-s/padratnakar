@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="Download Pad Ratnakar for Apple or Android."
+    />
+    <title>Download Pad Ratnakar</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #fff;
+        color: #000;
+        font:
+          1rem/1.6 system-ui,
+          sans-serif;
+      }
+      main {
+        width: min(100%, 26rem);
+        margin: 10vh auto;
+        padding: 2rem 1.5rem;
+        text-align: center;
+      }
+      main > img {
+        display: block;
+        width: 13rem;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto 2rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+        line-height: 1.3;
+        margin: 0 0 1rem;
+      }
+      p {
+        margin: 0 0 1.5rem;
+      }
+      a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+        color: #000;
+        border: 1px solid transparent;
+        border-radius: 0.75rem;
+        padding: 1rem;
+        margin: 0.75rem 0;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      #apple {
+        background: #f2f2f2;
+      }
+      #android {
+        background: #e9f5e6;
+      }
+      .platform {
+        width: 1.5rem;
+        height: 1.5rem;
+        flex: none;
+      }
+      a:focus-visible {
+        outline: 3px solid #000;
+        outline-offset: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img
+        src="/brand/pad-ratnakar.png"
+        alt="पद रत्नाकर"
+        width="512"
+        height="512"
+      />
+      <h1>Download Pad Ratnakar</h1>
+      <p>If the store doesn’t open, choose your phone.</p>
+      <a id="apple" href="https://apps.apple.com/app/pad-ratnakar/id6822623828">
+        <img
+          class="platform"
+          src="/download/apple.svg"
+          alt=""
+          aria-hidden="true"
+          width="24"
+          height="24"
+        />
+        <span>Apple — App Store</span>
+      </a>
+      <a
+        id="android"
+        href="https://play.google.com/store/apps/details?id=org.padratnakar.reader"
+      >
+        <img
+          class="platform"
+          src="/download/android.svg"
+          alt=""
+          aria-hidden="true"
+          width="24"
+          height="24"
+        />
+        <span>Android — Google Play</span>
+      </a>
+    </main>
+    <script>
+      (() => {
+        const userAgent = navigator.userAgent || "";
+        const android = /Android/i.test(userAgent);
+        const apple =
+          /iPhone|iPad|iPod/i.test(userAgent) ||
+          (/Macintosh/i.test(userAgent) && navigator.maxTouchPoints > 1);
+        let destination;
+        if (android) {
+          const intent =
+            "intent://details?id=org.padratnakar.reader#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=";
+          const playStore = document.getElementById("android").href;
+          // A tap can open Play even when the browser blocks automatic app launches.
+          document.getElementById("android").href =
+            intent + encodeURIComponent(playStore) + ";end";
+          const fallback = new URL("/download?manual=1", location.href).href;
+          destination = intent + encodeURIComponent(fallback) + ";end";
+        } else if (apple) {
+          destination =
+            "itms-apps://apps.apple.com/app/pad-ratnakar/id6822623828";
+        }
+        // The fallback must stay put instead of repeatedly trying to launch the store.
+        if (!destination || new URL(location.href).searchParams.has("manual"))
+          return;
+        try {
+          location.assign(destination);
+        } catch {
+          // Both ordinary store links remain available if app launching is blocked.
+        }
+      })();
+    </script>
+  </body>
+</html>

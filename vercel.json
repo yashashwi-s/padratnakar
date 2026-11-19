@@ -1,6 +1,15 @@
 {
   "headers": [
     {
+      "source": "/download/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
       "source": "/audio/(.*)",
       "headers": [
         {
@@ -32,6 +41,10 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/download",
+      "destination": "/download/index.html"
+    },
     {
       "source": "/support",
       "destination": "/support/index.html"
@@ -90,6 +103,11 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/download/",
+      "destination": "/download",
+      "permanent": false
+    },
     {
       "source": "/ios",
       "destination": "https://apps.apple.com/app/pad-ratnakar/id6822623828",
