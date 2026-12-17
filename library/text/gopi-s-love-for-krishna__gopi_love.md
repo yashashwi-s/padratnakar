@@ -4,8 +4,8 @@
 - **Original PDF asset:** [gopi-s-love-for-krishna__Gopi_Love.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/gopi-s-love-for-krishna__Gopi_Love.pdf)
 - **Decision:** `KEEP`
 - **Pages:** 61
-- **Conversion method:** Chanakya-to-Unicode (span-level font-aware via padratnakar convert_json.cjs)
-- **Note:** Mixed Latin/English font spans preserved verbatim without Chanakya decoding.
+- **Conversion method:** Chanakya + Shree-Dev/AkrutiDev span-level decoder with visual-coordinate reading order (rotation-normalized, column-aware)
+- **Note:** Embedded Latin/English font spans preserved verbatim without legacy Hindi decoding.
 
 ---
 
@@ -18,34 +18,22 @@
 ## Page 2
 
 1
-847
-II Shri Hari II
+II Shri Hari II 847
 Gopis’ Love for Sri Krsna
 tvameva mata ca pita tvameva
 tvameva bandhusca sakha tvameva
 tvameva vidya dravinam tvameva
 tvameva sarvarh mama devadeva
 त्वमेव माता च पिता त्वमेव
-त्वमेव
-बन्धुश्च
-सखा
-त्वमेव।
-तमेव
-विद्या
-द्रविणं
-त्वेव
-त्वमेव
-सर्व
-मम
-देव
-देव॥
+त्वमेव बन्धुश्च सखा त्वमेव।
+तमेव विद्या द्रविणं त्वेव
+त्वमेव सर्व मम देव देव॥
 Gita Press, Gorakhpur
 
 <!-- Page 3 -->
 ## Page 3
 
-2
-Gopis’ Love for Sri Krsna
+2 Gopis’ Love for Sri Krsna
 Publisher’s Note
 The subject of the Love of Gopis for Sri Krsna as
 described in the Bhagavata (भागवत) and other Puranas (पुराण),
@@ -107,8 +95,7 @@ like myself to attempt to write anything on the Love of the
 <!-- Page 5 -->
 ## Page 5
 
-4
-Gopis’ Love for Sri Krsna
+4 Gopis’ Love for Sri Krsna
 Gopis. The truth about that Love may be known to a certain
 extent only by such lovers and devotees of the Lord to whom
 it may be revealed in all kindness by the Blissful Aspect of
@@ -146,8 +133,7 @@ feet of any of the blessed inhabitants of Vraja.”*
 <!-- Page 6 -->
 ## Page 6
 
-Spiritual Greatness of the Gopis
-5
+Spiritual Greatness of the Gopis 5
 How great were the inhabitants of Vraja the dust of whose
 feet was sought by Brahma himself ! Kicking aside liberation,
 they have gone far beyond that state in spiritual realization. Even
@@ -169,16 +155,12 @@ beings, gods, demons, Gandharvas (demi-gods) and men
 alike perpetually bound by the fetters of Karma (कर्म), He allows
 अहो भाग्यमहो भाग्यं नन्दगोपव्रजौकसाम्।
 यन्मित्रं परमानन्दं पूर्ण ब्रह्मं सनातनम्॥
-तद्भूरिभाग्यमिह
-जन्म
-किमप्यटव्यां
+तद्भूरिभाग्यमिह जन्म किमप्यटव्यां
 यद्गोकुलेऽपि कतमाङ्घ्रिरजोऽभिषेकम।
 यज्जीवितं तु निखिलं भगवान्मुकुद-
-स्त्वद्यापि
-यत्पदरजः
-श्रुतिमृग्यमेव॥
+स्त्वद्यापि यत्पदरजः श्रुतिमृग्यमेव॥
 (Srimad Bhagavata X. xiv. 30, 32, 34)
-*न पारयेज्हं निरवद्यसंयुजां
+* न पारयेज्हं निरवद्यसंयुजां
 स्वधाधुकृत्यं विबुधायुषापि वः।
 या माभजन् दुर्जरगेहश्रृंखलाः
 संवृश्च्य तद्व प्रतियातु साधुना॥
@@ -187,8 +169,7 @@ alike perpetually bound by the fetters of Karma (कर्म), He allows
 <!-- Page 7 -->
 ## Page 7
 
-6
-Gopis’ Love for Sri Krsna
+6 Gopis’ Love for Sri Krsna
 Himself to be tied to the husking-stand by the milk-maid
 Yasoda. The Lord of Maya (माया), Hari, who makes the entire
 creation dance to the tune of His Maya loses the game in
@@ -216,7 +197,7 @@ whose grace even great gods like Indra, Brahma and Siva
 find it difficult to obtain, that Supreme Brahma is rolling
 in dust seeking to obtain a seat in your arms.”*
 God, the embodiment of Supreme Knowledge and
-*किं बू्रमस्त्वां यशोदे कति कति सुकृतक्षेत्रवृन्दानि पूर्वं
+* किं बू्रमस्त्वां यशोदे कति कति सुकृतक्षेत्रवृन्दानि पूर्वं
 मत्वा कीदृग्विधानैः कति कति सुकृतान्यर्जितानि त्वयैव।
 नो शक्रो न स्वयम्भूर्न च मदनिरपुर्यस्य लेभे प्रसादं
 तत्पूर्णं ब्रह्म भूमौ विलुठति विलपत् क्रोडमारोडुकामम्॥
@@ -224,8 +205,7 @@ God, the embodiment of Supreme Knowledge and
 <!-- Page 8 -->
 ## Page 8
 
-Spiritual Greatness of the Gopis
-7
+Spiritual Greatness of the Gopis 7
 Bliss, Who makes the whole creation dance like a puppet
 tied to the strings of His Maya, Himself dances in
 thecourtyards of the Gopis enchanted by their Love. Who
@@ -258,24 +238,14 @@ supreme lovers, the cowherd-maids of Vrindavana.”2
 जाहि अनादि अखंड अछेद अभेद सुवेद बतावैं।।
 नारद से सुक व्यास रटैं पचि हारे तऊ पुनि पार न पावैं।
 ताहि अहीर की छोहरियाँ छछिया भर छाछ पै नाच नचावैं।।
-२. नेमं
-विरिञ्चो
-न
-भवो
-न
-श्रीरप्यङ्गसंश्रया।
-प्रसादं
-लेभिरे
-गोपी
-यत्तत्प्राप
-विमुक्तिदात्॥
+२. नेमं विरिञ्चो न भवो न श्रीरप्यङ्गसंश्रया।
+प्रसादं लेभिरे गोपी यत्तत्प्राप विमुक्तिदात्॥
 (Srimad Bhagavat X, ix.20)
 
 <!-- Page 9 -->
 ## Page 9
 
-8
-Gopis’ Love for Sri Krsna
+8 Gopis’ Love for Sri Krsna
 Similarly says Sri Uddhava (उद्धव), foremost among men
 of wisdom:-
 "The rarest boon (of Love) that fell to the lot of the damsels
@@ -299,7 +269,7 @@ success, whom Sri Siva is constantly
 engaged in studying and whom Sesa
 himself is trying hard to fathom but
 in vain;
-*नायंश्रियोऽङ्ग उनितान्तरतेः प्रसादः
+* नायंश्रियोऽङ्ग उनितान्तरतेः प्रसादः
 स्वर्योषितान नलिनगन्धरुचां कुत्तोऽन्याः।
 रासोत्सवेऽस्य भुजदण्डगृहीतकण्ठ-
 लब्धाशिषां युद्गाद्व्रजवल्लवीनाम्॥
@@ -308,8 +278,7 @@ in vain;
 <!-- Page 10 -->
 ## Page 10
 
-Spiritual Greatness of the Gopis
-9
+Spiritual Greatness of the Gopis 9
 Who eludes the gaze even of ladies
 belonging to the Kinnara(किन्नर),
 Gandharva(गंधर्व) and Naga (नाग) classes
@@ -345,8 +314,7 @@ assimilated the lofty sentiment of the Gopis, the Lord said—
 <!-- Page 11 -->
 ## Page 11
 
-10
-Gopis’ Love for Sri Krsna
+10 Gopis’ Love for Sri Krsna
 “O Uddhava, neither Brahma, nor Siva, nor Sankarsana
 (Balarama), nor again Laksmi, nay, not even My own soul is so
 dear to Me as are devotees like you.”*
@@ -367,7 +335,7 @@ what I have been able to gather from various sources through
 the grace of God. Those blessed and revered souls who are
 steeped in this Love will kindly excuse this guilt and
 impudence of mine.
-*न तथा मे प्रियतम आत्मयोनिर्न शंङ्करः।
+* न तथा मे प्रियतम आत्मयोनिर्न शंङ्करः।
 न च संकर्षणाो न श्रीर्नैवात्मा च यथा भवान्॥
 
 <!-- Page 12 -->
@@ -410,8 +378,7 @@ in the heart and knows no ebb
 <!-- Page 13 -->
 ## Page 13
 
-12
-Gopis’ Love for Sri Krsna
+12 Gopis’ Love for Sri Krsna
 should be given the name of Love.”
 Again, it is said—
 “An attraction between lovers which knows no extinction
@@ -438,25 +405,15 @@ Very subtle, very soft, very slender, very
 remote, Love is the hardest of all,
 constant, unvaried in sweetness,
 brimful.
-१.
-छिनहिं चढ़े छिन उतरै, सो तो प्रेम न होय।
+१. छिनहिं चढ़े छिन उतरै, सो तो प्रेम न होय।
 अघट प्रेम पिंजर बसै, प्रेम कहावै सोय॥
-२.
-सर्वथा
-ध्वंसरहितं
-सत्यपि
-ध्वंसकारणे।
-यद्भावबन्धनं
-यूनोः
-स
-प्रेमा
-परिकीर्तित॥
+२. सर्वथा ध्वंसरहितं सत्यपि ध्वंसकारणे।
+यद्भावबन्धनं यूनोः स प्रेमा परिकीर्तित॥
 
 <!-- Page 14 -->
 ## Page 14
 
-What is Love?
-13
+What is Love? 13
 All-sweetness, spontaneous, disinterested,
 unwavering, sublime, unvaried in
 sweetness, constantly growing, such
@@ -484,24 +441,17 @@ There remains no distinction between the lover and the
 beloved in this state. For, as the poet says—
 “Love is the essence of God, and
 God is the embodiment of Love. Though
-one
-in
-essence,
-they
-appear
+one in essence, they appear
 as two, like the sun and the sunshine.”2
-१.
-प्रेम सदा बढियो करे, ज्यों ससि कला सुबेष।
+१. प्रेम सदा बढियो करे, ज्यों ससि कला सुबेष।
 पै पूनो या में नहीं, बातें कबहुँ न सेष॥
-२.
-प्रेम हरी को रूप है, त्यों हरि प्रेम सरूप।
+२. प्रेम हरी को रूप है, त्यों हरि प्रेम सरूप।
 एक होई द्वै में लसै, ज्यों सूरज अरु धूप॥
 
 <!-- Page 15 -->
 ## Page 15
 
-14
-Gopis’ Love for Sri Krsna
+14 Gopis’ Love for Sri Krsna
 It will not be out of place to reproduce below the
 utterances of some Hindi poets regarding the condition of
 the Gopi’s who had attained this highest stage of Love.
@@ -535,8 +485,7 @@ themselves in the nectarean beauty.
 <!-- Page 16 -->
 ## Page 16
 
-What is Love?
-15
+What is Love? 15
 So did the mind lose itself in the smile,
 in the dance, in the furtive glance, in the
 mirth, in the symmetry of Form and in
@@ -574,8 +523,7 @@ words.
 <!-- Page 17 -->
 ## Page 17
 
-16
-Gopis’ Love for Sri Krsna
+16 Gopis’ Love for Sri Krsna
 The sky, water, earth, animate and
 inanimate creation, all that is
 perceived is nothing but Syama.
@@ -612,8 +560,7 @@ which they remained engaged all the twenty-four hours—
 <!-- Page 18 -->
 ## Page 18
 
-What is Love?
-17
+What is Love? 17
 “Sister, here is a puzzle for me. The blessed Nanda has got a
 fair complexion, Queen Yasoda is fair, even Balarama is fair-
 complexioned; while all members of the family are fair, is it
@@ -639,8 +586,7 @@ we proceed to the next stage of our discussion.
 <!-- Page 19 -->
 ## Page 19
 
-18
-Gopis’ Love for Sri Krsna
+18 Gopis’ Love for Sri Krsna
 The Nature of Gopis’ Love
 In the Love of the Gopis there is no absence of passion;
 of course, that passion has withdrawn itself from all other
@@ -667,14 +613,13 @@ Knowledge and Bliss? Does God derive His happiness only
 through the Gopis? Is not God Himself the source and
 fountain of all happiness?’ No doubt He is. And Sri Radha is
 nothing else than the embodiment of the Bliss Aspect
-*निजाङ्गमणि या गोप्यो ममेति समुपासते।
+* निजाङ्गमणि या गोप्यो ममेति समुपासते।
 ताभ्यः परं न मे पार्थ निगूढप्रेमभाजनम् ॥
 
 <!-- Page 20 -->
 ## Page 20
 
-The Nature of Gopis’ Love
-19
+The Nature of Gopis’ Love 19
 (ह्लादिनीशक्ति) of the All-powerful God, Who through the music
 of His flute draws that Aspect of His own, separated for sport,
 towards Himself. This aspect (Bliss) of God attended by Her
@@ -710,8 +655,7 @@ supernatural. Bringing out this difference between Kama
 <!-- Page 21 -->
 ## Page 21
 
-20
-Gopis’ Love for Sri Krsna
+20 Gopis’ Love for Sri Krsna
 “The object of Kama is enjoyment through
 gratification of the senses, while Prema has the pleasure of
 Sri Krsna for its object. Social conventions, scriptural
@@ -748,8 +692,7 @@ is complete renunciation of the world and complete
 <!-- Page 22 -->
 ## Page 22
 
-The Nature of Gopis’ Love
-21
+The Nature of Gopis’ Love 21
 forgetfulness of self.
 True love itself kills the lustful propensity. Although the
 devotee who has realized this Love would look upon his
@@ -785,8 +728,7 @@ Love for the happiness of Sri Krsna.”
 <!-- Page 23 -->
 ## Page 23
 
-22
-Gopis’ Love for Sri Krsna
+22 Gopis’ Love for Sri Krsna
 One who entertains pure love for Sri Krsna for the sake
 of His happiness, regarding his body, mind, wealth, beauty,
 youth and all that is enjoyable in this world and the next
@@ -823,8 +765,7 @@ Lord. In these sentiments there is no place for prayer, no
 <!-- Page 24 -->
 ## Page 24
 
-The Nature of Gopis’ Love
-23
+The Nature of Gopis’ Love 23
 expectation of return. How can there be any prayer before
 one who is dearest and nearest to us? All that belongs to
 Him is our own. Even among these, the sentiment of wifely
@@ -860,8 +801,7 @@ a devoted wife surrenders her all—her personal and family
 <!-- Page 25 -->
 ## Page 25
 
-24
-Gopis’ Love for Sri Krsna
+24 Gopis’ Love for Sri Krsna
 names, her wealth, her life, nay, her very faith to her
 husband, and does everything for the sake of the husband,
 there are three points of exceptional merit in the love of a
@@ -896,8 +836,7 @@ feel great agony on their failure to see Him even for a
 <!-- Page 26 -->
 ## Page 26
 
-The Nature of Gopis’ Love
-25
+The Nature of Gopis’ Love 25
 moment, and to have surrendered themselves completely to the
 Lord without the least grudge — these were the natural
 characteristics of the Gopis. In comparison with the service of
@@ -930,8 +869,7 @@ footsteps of such devotees.”2
 <!-- Page 27 -->
 ## Page 27
 
-26
-Gopis’ Love for Sri Krsna
+26 Gopis’ Love for Sri Krsna
 That is the reason why the author of the Gita-
 Govinda (गीत-गोविन्द) made the Lord appear as yearning for
 Sri Radha’s sacred feet and utter the words “Give Me the
@@ -967,8 +905,7 @@ completely under the influence of worldly enjoyments are
 <!-- Page 28 -->
 ## Page 28
 
-The Nature of Gopis’ Love
-27
+The Nature of Gopis’ Love 27
 unable to grasp the true significance of the lofty sentiments of
 the Gopis, and smell carnality in their love due to their own
 sensuality. In reality the love of the Gopis reached the highest
@@ -1005,8 +942,7 @@ of the heart known by the name of lust.”*
 <!-- Page 29 -->
 ## Page 29
 
-28
-Gopis’ Love for Sri Krsna
+28 Gopis’ Love for Sri Krsna
 The sport of which the mere story when read or heard
 with reverence and with an understanding mind kills the
 sexual impulse and bestows the gift of transcendent devotion
@@ -1043,8 +979,7 @@ equally in all beings, is blessed with supreme devotion to
 <!-- Page 30 -->
 ## Page 30
 
-The Nature of Gopis’ Love
-29
+The Nature of Gopis’ Love 29
 Me. Through that devotion he knows the reality about
 Me, as to who and what I am in essence. Having known
 the truth about Me through that transcendent devotion
@@ -1080,8 +1015,7 @@ and home, but even for heavenly bliss and final beatitude;
 <!-- Page 31 -->
 ## Page 31
 
-30
-Gopis’ Love for Sri Krsna
+30 Gopis’ Love for Sri Krsna
 fixing the mind in Sri Krsna’s Form and restraining it from
 running after worldly objects, and pining for union with
 Sri Krsna, knowing Him to be an incarnation of Brahma—
@@ -1117,8 +1051,7 @@ Vedanta, dancing in the courtyard of
 <!-- Page 32 -->
 ## Page 32
 
-The Nature of Gopis’ Love
-31
+The Nature of Gopis’ Love 31
 Nanda besmeared all over with dust
 raised by the hoofs of cows.”*
 “The Jnani, having established his
@@ -1143,15 +1076,12 @@ of the loving devotee, which is so
 difficult to attain.”
 * * *
 * श्रृणु सखि कौतुकमेकं नन्दनिकेताङ्गने मया दृष्टतम्।
-गोधूलिधूसराङ्गो
-नृत्यति
-वेदान्तसिद्धान्तः॥
+गोधूलिधूसराङ्गो नृत्यति वेदान्तसिद्धान्तः॥
 
 <!-- Page 33 -->
 ## Page 33
 
-32
-Gopis’ Love for Sri Krsna
+32 Gopis’ Love for Sri Krsna
 The Charm of Sri Krsna’s Beauty
 Who can properly describe the transcendent charm of
 Sri Krsna’s Beauty? On whomsoever He cast even a single
@@ -1184,8 +1114,7 @@ unearthly beauty. He says—
 <!-- Page 34 -->
 ## Page 34
 
-The Charm of Sri Krsna’s Beauty
-33
+The Charm of Sri Krsna’s Beauty 33
 “Respected and adored by the follow-
 ers of the path of Adwaita and having
 obtained passport to ascend the throne
@@ -1220,8 +1149,7 @@ the moon) offers itself to the moon.
 <!-- Page 35 -->
 ## Page 35
 
-34
-Gopis’ Love for Sri Krsna
+34 Gopis’ Love for Sri Krsna
 I offer life itself to the sweet smile
 and beautiful teeth of the darling,
 to His slanting glances and the
@@ -1257,8 +1185,7 @@ the shape of His oblique glances,
 <!-- Page 36 -->
 ## Page 36
 
-The Charm of Sri Krsna’s Beauty
-35
+The Charm of Sri Krsna’s Beauty 35
 Seeing me wounded, cruel-hearted,
 He merrily smiles.
 Says Lalitakisori, He sprinkles salt
@@ -1290,8 +1217,7 @@ this suffering.
 <!-- Page 37 -->
 ## Page 37
 
-36
-Gopis’ Love for Sri Krsna
+36 Gopis’ Love for Sri Krsna
 The Blessed Flute of the Lord
 and His Rasa-Dance
 Equally fascinating is the magic flute of the Lord. When it
@@ -1324,8 +1250,7 @@ hearing the sweet music,
 <!-- Page 38 -->
 ## Page 38
 
-The Blessed Flute of the Lord and His Rasa-Dance
-37
+The Blessed Flute of the Lord and His Rasa-Dance 37
 If you want to save the family
 honour, put finger into both your
 ears.”*
@@ -1364,8 +1289,7 @@ and at once removing the veil of their separate
 <!-- Page 39 -->
 ## Page 39
 
-38
-Gopis’ Love for Sri Krsna
+38 Gopis’ Love for Sri Krsna
 individuality as Jivas, and shaking off the cloak of Maya,
 they came face to face with the Lord, the innermost soul of all
 that exists, in their naked purity.
@@ -1403,8 +1327,7 @@ ears shook and moved.”*
 <!-- Page 40 -->
 ## Page 40
 
-The Blessed Flute of the Lord and His Rasa-Dance
-39
+The Blessed Flute of the Lord and His Rasa-Dance 39
 On their love being excited, why did the Gopis make for
 Sri Krsna instead of approaching their respective husbands?
 There was reason for this. This love of theirs was not sexual
@@ -1442,8 +1365,7 @@ of the sound. This Flute of Syama (Krsna) sounds
 <!-- Page 41 -->
 ## Page 41
 
-40
-Gopis’ Love for Sri Krsna
+40 Gopis’ Love for Sri Krsna
 even now, and devotees in the path of Love hear the music
 even today.
 The Poet-saint Sri Nandadasa (नन्ददास) says: —
@@ -1474,16 +1396,13 @@ smiled; they did not give any reply. The Lord again said—
 नाद अमृत को पंथ रँगीलो सुच्छम भारी।
 तेहि मग ब्रजतिय चलैं आन कोउ नहिं अधिकारी॥
 २. स्वागतं वो महाभागा; प्रियं किं करवाणि वः।
-ब्रजस्यानामयं
-कच्चिद्
-ब्रूतागमनकारणम्॥
+ब्रजस्यानामयं कच्चिद् ब्रूतागमनकारणम्॥
 (Srimad Bhagavata X. xxix. 18)
 
 <!-- Page 42 -->
 ## Page 42
 
-The Blessed Flute of the Lord and His Rasa-Dance
-41
+The Blessed Flute of the Lord and His Rasa-Dance 41
 “Look here, lasses, the night is dreadful. Many ferocious
 animals roam about at this hour. Therefore, haste back to Vraja
 forthwith. It is not proper for women to tarry here for long.” l
@@ -1511,9 +1430,7 @@ illumined by the silvery beams of the queen of the Night
 and adorned by beautiful lilies and new leaves shaking
 by the mild, cool breeze coming from the Yamuna.
 Now, O virtuous ladies, tarry not, quickly return to
-१. रजन्येषा
-घोररूपा
-घोरसत्त्वनियेविता।
+१. रजन्येषा घोररूपा घोरसत्त्वनियेविता।
 प्रतियात व्रजं नेह स्थेयं स्त्रीभिः सुमध्यमः॥
 (Srimad Bhagavata X, xxix. 19)
 २. मातरः पितरः पुत्रा भ्रातरअ पतश्च वः।
@@ -1523,8 +1440,7 @@ Now, O virtuous ladies, tarry not, quickly return to
 <!-- Page 43 -->
 ## Page 43
 
-42
-Gopis’ Love for Sri Krsna
+42 Gopis’ Love for Sri Krsna
 Vraja and engage yourselves in the service of your
 respective husbands. Your children and the small calves
 may be crying for you; go, give the children suck and
@@ -1552,8 +1468,7 @@ has not fall who has not fallen from the path of virtue,
 even if he is ill-tempered unlucky, old, ignorant, poor
 or is suffering from some malady. It is in every sense
 १. दुष्टं वनं कुसुमितं राकेशकाररञ्जितम्।
-यमुनानिललीलैजतरुपल्लवशोभितम्
-॥
+यमुनानिललीलैजतरुपल्लवशोभितम् ॥
 तद्यात मा चिरं गोष्ठं शुश्रूषध्वं पतीन् सतीः।
 क्रन्दन्ति वत्सा बालाश्च तान् पाययत दुह्यत॥
 (Srimad Bhagavata X. xxix. 21-22)
@@ -1564,8 +1479,7 @@ or is suffering from some malady. It is in every sense
 <!-- Page 44 -->
 ## Page 44
 
-The Blessed Flute of the Lord and His Rasa-Dance
-43
+The Blessed Flute of the Lord and His Rasa-Dance 43
 despicable for a woman of noble birth to serve a
 paramour; such a conduct does not lead to heaven, on
 the contrary it leads to infamy. It is something extremely
@@ -1602,8 +1516,7 @@ still had attraction for their homes. The Gopis, however, had
 <!-- Page 45 -->
 ## Page 45
 
-44
-Gopis’ Love for Sri Krsna
+44 Gopis’ Love for Sri Krsna
 completely detached themselves from the world and were fully
 cognizant of the Lord’s greatness. They knew the Lord was
 the soul of the whole universe—their own soul, the soul of
@@ -1641,8 +1554,7 @@ Brahma, You have incarnated Yourself in the clan of
 <!-- Page 46 -->
 ## Page 46
 
-The Blessed Flute of the Lord and His Rasa-Dance
-45
+The Blessed Flute of the Lord and His Rasa-Dance 45
 Yadu for the protection of the world.”*
 Pray do not try to deceive us. You are the Paramatma
 Himself. Without Thee none can exist — neither husband nor
@@ -1681,8 +1593,7 @@ have easily stolen; the hands that were engaged in household
 <!-- Page 47 -->
 ## Page 47
 
-46
-Gopis’ Love for Sri Krsna
+46 Gopis’ Love for Sri Krsna
 work have now become useless for work, and our feet no longer
 feel disposed to take a single step aside from Your sacred
 feet. How shall we return home, and going there what shall
@@ -1698,11 +1609,7 @@ The Poet-saint Nandadasa says: —
 “From bower to bower they roamed
 about in quest of the merciful Lord,
 Failing to discover the Lord of the heart,
-the
-damsels
-of
-Vraja
-were
+the damsels of Vraja were
 sore distressed.
 Smitten by pangs of separation they all
 began to question the creepers
@@ -1724,8 +1631,7 @@ Ye are our friends; listen attentively:
 <!-- Page 48 -->
 ## Page 48
 
-The Blessed Flute of the Lord and His Rasa-Dance
-47
+The Blessed Flute of the Lord and His Rasa-Dance 47
 Did you perceive on this side our
 Darling, the uplifter of the
 Govardhana Hill, Who has stolen our
@@ -1762,8 +1668,7 @@ have seen Hari somewhere just now.
 <!-- Page 49 -->
 ## Page 49
 
-48
-Gopis’ Love for Sri Krsna
+48 Gopis’ Love for Sri Krsna
 O the delicious fragrance of the forest
 trees wafted by the mild breeze! It
 appears our dear Lord, Who is the
@@ -1772,20 +1677,12 @@ has cast His looks at them.
 O blooming Campaka, you possess a
 rare charm!
 Pray, let us know where is Hari
-Who
-sports
-in
-the
-bowers?
+Who sports in the bowers?
 O Kadamba, Nimba and mango trees,
 have you taken a vow of silence?
 If so, why?
 O exalted Banyan! pray furnish a
-clue
-to
-that
-handsome
-hero.
+clue to that handsome hero.
 O Asoka, remove our sorrow and
 tell us where is our dear Lord, the
 jewel among men.
@@ -1812,8 +1709,7 @@ Lord.
 <!-- Page 50 -->
 ## Page 50
 
-The Blessed Flute of the Lord and His Rasa-Dance
-49
+The Blessed Flute of the Lord and His Rasa-Dance 49
 O holy basil, blessed plant, dear
 always to Govinda’s feet,
 Why don’t you tell Nanda’s child
@@ -1837,7 +1733,7 @@ follows—
 “The Lord sought to enjoy Himself
 with the help of His Yogamaya.”2
 Then we find in the Bhagavata expressions like
-'आत्मारामोऽप्यरीरमत्’(though delighting in Self, He sported)
+'आत्मारामोऽप्यरीरमत्’ (though delighting in Self, He sported)
 'साक्षान्मन्मथमन्मथः’ (One who enamours Cupid himself), 'आप्तकाम’
 (who has obtained all his desires), 'पूर्णकाम’ (One who has
 all his desires fulfilled), 'योगेश्वरेश्वर’ (Lord of the Masters of
@@ -1852,8 +1748,7 @@ Yoga), which prove definitely that this sport of the Lord
 <!-- Page 51 -->
 ## Page 51
 
-50
-Gopis’ Love for Sri Krsna
+50 Gopis’ Love for Sri Krsna
 was supremely Divine, There was not the least trace of
 carnality in this sport. The word Bhagavan itself shows
 that the paramour-idea cannot be associated with the Lord,
@@ -1893,8 +1788,7 @@ subdued the terrible snake Kaliya and drank off the forest
 <!-- Page 52 -->
 ## Page 52
 
-The Blessed Flute of the Lord and His Rasa-Dance
-51
+The Blessed Flute of the Lord and His Rasa-Dance 51
 conflagration. At the same age He enacted the sport of stealing
 the robes of the cowherd-maids of Vraja (who sought Sri Krsna
 as their husband) in order to lift the veil of Maya that screened
@@ -1931,8 +1825,7 @@ saw Him as the supreme deity.
 <!-- Page 53 -->
 ## Page 53
 
-52
-Gopis’ Love for Sri Krsna
+52 Gopis’ Love for Sri Krsna
 It was a divine sport of Love between God Himself, Who
 is all-sufficient and all-powerful, who is the Lord of the
 masters of Yoga and possesses the six divine attributes, Who
@@ -1972,8 +1865,7 @@ strung to the highest pitch.
 <!-- Page 54 -->
 ## Page 54
 
-The Blessed Flute of the Lord and His Rasa-Dance
-53
+The Blessed Flute of the Lord and His Rasa-Dance 53
 Except in Vraja, it is nowhere
 revealed.” 1
 ‘Vraja’ here means the divine region of Goloka which is
@@ -2013,8 +1905,7 @@ Vrndavana itself are eternal and made of the purest
 <!-- Page 55 -->
 ## Page 55
 
-54
-Gopis’ Love for Sri Krsna
+54 Gopis’ Love for Sri Krsna
 elements of Consciousness and Bliss. Know this
 Vrndavana of Mine to be the very essence of Bliss.”*
 In the Rasollasa Tantra (रसोल्लास तंत्र), Sri Siva says to Devi
@@ -2095,8 +1986,7 @@ and adorned with divine virtues, offers himself as sacrifice at
 <!-- Page 57 -->
 ## Page 57
 
-56
-Gopis’ Love for Sri Krsna
+56 Gopis’ Love for Sri Krsna
 the altar of Love. A Hindi poet says:—
 “First he offers his head, then he enters;
 Such a noble Lover alone can enter this region.”1
@@ -2138,8 +2028,7 @@ through Love and attachment,
 <!-- Page 58 -->
 ## Page 58
 
-Privilege and Duty
-57
+Privilege and Duty 57
 Gets in Vraja the company of the
 Darling of the blessed Lord of Vraja.”1
 The poet says: —
@@ -2181,8 +2070,7 @@ whole frame.” 3
 <!-- Page 59 -->
 ## Page 59
 
-58
-Gopis’ Love for Sri Krsna
+58 Gopis’ Love for Sri Krsna
 That is why Sri Sukadeva warns all against this danger
 when he says: —
 “Sri Siva drank off the deadly poison, everyone
@@ -2223,8 +2111,7 @@ sweetness of God, he can attain that eternal and unlimited
 <!-- Page 60 -->
 ## Page 60
 
-Privilege and Duty
-59
+Privilege and Duty 59
 joy, the joy of Divine Love, in place of the transitory, illusive
 and trivial sense-enjoyment. When this faculty of joy
 possessed by man gets purified and elevated, it assumes its real
@@ -2252,11 +2139,7 @@ of their dear Syamasundara (Sri Krsna). Says Sri Lalita
 Kisori:—
 “Damn all other work if your hands are
 not kept busy in decorating the Divine
-Forms
-of
-Syama
-and
-Syam
+Forms of Syama and Syam
 (Radha-Krsna).
 If you have never had the good
 fortune of washing the sacred feet of
@@ -2267,8 +2150,7 @@ cold drinks.
 <!-- Page 61 -->
 ## Page 61
 
-60
-Gopis’ Love for Sri Krsna
+60 Gopis’ Love for Sri Krsna
 If you have never had the opportunity
 of rambling in the avenues and bowers
 of Vrndavana, Accursed be the joy of

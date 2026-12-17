@@ -4,15 +4,14 @@
 - **Original PDF asset:** [preeti-rasavatar-radha-baba-part-1__183.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/preeti-rasavatar-radha-baba-part-1__183.pdf)
 - **Decision:** `KEEP`
 - **Pages:** 1
-- **Conversion method:** Chanakya-to-Unicode (span-level font-aware via padratnakar convert_json.cjs)
+- **Conversion method:** Chanakya + Shree-Dev/AkrutiDev span-level decoder with visual-coordinate reading order (rotation-normalized, column-aware)
 
 ---
 
 <!-- Page 1 -->
 ## Page 1
 
-प्रीतिरसावतार महाभावनिमग्न श्रीराधा बाबा (प्रथम भाग)
-१८३
+प्रीतिरसावतार महाभावनिमग्न श्रीराधा बाबा (प्रथम भाग) १८३
 श्रीसेठजीसे स्पष्ट रूपसे कह नहीं सकता था। उस समय श्रीगोस्वामीजीके यहाँ
 श्रीमद्भागवत-सप्ताह चल रहा था। उसी श्रीमद्भागवत-सप्ताहको निमित्त बनाकर
 जानेकी बात टाल दी गयी।

@@ -4,7 +4,7 @@
 - **Original PDF asset:** [preeti-rasavatar-radha-baba-part-1__328-331.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/preeti-rasavatar-radha-baba-part-1__328-331.pdf)
 - **Decision:** `KEEP`
 - **Pages:** 4
-- **Conversion method:** Chanakya-to-Unicode (span-level font-aware via padratnakar convert_json.cjs)
+- **Conversion method:** Chanakya + Shree-Dev/AkrutiDev span-level decoder with visual-coordinate reading order (rotation-normalized, column-aware)
 - **Note:** Alankar ornamental divider spans normalized to `* * *`.
 
 ---
@@ -38,8 +38,7 @@
 <!-- Page 2 -->
 ## Page 2
 
-प्रीतिरसावतार महाभावनिमग्न श्रीराधा बाबा (प्रथम भाग)
-३२९
+प्रीतिरसावतार महाभावनिमग्न श्रीराधा बाबा (प्रथम भाग) ३२९
 चन्द्र-रश्मियोंके समान परमानन्द बरसाती हुई जीवको आप्यायित कर देती है।
 भावुक भक्तका अज्ञान दूर होता है और दिव्य विमर्श प्रकाशित होता है। इससे स्थूल
 और सूक्ष्म शरीरोंके तत्त्वोंका शोधन प्राथमिक चरणमें ही हो जाता है। इसका
@@ -96,8 +95,7 @@
 <!-- Page 4 -->
 ## Page 4
 
-प्रीतिरसावतार महाभावनिमग्न श्रीराधा बाबा (प्रथम भाग)
-३३१
+प्रीतिरसावतार महाभावनिमग्न श्रीराधा बाबा (प्रथम भाग) ३३१
 लुब्ध-अलिका मुग्ध विहरण प्रीतिमय संचार, प्रियतम,
 प्रणय-परिणत ललित प्रतिपद हृदयका संसार, प्रियतम।
 नित्य नूतन मदन केतन व्रज निकेतन सार, प्रियतम,

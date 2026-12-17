@@ -4,7 +4,7 @@
 - **Original PDF asset:** [goshala__Gwala_Gruh.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/goshala__Gwala_Gruh.pdf)
 - **Decision:** `KEEP`
 - **Pages:** 11
-- **Conversion method:** Direct text extraction (PyMuPDF, searchable English PDF)
+- **Conversion method:** Visual-coordinate PyMuPDF text extraction (rotation-normalized, column-aware)
 
 ---
 
@@ -12,9 +12,7 @@
 ## Page 1
 
 Staff Quarters (
-Staff Quarters (Gwala
-GwalaGruh
-Gruh)
+Staff Quarters (GwalaGwalaGruhGruh)
 Place: Shree Manorama Goloktirth, Nandgaon,
 Tehsil: Revdar, Dist: Sirohi, Rajasthan
 
@@ -67,8 +65,7 @@ Brief
 ## Page 6
 
 Front View of Residence
-View 1
-View 2
+View 1 View 2
 
 <!-- Page 7 -->
 ## Page 7

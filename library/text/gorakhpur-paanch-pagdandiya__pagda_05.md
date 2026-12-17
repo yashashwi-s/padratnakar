@@ -4,14 +4,13 @@
 - **Original PDF asset:** [gorakhpur-paanch-pagdandiya__PAGDA_05.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/gorakhpur-paanch-pagdandiya__PAGDA_05.pdf)
 - **Decision:** `KEEP`
 - **Pages:** 1
-- **Conversion method:** Chanakya-to-Unicode (span-level font-aware via padratnakar convert_json.cjs)
+- **Conversion method:** Chanakya + Shree-Dev/AkrutiDev span-level decoder with visual-coordinate reading order (rotation-normalized, column-aware)
 
 ---
 
 <!-- Page 1 -->
 ## Page 1
 
-पाँच पगडण्डियाँ
-५
+पाँच पगडण्डियाँ ५
 'पाँच पगडंडी’ के संबन्धमें पूज्य राधाबाबाके
 हस्तलिखित उद्गार

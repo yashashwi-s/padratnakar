@@ -4,15 +4,14 @@
 - **Original PDF asset:** [preeti-rasavatar-radha-baba-part-1__293.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/preeti-rasavatar-radha-baba-part-1__293.pdf)
 - **Decision:** `KEEP`
 - **Pages:** 1
-- **Conversion method:** Chanakya-to-Unicode (span-level font-aware via padratnakar convert_json.cjs)
+- **Conversion method:** Chanakya + Shree-Dev/AkrutiDev span-level decoder with visual-coordinate reading order (rotation-normalized, column-aware)
 
 ---
 
 <!-- Page 1 -->
 ## Page 1
 
-प्रीतिरसावतार महाभावनिमग्न श्रीराधा बाबा (प्रथम भाग)
-२९३
+प्रीतिरसावतार महाभावनिमग्न श्रीराधा बाबा (प्रथम भाग) २९३
 को तीर्थोंमें जानेकी क्या आवश्यकता है? आप लोग तो स्वयं तीर्थ हैं। आप
 लोग तीर्थोंमें जानेके लिये इनता कष्ट उठा रहे हैं, इतना समय लगा रहे हैं,
 इतना मेहनत कर रहे हैं; आपको इसकी आवश्यकता क्या है?

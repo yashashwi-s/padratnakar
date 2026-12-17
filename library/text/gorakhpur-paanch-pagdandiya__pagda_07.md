@@ -4,7 +4,7 @@
 - **Original PDF asset:** [gorakhpur-paanch-pagdandiya__PAGDA_07.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/gorakhpur-paanch-pagdandiya__PAGDA_07.pdf)
 - **Decision:** `KEEP`
 - **Pages:** 1
-- **Conversion method:** Chanakya-to-Unicode (span-level font-aware via padratnakar convert_json.cjs)
+- **Conversion method:** Chanakya + Shree-Dev/AkrutiDev span-level decoder with visual-coordinate reading order (rotation-normalized, column-aware)
 - **Note:** Alankar ornamental divider spans normalized to `* * *`.
 
 ---
@@ -12,8 +12,7 @@
 <!-- Page 1 -->
 ## Page 1
 
-पाँच पगडण्डियाँ
-७
+पाँच पगडण्डियाँ ७
 ॥ श्रीश्रीगुरवे नमः॥
 तुम तो मेरे स्वजन रहोगे!
 (हिन्दी अनुवाद)

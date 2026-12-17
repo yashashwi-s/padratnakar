@@ -4,8 +4,8 @@
 - **Original PDF asset:** [how-to-attain-eternal-happiness__How_to_attain_Eternal_Happiness_combine.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/how-to-attain-eternal-happiness__How_to_attain_Eternal_Happiness_combine.pdf)
 - **Decision:** `KEEP`
 - **Pages:** 171
-- **Conversion method:** Chanakya-to-Unicode (span-level font-aware via padratnakar convert_json.cjs)
-- **Note:** Mixed Latin/English font spans preserved verbatim without Chanakya decoding.
+- **Conversion method:** Chanakya + Shree-Dev/AkrutiDev span-level decoder with visual-coordinate reading order (rotation-normalized, column-aware)
+- **Note:** Embedded Latin/English font spans preserved verbatim without legacy Hindi decoding.
 
 ---
 
@@ -17,8 +17,7 @@
 <!-- Page 2 -->
 ## Page 2
 
-How toAttain Eternal Happiness
-2
+2 How toAttain Eternal Happiness
 
 <!-- Page 3 -->
 ## Page 3
@@ -36,8 +35,7 @@ Hanumanprasad Poddar
 <!-- Page 4 -->
 ## Page 4
 
-How toAttain Eternal Happiness
-4
+4 How toAttain Eternal Happiness
 Publisher's Note
 This is a valuable collection of a few articles written by
 Nityalilalina Poojya Sri Hanumanprasadji Poddar, the
@@ -71,204 +69,102 @@ writings immensely helpful and valuable.
 
 5
 Index
-Sr.
-Contents
-Page
-No.
-No.
-1.
-The summum bonum of human life ..................
-9
-2.
-Supreme consummation of human living .........
-13
-3.
-Your supreme goal ............................................
-15
-4.
-There exists nothing other than God .................
-20
-5.
-Wisdom lies in accepting the existence of God....
-22
-6.
-Keep yourself established in the spirit ..............
-24
-7.
-Worship the Lord according to your
-own conception .................................................
-27
-8.
-Supremacy of God-love ....................................
-32
-9.
-The intrinsic beauty of unalloyed love..............
-35
-10.
-Realize your true self and make human
-life fruitful .........................................................
-37
-11.
-Ultimate object of human endeavour is only
-to become happy ...............................................
-39
-12.
-Pathway to eternal happiness ............................
-41
-13.
-Who is really beautiful and charming? .............
-46
-14.
-Ideal life: a fount of happiness ..........................
-49
-15.
-You are, what you think ....................................
-52
-16.
-True purpose of your belongings ......................
-54
-17.
-Dispassion leads to happiness ...........................
-57
-18.
-Beatitude lies in self-abnegation .......................
-60
-19.
-Cultivate contentment: An effective source
-of supreme happiness ........................................
-63
-20.
-Avert your face from luxuries to secure
-real happiness ....................................................
-67
-21.
-Greed of wealth: A curse to human life ............
-69
-22.
-Cultivate genuine meekness:
-An abode of serenity .........................................
-71
+Sr. Contents Page
+No. No.
+1. The summum bonum of human life .................. 9
+2. Supreme consummation of human living ......... 13
+3. Your supreme goal ............................................ 15
+4. There exists nothing other than God ................. 20
+5. Wisdom lies in accepting the existence of God.... 22
+6. Keep yourself established in the spirit .............. 24
+7. Worship the Lord according to your
+own conception ................................................. 27
+8. Supremacy of God-love .................................... 32
+9. The intrinsic beauty of unalloyed love.............. 35
+10. Realize your true self and make human
+life fruitful ......................................................... 37
+11. Ultimate object of human endeavour is only
+to become happy ............................................... 39
+12. Pathway to eternal happiness ............................ 41
+13. Who is really beautiful and charming? ............. 46
+14. Ideal life: a fount of happiness .......................... 49
+15. You are, what you think .................................... 52
+16. True purpose of your belongings ...................... 54
+17. Dispassion leads to happiness ........................... 57
+18. Beatitude lies in self-abnegation ....................... 60
+19. Cultivate contentment: An effective source
+of supreme happiness ........................................ 63
+20. Avert your face from luxuries to secure
+real happiness .................................................... 67
+21. Greed of wealth: A curse to human life ............ 69
+22. Cultivate genuine meekness:
+An abode of serenity ......................................... 71
 
 <!-- Page 6 -->
 ## Page 6
 
-How toAttain Eternal Happiness
-6
-Sr.
-Contents
-Page
-No.
-No.
-23.
-Let your words be flowers not thorns ...............
-74
-24.
-To think of harming anyone is to
-harm ourselves ..................................................
-78
-25.
-Convert a foe into a friend by your goodwill....
-80
-26.
-Eschew pride: Cherish humility ........................
-82
-27.
-Success woos him alone who depends on
-Divine grace ......................................................
-84
-28.
-Expectation: The cause of distress ....................
-86
-29.
-Glorying in your opulence before the
-destitute is a crime.............................................
-88
-30.
-Craving for sense-enjoyment engenders
-hapless life.........................................................
-90
-31.
-Faith and reverence make a man's life
-ever hopeful and cheerful..................................
-93
-32.
-Realize the indubitable fact which ends
-your miseries .....................................................
-97
-33.
-Good company yields happy living ..................
-99
-34.
-Adhere to noble pursuits for happy life ............ 101
-35.
-Gratify all and be happy.................................... 103
-36.
-Make work worship .......................................... 105
-37.
-Noble propensities entail blessed life ............... 107
-38.
-Sorrow: A certitude of self-centeredness .......... 109
-39.
-Accept the inevitable and rid yourself
+6 How toAttain Eternal Happiness
+Sr. Contents Page
+No. No.
+23. Let your words be flowers not thorns ............... 74
+24. To think of harming anyone is to
+harm ourselves .................................................. 78
+25. Convert a foe into a friend by your goodwill.... 80
+26. Eschew pride: Cherish humility ........................ 82
+27. Success woos him alone who depends on
+Divine grace ...................................................... 84
+28. Expectation: The cause of distress .................... 86
+29. Glorying in your opulence before the
+destitute is a crime............................................. 88
+30. Craving for sense-enjoyment engenders
+hapless life......................................................... 90
+31. Faith and reverence make a man's life
+ever hopeful and cheerful.................................. 93
+32. Realize the indubitable fact which ends
+your miseries ..................................................... 97
+33. Good company yields happy living .................. 99
+34. Adhere to noble pursuits for happy life ............ 101
+35. Gratify all and be happy.................................... 103
+36. Make work worship .......................................... 105
+37. Noble propensities entail blessed life ............... 107
+38. Sorrow: A certitude of self-centeredness .......... 109
+39. Accept the inevitable and rid yourself
 of all worries ..................................................... 111
-40.
-Realize the true nature of sensuous enjoyment .... 113
-41.
-Be a true actor ................................................... 115
-42.
-Turn towards God to become supremely happy .... 120
-43.
-All bestowing Lord stands by you .................... 122
-44.
-Always experience the grace of God ................ 124
-45.
-Identify with the omnipresent and bring
+40. Realize the true nature of sensuous enjoyment .... 113
+41. Be a true actor ................................................... 115
+42. Turn towards God to become supremely happy .... 120
+43. All bestowing Lord stands by you .................... 122
+44. Always experience the grace of God ................ 124
+45. Identify with the omnipresent and bring
 happiness to all .................................................. 128
 
 <!-- Page 7 -->
 ## Page 7
 
 7
-Sr.
-Contents
-Page
-No.
-No.
-46.
-Play your role to please the Lord ...................... 128
-47.
-You are very dear to Him indeed ...................... 131
-48.
-See God's hand in every action and be happy ... 132
-49.
-Adversity: An indication of God's supreme
+Sr. Contents Page
+No. No.
+46. Play your role to please the Lord ...................... 128
+47. You are very dear to Him indeed ...................... 131
+48. See God's hand in every action and be happy ... 132
+49. Adversity: An indication of God's supreme
 benevolence....................................................... 135
-50.
-Serve Him with whatever you have .................. 136
-51.
-Dedicate your all to God's service .................... 140
-52.
-Ethics of service and a true servant................... 144
-53.
-Shun showiness and secure the pleasure of
+50. Serve Him with whatever you have .................. 136
+51. Dedicate your all to God's service .................... 140
+52. Ethics of service and a true servant................... 144
+53. Shun showiness and secure the pleasure of
 the Lord ............................................................. 147
-54.
-Be a devotee, not a slave of worldly
+54. Be a devotee, not a slave of worldly
 enjoyments ........................................................ 149
-55.
-Who is a real saint? ........................................... 152
-56.
-Why fear death? ................................................ 154
-57.
-It is not yet too late? .......................................... 156
-58.
-Undaunted march ahead .................................... 158
+55. Who is a real saint? ........................................... 152
+56. Why fear death? ................................................ 154
+57. It is not yet too late? .......................................... 156
+58. Undaunted march ahead .................................... 158
 
 <!-- Page 8 -->
 ## Page 8
 
-How toAttain Eternal Happiness
-8
+8 How toAttain Eternal Happiness
 
 <!-- Page 9 -->
 ## Page 9
@@ -308,8 +204,7 @@ want through flames of luxuries. It is for this reason that he
 <!-- Page 10 -->
 ## Page 10
 
-How toAttain Eternal Happiness
-10
+10 How toAttain Eternal Happiness
 continues to spend his life in ever new endeavour, in ever
 new hankering for enjoyment and in getting together the
 wherewithal's to satisfy such hankerings. It is for this reason
@@ -347,8 +242,7 @@ astray and are leading you astray. Beware of them.
 <!-- Page 11 -->
 ## Page 11
 
-The summum bonurn of human life
-11
+The summum bonurn of human life 11
 [2]
 Remember: Every moment of your life is priceless and
 serves as a golden opportunity for God-Realization. If your
@@ -385,8 +279,7 @@ to reap suffering after being thrown into hellish wombs. In
 <!-- Page 12 -->
 ## Page 12
 
-How toAttain Eternal Happiness
-12
+12 How toAttain Eternal Happiness
 this way he heads towards degradation.
 Remember: When you have assumed a human form vindicate
 your humanity, foster the human nature and, keeping the senses
@@ -423,8 +316,7 @@ other than God is evil.
 <!-- Page 13 -->
 ## Page 13
 
-Supreme consummation of human living
-13
+Supreme consummation of human living 13
 2. Supreme consummation of
 human living
 Remember: Body, mind and riches, power and strength,
@@ -459,8 +351,7 @@ your time employed in noble pursuits by way of service to
 <!-- Page 14 -->
 ## Page 14
 
-How toAttain Eternal Happiness
-14
+14 How toAttain Eternal Happiness
 the Lord; and weaning your mind from idle and evil thoughts,
 keep it constantly engaged in pious thoughts and in the
 thought of the Lord. This is to make the best use of your
@@ -497,8 +388,7 @@ towards God completely and irretrievably only when your
 <!-- Page 15 -->
 ## Page 15
 
-Your supreme goal
-15
+Your supreme goal 15
 mind and reason get dedicated to God and remain constantly
 and exclusively devoted to Him. But so long as this does not
 happen, unremittingly continue to link your mind and reason
@@ -534,8 +424,7 @@ Remember: You are not the body, you are the soul. The
 <!-- Page 16 -->
 ## Page 16
 
-How toAttain Eternal Happiness
-16
+16 How toAttain Eternal Happiness
 soul is an eternal reality free from birth and death. It has no
 origin nor end, neither joy nor sorrow. Birth and death, joy
 and sorrow have been ascribed to it due to its identification.
@@ -573,8 +462,7 @@ any self-interest, graciously bestow on it a human form"*.
 <!-- Page 17 -->
 ## Page 17
 
-Supreme consummation of human living
-17
+Supreme consummation of human living 17
 Remember : To make the most of the human body is to
 direct all the thoughts of the mind and the activities of the
 body to the sole end of God-Realization. One should no
@@ -611,8 +499,7 @@ success.
 <!-- Page 18 -->
 ## Page 18
 
-How toAttain Eternal Happiness
-18
+18 How toAttain Eternal Happiness
 Remember: The fruitfulness of human life does not lie in
 the acquisition of dominant authority, extensive fortune and
 affluence, boundless renown and fame and the highest
@@ -650,8 +537,7 @@ God. Then every action of yours will turn into an act of
 <!-- Page 19 -->
 ## Page 19
 
-Supreme consummation of human living
-19
+Supreme consummation of human living 19
 worship to the Lord and your life will be crowned with
 success.
 Remember: The fruitfulness of human life does not lie in
@@ -681,8 +567,7 @@ lies humanity. Here alone lies true development.
 <!-- Page 20 -->
 ## Page 20
 
-How toAttain Eternal Happiness
-20
+20 How toAttain Eternal Happiness
 4. There exists nothing other
 than God
 Remember: God is without beginning or end, eternally true
@@ -717,8 +602,7 @@ even after its dissolution. Whether anyone knows Him or not,
 <!-- Page 21 -->
 ## Page 21
 
-There exists nothing other than God
-21
+There exists nothing other than God 21
 His integrality ever remains complete everywhere.
 Remember: God is not limited by time and space; for He is
 self-evident everywhere at all times and for all. Rather all time,
@@ -755,8 +639,7 @@ alone pervades everywhere at all times and in all places.
 <!-- Page 22 -->
 ## Page 22
 
-How toAttain Eternal Happiness
-22
+22 How toAttain Eternal Happiness
 5. Wisdom lies in accepting the
 existence of god
 Remember: The existence of God, who is all truth, cannot
@@ -791,8 +674,7 @@ a great loss.
 <!-- Page 23 -->
 ## Page 23
 
-Wisdom lies in accepting the existence of god
-23
+Wisdom lies in accepting the existence of god 23
 Remember: The fact of the matter is that God and the other
 world do exist and one's actions too yield their fruit. By
 recognizing these and worshipping God and paying due
@@ -830,8 +712,7 @@ attachment to sense-enjoyments brings about one's downfall
 <!-- Page 24 -->
 ## Page 24
 
-How toAttain Eternal Happiness
-24
+24 How toAttain Eternal Happiness
 in every way. Nay, even if you divert your own mind from
 God and turn it towards sense-enjoyments, you play the role
 of an enemy to your own self; for thereby you lead yourself
@@ -867,8 +748,7 @@ obloquy and abuse are as unpalatable as kind treatment
 <!-- Page 25 -->
 ## Page 25
 
-Keep yourself established in the spirit
-25
+Keep yourself established in the spirit 25
 and honour as well as applause and praise are palatable
 and partiality and prejudice are engendered accordingly.
 Partiality and prejudice result in the loss of the spiritual
@@ -906,8 +786,7 @@ of all pairs of opposites.
 <!-- Page 26 -->
 ## Page 26
 
-How toAttain Eternal Happiness
-26
+26 How toAttain Eternal Happiness
 Remember: Even though in your dealings with the world
 (even as notwithstanding the diversity in the functions of
 the various limbs of the body no diversity exists in them
@@ -941,8 +820,7 @@ pacific ocean of yourself.
 <!-- Page 27 -->
 ## Page 27
 
-Worship the Lord according to your own conception
-27
+Worship the Lord according to your own conception 27
 7. Worship the Lord according to
 your own conception
 Remember: God is one. But the ways of approach to Him
@@ -977,8 +855,7 @@ carefully oh your path without pause.
 <!-- Page 28 -->
 ## Page 28
 
-How toAttain Eternal Happiness
-28
+28 How toAttain Eternal Happiness
 Remember: If the stock of divine virtues is gaining strength
 in your life, your mind is recoiling from the pleasures of
 sense, your attraction for God is developing, mental peace
@@ -1016,8 +893,7 @@ and robbers, and suffer disquietude, worry and so on. Even
 <!-- Page 29 -->
 ## Page 29
 
-Worship the Lord according to your own conception
-29
+Worship the Lord according to your own conception 29
 so a man marching Godward is sure to develop divine
 virtues, get the company of holy men, develop aversion to
 the pleasures of sense, attain peace of mind, spiritual bliss,
@@ -1055,8 +931,7 @@ successful conclusion.
 <!-- Page 30 -->
 ## Page 30
 
-How toAttain Eternal Happiness
-30
+30 How toAttain Eternal Happiness
 [2]
 Remember: Brahma, the Paramatma and the Lord are the
 names of one and the same Supreme Reality. The selfsame
@@ -1093,8 +968,7 @@ Remember: The Divine Energy is not different from the
 <!-- Page 31 -->
 ## Page 31
 
-Worship the Lord according to your own conception
-31
+Worship the Lord according to your own conception 31
 Lord. It constitutes His very being and ever inheres in Him
 alone as identical with Him. It appears to exist apart when It
 manifests Itself in the form of Play; it ceases to appear when
@@ -1131,8 +1005,7 @@ Remember: The Lord cannot be conceived of as partaking
 <!-- Page 32 -->
 ## Page 32
 
-How toAttain Eternal Happiness
-32
+32 How toAttain Eternal Happiness
 of a particular nature or not, that He is solely devoid of
 attributes and not endowed with attributes or that He is only
 endowed with attributes and not devoid of attributes, that
@@ -1168,8 +1041,7 @@ Brahma bom of hearing (श्रवण), cogitation (मनन) and constant
 <!-- Page 33 -->
 ## Page 33
 
-Worship the Lord according to your own conception
-33
+Worship the Lord according to your own conception 33
 musing (निदिध्यासन). For the realization of the Supreme Spirit
 practice of the eight limbs of yoga, viz., Yamas (यम) (self-
 restraint in the form of harmlessness, veracity, continence,
@@ -1207,8 +1079,7 @@ this ocean of Love an endless variety of waves in the form
 <!-- Page 34 -->
 ## Page 34
 
-How toAttain Eternal Happiness
-34
+34 How toAttain Eternal Happiness
 of most agreeable sentiments, both straight and oblique,
 continue to leap up. Gratification of one's dearest object of
 Love is the principal cause as well as the supreme end of all
@@ -1241,8 +1112,7 @@ rank of His beloved.
 <!-- Page 35 -->
 ## Page 35
 
-The intrinsic beauty of unalloyed love
-35
+The intrinsic beauty of unalloyed love 35
 9. The intrinsic beauty of
 unalloyed love
 Remember: Where there is a longing to get something in
@@ -1277,8 +1147,7 @@ enjoyment and Liberation persists in any form whatsoever
 <!-- Page 36 -->
 ## Page 36
 
-How toAttain Eternal Happiness
-36
+36 How toAttain Eternal Happiness
 immaculate love is not there. Till then what goes by the name
 of love is nothing more than a sort of business transaction,
 no matter whether it fetches a small gain in the shape of
@@ -1315,8 +1184,7 @@ he never seeks liberation. Here lies its intrinsic beauty.
 <!-- Page 37 -->
 ## Page 37
 
-Realise your true self and make human life fruitful
-37
+Realise your true self and make human life fruitful 37
 10. Realise your true self and make
 human life fruitful
 Remember: You are in no way better than a goat engaged
@@ -1351,8 +1219,7 @@ continuing to die every moment, that the final touch of Death
 <!-- Page 38 -->
 ## Page 38
 
-How toAttain Eternal Happiness
-38
+38 How toAttain Eternal Happiness
 will surely put an end to him, so that he has to get ready for
 his next birth or take effective steps to secure riddance from
 the cycle of birth and death for all time to come.
@@ -1390,8 +1257,7 @@ into a fiend and an ogre, and consider the object of your life
 <!-- Page 39 -->
 ## Page 39
 
-Ultimate object of human endeavour is only to become happy
-39
+Ultimate object of human endeavour is only to become happy 39
 accomplished thereby.
 Remember: This deplorable state of yours is forging for
 your destiny which is terribly gloomy, bristling with endless
@@ -1425,8 +1291,7 @@ anger makes its appearance; while its gratification intensifies
 <!-- Page 40 -->
 ## Page 40
 
-How toAttain Eternal Happiness
-40
+40 How toAttain Eternal Happiness
 greed. And where these three combine sinful acts follow as
 a matter of course-nay, rather as something believed to be
 essential. Trials and tribulations increase and one has to
@@ -1463,8 +1328,7 @@ his future. He remains mentally disturbed and miserable
 <!-- Page 41 -->
 ## Page 41
 
-Ultimate object of human endeavour is only to become happy
-41
+Ultimate object of human endeavour is only to become happy 41
 throughout his life, remains engaged in sinful pursuits all
 his life and after death he has to take repeated birth in
 demoniac wombs and suffer tortures in hell.
@@ -1499,8 +1363,7 @@ extract oil from sands or churn ghee out of water; for there
 <!-- Page 42 -->
 ## Page 42
 
-How toAttain Eternal Happiness
-42
+42 How toAttain Eternal Happiness
 is no oil in sands, nor ghee in water. Oil-seeds such as sesame
 and mustard will be needed for oil and milk for ghee. Even
 so, consummate, undivided and lasting happiness exists
@@ -1537,8 +1400,7 @@ benign, all-blissful grace will be perceived by you
 <!-- Page 43 -->
 ## Page 43
 
-Ultimate object of human endeavour is only to become happy
-43
+Ultimate object of human endeavour is only to become happy 43
 everywhere; every dispensation of His-which comes to you
 as a consequence of your doings-will react agreeably on you
 because of its benignity. The feeling of disagreeability will
@@ -1575,8 +1437,7 @@ with the painful circumstances of imperfection, perishability
 <!-- Page 44 -->
 ## Page 44
 
-How toAttain Eternal Happiness
-44
+44 How toAttain Eternal Happiness
 and mutability. True happiness inheres in God alone, who is
 eternal, unsurpassed, the highest embodiment of perfection,
 imperishable and always and perpetually the same.
@@ -1613,8 +1474,7 @@ like virtues even as you advance on it.
 <!-- Page 45 -->
 ## Page 45
 
-Ultimate object of human endeavour is only to become happy
-45
+Ultimate object of human endeavour is only to become happy 45
 Remember: If, on the other hand, you turn your face away
 from God and, directing your eyes towards the world of
 enjoyment, set about treading on it, the more you advance
@@ -1652,8 +1512,7 @@ remaining addicted to evil deeds, are eventually subjected
 <!-- Page 46 -->
 ## Page 46
 
-How toAttain Eternal Happiness
-46
+46 How toAttain Eternal Happiness
 to frightful tortures hurled into the hell-fire. Therefore make
 God, the embodiment of true bliss, the exclusive end of your
 life and with the sole object of realizing Him remain
@@ -1688,8 +1547,7 @@ nay, in every limb of the man or woman possessing such a
 <!-- Page 47 -->
 ## Page 47
 
-Who is really beautiful and charming?
-47
+Who is really beautiful and charming? 47
 charming heart and that effulgence unfolds these virtues in
 the heart of an on-looker according to the degree of intensity
 of his or her sentiments.
@@ -1725,8 +1583,7 @@ be an abode of evils; for the devil in him is awake and
 <!-- Page 48 -->
 ## Page 48
 
-How toAttain Eternal Happiness
-48
+48 How toAttain Eternal Happiness
 active and, communicating his ghastly ideas and sentiments
 hidden under the cloak of his counterfeit comeliness to
 those who come into contact with him, he seeks to turn
@@ -1762,8 +1619,7 @@ drowned in the dark-brown effulgence."*
 <!-- Page 49 -->
 ## Page 49
 
-Ideal life: a fount of happiness
-49
+Ideal life: a fount of happiness 49
 14. Ideal life: a fount of happiness
 Remember: Money, house and holdings do not constitute
 real wealth. The true wealth of man consists in an ideal life
@@ -1796,8 +1652,7 @@ beings.
 <!-- Page 50 -->
 ## Page 50
 
-How toAttain Eternal Happiness
-50
+50 How toAttain Eternal Happiness
 [2]
 Remember: The body is frail and perishable. That which is
 born will surely die; and that which has come to be will
@@ -1833,8 +1688,7 @@ to the country and exposing it to foreign invasion,
 <!-- Page 51 -->
 ## Page 51
 
-Ideal life: a fount of happiness
-51
+Ideal life: a fount of happiness 51
 jeopardizing the interests of mankind and other living beings,
 wagging unrighteous and selfish war, indulging in evil
 practices under the sway of ignoble sentiments like
@@ -1872,8 +1726,7 @@ of discipline.
 <!-- Page 52 -->
 ## Page 52
 
-How toAttain Eternal Happiness
-52
+52 How toAttain Eternal Happiness
 Remember: He alone who, having grasped this principle,
 turns to account his right to act is wise. Therefore, completely
 abandon sins-evil deeds, pursue virtues-pious deeds and that
@@ -1909,8 +1762,7 @@ will begin to disappear and, receiving light, sweet nectar
 <!-- Page 53 -->
 ## Page 53
 
-You Are, What You Think
-53
+You Are, What You Think 53
 and sweet fragrance instead, they will feel enraptured and
 thrilled with joy.
 Remember: You are an eternal spark of God and so all His
@@ -1947,8 +1799,7 @@ propensities in the people of the world through your impure
 <!-- Page 54 -->
 ## Page 54
 
-How toAttain Eternal Happiness
-54
+54 How toAttain Eternal Happiness
 ideas steeped in) attachment to pleasures of sense, you will
 be doing a very great disservice to yourself as well as to the
 world. Consequently you will naturally have to incur the
@@ -1984,8 +1835,7 @@ at cards and taking part in other such games, and indulging
 <!-- Page 55 -->
 ## Page 55
 
-True purpose of your belongings
-55
+True purpose of your belongings 55
 in excessive sleep and idle gossip and so on is to misuse it.
 To devote one's time to sinful pursuits is not only to misuse
 it but to antagonize it and court self-ruination.
@@ -2022,8 +1872,7 @@ such wealth and possessions from you. If you do not
 <!-- Page 56 -->
 ## Page 56
 
-How toAttain Eternal Happiness
-56
+56 How toAttain Eternal Happiness
 recognize these possessions as your own and, appropriating
 the bare minimum for your own use, utilize all the rest in the
 service of God by respectfully giving them away to those in
@@ -2061,8 +1910,7 @@ suffering, calumny, ignominy and distress, turn them to
 <!-- Page 57 -->
 ## Page 57
 
-Dispassion Leads to Happiness
-57
+Dispassion Leads to Happiness 57
 account by comforting yourselves with the thought that all
 these are the fruit of your own evil actions, and by making
 up your mind not to indulge in evil acts in any form in future
@@ -2098,8 +1946,7 @@ them lurks in your mind, you will be seized with a longing
 <!-- Page 58 -->
 ## Page 58
 
-How toAttain Eternal Happiness
-58
+58 How toAttain Eternal Happiness
 to possess them the moment you come face to face with them
 or even recall them, even though you may have externally
 renounced them. Such a longing would impel even him, who
@@ -2136,8 +1983,7 @@ use it as an instrument helpful in your march along the
 <!-- Page 59 -->
 ## Page 59
 
-Dispassion Leads to Happiness
-59
+Dispassion Leads to Happiness 59
 path of God-Realization.
 Remember: When love for God appears in you or you get
 established in the Self, you will automatically give up the
@@ -2174,8 +2020,7 @@ a man of dispassion unhappy.
 <!-- Page 60 -->
 ## Page 60
 
-How toAttain Eternal Happiness
-60
+60 How toAttain Eternal Happiness
 18. Beatitude lies in self-abnegation
 Remember: The consummation of human life lies in God-
 Realization, not in securing enjoyment. Man seeks endless,
@@ -2210,8 +2055,7 @@ enjoyment, which in its turn leads to all sorts of sin and
 <!-- Page 61 -->
 ## Page 61
 
-Beatitude lies in self-abnegation
-61
+Beatitude lies in self-abnegation 61
 suffering. Therefore, if you are blessed with luxuries,
 continue to devote them to the service of the Lord. Their
 utility lies only in devoting them to the service of God and
@@ -2249,8 +2093,7 @@ at large, the human race or to the living creation. Perversity
 <!-- Page 62 -->
 ## Page 62
 
-How toAttain Eternal Happiness
-62
+62 How toAttain Eternal Happiness
 drives a man to wrong action and the fruit of wrong actions
 is also adverse.
 Remember: Far from bringing happiness, the aspirations
@@ -2281,8 +2124,7 @@ enjoyment.
 <!-- Page 63 -->
 ## Page 63
 
-Cultivate contentment: An effective source of supreme happiness
-63
+Cultivate contentment: An effective source of supreme happiness 63
 19. Cultivate contentment: An effective source
 of supreme happiness
 Remember: A major weakness with man is his lasting
@@ -2317,8 +2159,7 @@ never get concentrated. It ever remains distracted and restless.
 <!-- Page 64 -->
 ## Page 64
 
-How toAttain Eternal Happiness
-64
+64 How toAttain Eternal Happiness
 Discontent converts a man into a thief, a cheat, a dacoit and
 a demon usurping others' rights. Discontent alone fosters
 ill-will, anger, animosity and violence. Virtues like amiability,
@@ -2355,8 +2196,7 @@ sorrow, obloquy and praise, and turn out to be a devotee of
 <!-- Page 65 -->
 ## Page 65
 
-Cultivate contentment: An effective source of supreme happiness
-65
+Cultivate contentment: An effective source of supreme happiness 65
 God; and he alone can offer true worship to the Lord through
 his peaceful life.
 Remember: Contentment does not consist in indolence,
@@ -2391,8 +2231,7 @@ remembrance are concerned, he feels ever contented. In the
 <!-- Page 66 -->
 ## Page 66
 
-How toAttain Eternal Happiness
-66
+66 How toAttain Eternal Happiness
 first instance he feels no necessity for them; if at all he does
 anything, he does a very little in a limited quantity and for a
 short while and assumes that he is doing a lot. That is why
@@ -2430,8 +2269,7 @@ gratification-remain contented with whatever may be got to
 <!-- Page 67 -->
 ## Page 67
 
-Avert your face from luxuries to secure real happiness
-67
+Avert your face from luxuries to secure real happiness 67
 you; but never feel contented with your spiritual Endeavour.
 Go on intensifying it.
 Remember: True wealth consists in God-remembrance
@@ -2467,8 +2305,7 @@ and destructive in the end like poison, will he ever remain
 <!-- Page 68 -->
 ## Page 68
 
-How toAttain Eternal Happiness
-68
+68 How toAttain Eternal Happiness
 attached to them any longer? Realize this fact with a
 discerning mind and reckoning all worldly enjoyments as
 destructive like poison remain unattached to them.
@@ -2506,8 +2343,7 @@ than a slave of luxuries. In other words, you will continue
 <!-- Page 69 -->
 ## Page 69
 
-Greed of wealth: A curse to human life
-69
+Greed of wealth: A curse to human life 69
 till then to struggle and plunge in a bottomless sea of sorrow.
 Remember: If you seek to fulfill your human existence to
 secure real peace and happiness, avert your face from luxuries
@@ -2542,8 +2378,7 @@ been spoken of as an evil misnamed as wealth (धन-Artha).
 <!-- Page 70 -->
 ## Page 70
 
-How toAttain Eternal Happiness
-70
+70 How toAttain Eternal Happiness
 Remember: By its very nature wealth is a fertile soil for the
 following fifteen evils:-(1) thieving, (2) violence,
 (3) mendacity, (4) hypocrisy, (5) vanity, (6) sexual appetite,
@@ -2579,8 +2414,7 @@ wealth, devote whatever wealth has fallen to your lot in the
 <!-- Page 71 -->
 ## Page 71
 
-Cultivate genuine meekness: An abode of serenity
-71
+Cultivate genuine meekness: An abode of serenity 71
 service of God in various ways, thus making it helpful in
 achieving your highest interest. And if you have no money,
 feel the direct touch of Divine Grace and, remaining
@@ -2615,8 +2449,7 @@ serves all, visualizing God as manifested in all. In the realm
 <!-- Page 72 -->
 ## Page 72
 
-How toAttain Eternal Happiness
-72
+72 How toAttain Eternal Happiness
 of spirituality he alone who is lowly, is exalted and he who
 is perched on the summit of empty pride is low.
 Remember: Everyone remains pleased with the meek. All
@@ -2653,8 +2486,7 @@ whatsoever. Due to his pride he remains cut off even from
 <!-- Page 73 -->
 ## Page 73
 
-Cultivate genuine meekness: An abode of serenity
-73
+Cultivate genuine meekness: An abode of serenity 73
 God. He offers indignity even to saints. That is why, like a
 truly well-meaning physician, God too assumes the role of
 an enemy towards a haughty man in order to do away with
@@ -2689,8 +2521,7 @@ and practice genuine and ideal meekness.
 <!-- Page 74 -->
 ## Page 74
 
-How toAttain Eternal Happiness
-74
+74 How toAttain Eternal Happiness
 23. Let your words be flowers, not thorns
 Remember: Speech is a manifestation of Mother Saraswati
 (the goddess of speech and learning). Speech is a mighty
@@ -2725,8 +2556,7 @@ respect, service, honour and blessedness in a very large
 <!-- Page 75 -->
 ## Page 75
 
-Let your words be flowers, not thorns
-75
+Let your words be flowers, not thorns 75
 measure in return; while speech engaged in loudly uttering
 or muttering the blessed names, stories and praises of the
 Lord helps men in ridding them of the threefold suffering
@@ -2764,8 +2594,7 @@ inciting them to newer and newer sins resulting in their
 <!-- Page 76 -->
 ## Page 76
 
-How toAttain Eternal Happiness
-76
+76 How toAttain Eternal Happiness
 complete ruination. This is the result of misuse of speech.
 [21
 Remember: The man who speaks sweet, salutary, truthful,
@@ -2801,8 +2630,7 @@ care not to utter words which are likely to engender likes
 <!-- Page 77 -->
 ## Page 77
 
-Let your words be flowers, not thorns
-77
+Let your words be flowers, not thorns 77
 and dislikes by creating a feeling of unnecessary meum.
 Take care never to interrupt two persons talking to each other.
 Even if it is necessary to do so in their interest, do so with
@@ -2839,8 +2667,7 @@ and, restraining your speech from uttering harmful and
 <!-- Page 78 -->
 ## Page 78
 
-How toAttain Eternal Happiness
-78
+78 How toAttain Eternal Happiness
 useless words, constantly keep it engaged in muttering and
 chanting the divine Names and singing the Lord's praises.
 Here lies the utility of your tongue and such speech alone
@@ -2875,8 +2702,7 @@ reacts most favorably on others; they too begin to contemplate
 <!-- Page 79 -->
 ## Page 79
 
-To think of harming anyone; is to harm ourselves
-79
+To think of harming anyone; is to harm ourselves 79
 and do good to us in return. In this way all are benefited as a
 matter of course by contemplating and doing good to one
 another. We earn the good fortune of performing the
@@ -2913,8 +2739,7 @@ Remember: You have not at all come to this earth for
 <!-- Page 80 -->
 ## Page 80
 
-How toAttain Eternal Happiness
-80
+80 How toAttain Eternal Happiness
 contemplating harm to anyone. The Lord has vouchsafed to
 you a human body in order that you may achieve your
 salvation even while contemplating and doing good to all,
@@ -2949,8 +2774,7 @@ full-grown venomous tree.
 <!-- Page 81 -->
 ## Page 81
 
-Convert a foe into a friend by your goodwill
-81
+Convert a foe into a friend by your goodwill 81
 Remember: Previously neither he was your enemy nor there
 existed in his behavior any animosity or antagonism towards
 you. It was you who converted him into your enemy through
@@ -2987,8 +2811,7 @@ your enemies.
 <!-- Page 82 -->
 ## Page 82
 
-How toAttain Eternal Happiness
-82
+82 How toAttain Eternal Happiness
 26. Eschew pride: Cherish humility
 Remember: Not only does he who does not wish to become
 good but is keen to be called good practice self-deception,
@@ -3022,8 +2845,7 @@ agitation they utter words which they do not approve when
 <!-- Page 83 -->
 ## Page 83
 
-Convert a foe into a friend by your goodwill
-83
+Convert a foe into a friend by your goodwill 83
 they turn their thought to them and then, in order to hide
 their weakness, they have to fall back upon lying by inventing
 new excuses.
@@ -3055,8 +2877,7 @@ while meekness takes one to the feet of the Lord.
 <!-- Page 84 -->
 ## Page 84
 
-How toAttain Eternal Happiness
-84
+84 How toAttain Eternal Happiness
 27. Success woos him alone; who depends
 on Divine grace
 Remember: So long as a man depends on his petty ego-
@@ -3090,8 +2911,7 @@ enjoyments.
 <!-- Page 85 -->
 ## Page 85
 
-Success woos him alone; who depends on Divine grace
-85
+Success woos him alone; who depends on Divine grace 85
 Remember: A striver depending on God is never swayed
 by the element of Tamas; hence he is never actionless. He
 seeks nothing from his beloved Lord beyond the
@@ -3128,8 +2948,7 @@ himself, much less does he seek to acquire anything.
 <!-- Page 86 -->
 ## Page 86
 
-How toAttain Eternal Happiness
-86
+86 How toAttain Eternal Happiness
 Remember: Truly speaking, all the activities of the infinite
 universe are carried on by the Divine Energy. In the case of
 a devotee who is resigned to the Lord, however, the
@@ -3165,8 +2984,7 @@ ignorance. You, who are the Spirit, have nothing to do with
 <!-- Page 87 -->
 ## Page 87
 
-Expectation: The cause of distress
-87
+Expectation: The cause of distress 87
 them nor do you gain or lose anything through their coming
 and going-appearance and disappearance.
 Remember: In the experience of a devotee all these are the
@@ -3203,8 +3021,7 @@ in the sportful drama enacted by the imperishable fearless
 <!-- Page 88 -->
 ## Page 88
 
-How toAttain Eternal Happiness
-88
+88 How toAttain Eternal Happiness
 all-blissful eternally real, eternally agreeable Lord, ever
 endowed with a fresh charm.
 Remember: Even if one does not recognize this world to be
@@ -3240,8 +3057,7 @@ in His service, and the fulfillment of your life too lies in this.
 <!-- Page 89 -->
 ## Page 89
 
-Glorying in your opulence before the destitute is crime
-89
+Glorying in your opulence before the destitute is crime 89
 Remember: Wherever a thing possessed by you is needed !
 by another, know that the real owner of the thing, viz., God
 Himself seeks it from you. Therefore respectfully surrender
@@ -3278,8 +3094,7 @@ Remember: To assume an air of opulence before the
 <!-- Page 90 -->
 ## Page 90
 
-How toAttain Eternal Happiness
-90
+90 How toAttain Eternal Happiness
 destitute is a crime. Live in the midst of the destitute as a
 destitute only. Lifting them up as much as you can; raise
 your standard of living too to their level. All the same never
@@ -3314,8 +3129,7 @@ Remember: On your devoting them to the service of the
 <!-- Page 91 -->
 ## Page 91
 
-Craving for sense-enjoyment engenders hapless life
-91
+Craving for sense-enjoyment engenders hapless life 91
 Lord you will be rewarded with uninterrupted, endless,
 imperishable, transcendent and spiritual divine joy; whereas
 on devoting them to luxuries you will derive transient joy
@@ -3352,8 +3166,7 @@ Remember: The craving for sense-gratification is an
 <!-- Page 92 -->
 ## Page 92
 
-How toAttain Eternal Happiness
-92
+92 How toAttain Eternal Happiness
 inexhaustible mine of evil. It is for the satisfaction of this
 craving that you pursue the objects of the five senses, viz.
 sound, touch, colour, taste and smell, make a scramble for
@@ -3391,8 +3204,7 @@ and mind to the service of the Lord alone.
 <!-- Page 93 -->
 ## Page 93
 
-Faith and reverence make a man's life ever hopeful and cheerful
-93
+Faith and reverence make a man's life ever hopeful and cheerful 93
 31. Faith and reverence make a man's
 life ever hopeful and cheerful
 Remember: God is eternally true, all-blissful, all-powerful,
@@ -3427,8 +3239,7 @@ powerful and all-knowing, is friendly to you by nature.
 <!-- Page 94 -->
 ## Page 94
 
-How toAttain Eternal Happiness
-94
+94 How toAttain Eternal Happiness
 Remember: It is due to lack of faith alone that doubting the
 benignity of His dispensation you remain ever unhappy and
 not only feel worried but resolve and endeavour to replace it
@@ -3462,8 +3273,7 @@ cross your shadow, can ever approach you.
 <!-- Page 95 -->
 ## Page 95
 
-Faith and reverence make a man's life ever hopeful and cheerful
-95
+Faith and reverence make a man's life ever hopeful and cheerful 95
 [2]
 Remember: A work which is done with reverence is
 characterized by enthusiasm and vivacity and is attended witft
@@ -3498,8 +3308,7 @@ at all energy crops forth. Reverence and faith lead one to put
 <!-- Page 96 -->
 ## Page 96
 
-How toAttain Eternal Happiness
-96
+96 How toAttain Eternal Happiness
 forth unstinted effort and that brings even the impossible
 into the range of possibility.
 Remember: There is no room for misgiving or reasoning in
@@ -3571,8 +3380,7 @@ the case of an object or living being, on the other hand, that
 <!-- Page 98 -->
 ## Page 98
 
-How toAttain Eternal Happiness
-98
+98 How toAttain Eternal Happiness
 you regard as your own, the least injury to it, nay, the very
 possibility of its destruction makes you miserable. And it is
 an indubitable fact that no worldly object or living being
@@ -3610,8 +3418,7 @@ and are the object of His affinity alone. No one else ever has
 <!-- Page 99 -->
 ## Page 99
 
-Good company yields happy living
-99
+Good company yields happy living 99
 any claim on you. You are His sole monopoly. The moment
 you realize this all your affinity will be centered in Him:
 and He for His part already regards you as His own. In this
@@ -3647,8 +3454,7 @@ can serve as evil company. Every living being or object,
 <!-- Page 100 -->
 ## Page 100
 
-How toAttain Eternal Happiness
-100
+100 How toAttain Eternal Happiness
 contact with which through the visual, auditory, olfactory or
 tactile sense or the sense of taste leads one to mistake sin for
 virtue and evil for good and arouses an undue bankering /
@@ -3685,8 +3491,7 @@ the woeful stream of mundane; existence get dried.
 <!-- Page 101 -->
 ## Page 101
 
-Adhere to noble pursuits for happy life
-101
+Adhere to noble pursuits for happy life 101
 34. Adhere to noble pursuits
 for happy life
 Remember: Human life is a state of existence meant for
@@ -3721,8 +3526,7 @@ engrossed in outside activities to find no time to ponder, to
 <!-- Page 102 -->
 ## Page 102
 
-How toAttain Eternal Happiness
-102
+102 How toAttain Eternal Happiness
 decide what he should do and what he should not, to consult
 the Sastras and right minded persons about his duty, to maintain
 and develop his moral uprightness, to practice God-
@@ -3760,8 +3564,7 @@ the demoniac propensities make for a life of unrest, fear .and
 <!-- Page 103 -->
 ## Page 103
 
-Gratify All and be Happy
-103
+Gratify All and be Happy 103
 dejection, and ultimately lead to bondage and the tortures of
 hell. Therefore, making God the sole objective of your life,
 remain ever engaged in noble pursuits.
@@ -3797,8 +3600,7 @@ also. In this way you weave a complicated web of malice
 <!-- Page 104 -->
 ## Page 104
 
-How toAttain Eternal Happiness
-104
+104 How toAttain Eternal Happiness
 about you and, getting involved in it, you remain unhappy
 forever. Or planting a large tree of poison you continue to
 be worn out thereby.
@@ -3836,8 +3638,7 @@ on rendering loving good offices to all, go on lovingly
 <!-- Page 105 -->
 ## Page 105
 
-Make Work Worship
-105
+Make Work Worship 105
 gratifying all, and ever go on showering nectar on all.
 Remember: Your unwelcome opinion about anyone will
 have an evil effect on that individual and prove definitely
@@ -3873,8 +3674,7 @@ gets prejudiced against every living being, object or situation
 <!-- Page 106 -->
 ## Page 106
 
-How toAttain Eternal Happiness
-106
+106 How toAttain Eternal Happiness
 repugnant to him. Nay, his desire to harm another gets
 stimulated and diverts even his noble undertakings to
 nefarious ends. In this way even virtuous acts get converted
@@ -3909,8 +3709,7 @@ an act of unalloyed service to the Lord.
 <!-- Page 107 -->
 ## Page 107
 
-Noble propensities entail blessed life
-107
+Noble propensities entail blessed life 107
 37. Noble propensities entail blessed life
 Remember: God-remembrance itself is an act of supreme
 merit, the highest blessing, unequalled wisdom, an ideal
@@ -3945,8 +3744,7 @@ opinion about himself. God loves humility and loathes pride.
 <!-- Page 108 -->
 ## Page 108
 
-How toAttain Eternal Happiness
-108
+108 How toAttain Eternal Happiness
 He curbs pride and hugs the humble. He alone is highly
 fortunate and a man of good moral character in reality, who
 is accepted by God as His own. He however; who is a slave
@@ -3982,8 +3780,7 @@ makes for their moral and spiritual uplift.
 <!-- Page 109 -->
 ## Page 109
 
-Sorrow: A certitude of self-centredness
-109
+Sorrow: A certitude of self-centredness 109
 38. Sorrow: A certitude of
 self-centredness
 Remember: Ego-centredness is the root of all evils. Ego-
@@ -4018,8 +3815,7 @@ to it or that its name should be immortalized in history. Such
 <!-- Page 110 -->
 ## Page 110
 
-How toAttain Eternal Happiness
-110
+110 How toAttain Eternal Happiness
 ignorance is brought into play only through the ego-sense.
 Even wise men feel inclined to write or make others write
 their biography in terms of praise. Even wise men receive
@@ -4056,8 +3852,7 @@ other objective existences during the waking and dream states
 <!-- Page 111 -->
 ## Page 111
 
-Accept the inevitable and rid yourself of all worries
-111
+Accept the inevitable and rid yourself of all worries 111
 as well as in deep slumber, that the gains and losses of the
 body and its appellation are not his gains and losses; that the
 all-witnessing Self is a mere concept and that in reality there
@@ -4092,8 +3887,7 @@ whatever you contemplate with regard to yourself, whatever
 <!-- Page 112 -->
 ## Page 112
 
-How toAttain Eternal Happiness
-112
+112 How toAttain Eternal Happiness
 you determine as conducive to your welfare is precisely such.
 You are liable to error. It is possible that, mistaking through
 your short-sighted vision vitiated by partiality and prejudice
@@ -4130,8 +3924,7 @@ you.
 <!-- Page 113 -->
 ## Page 113
 
-Realise the true nature of sensuous enjoyment
-113
+Realise the true nature of sensuous enjoyment 113
 Remember: Whatever comes to you gratuitously or through
 the will of another comes to you under the benign
 dispensation of the Lord. Never wish otherwise, never feel
@@ -4166,8 +3959,7 @@ judgment. Hence unmindful of his bright or gloomy future
 <!-- Page 114 -->
 ## Page 114
 
-How toAttain Eternal Happiness
-114
+114 How toAttain Eternal Happiness
 he tries by any means whatsoever-be it altogether forbidden
 and destructive of all good fortune-to secure his coveted
 enjoyments and in consequence gets embroiled afresh in
@@ -4204,8 +3996,7 @@ the nectar-like love of God are the only means of quenching
 <!-- Page 115 -->
 ## Page 115
 
-Be a true actor
-115
+Be a true actor 115
 it. That dispassion will appear only when luxuries will come
 to be realized as fraught with suffering. Sensuous enjoyments
 are devoid of happiness, a store-house of suffering and a
@@ -4242,8 +4033,7 @@ z
 <!-- Page 116 -->
 ## Page 116
 
-How toAttain Eternal Happiness
-116
+116 How toAttain Eternal Happiness
 Remember: While on the stage the actor in question names
 himself according to the part that has been allotted to him.
 Nay, he calls someone his father, another his mother, a third
@@ -4281,8 +4071,7 @@ efficiently like an actor.
 <!-- Page 117 -->
 ## Page 117
 
-Be a true actor
-117
+Be a true actor 117
 Remember: If an actor actually seeks to appropriate or calls
 his own an article of wearing apparel, ornament etc put on
 by him while on the stage, or those who play the part of a
@@ -4320,8 +4109,7 @@ mastered by none-no other living being, object or
 <!-- Page 118 -->
 ## Page 118
 
-How toAttain Eternal Happiness
-118
+118 How toAttain Eternal Happiness
 circumstance and who does not claim as his own any living
 being, object or circumstance other than the service of the
 Lord. Only such an exclusive servant of the Lord is His true
@@ -4357,8 +4145,7 @@ its nature in any way. In the same way this changeable
 <!-- Page 119 -->
 ## Page 119
 
-Be a true actor
-119
+Be a true actor 119
 universe appearing in God does not affect in any way the
 existence, consciousness, blissful nature, equability and unity
 of God. Knowledge of the true nature of God consists in
@@ -4395,8 +4182,7 @@ conducive to universal good, the welfare of all. No harm
 <!-- Page 120 -->
 ## Page 120
 
-How toAttain Eternal Happiness
-120
+120 How toAttain Eternal Happiness
 ever comes to anyone through him any more than anyone
 dies through nectar.
 Remember: The existence in the practical world of such an
@@ -4431,8 +4217,7 @@ Remember: Living in seclusion and residence in a sacred
 <!-- Page 121 -->
 ## Page 121
 
-Turn towards god to become supremely happy
-121
+Turn towards god to become supremely happy 121
 place and so on are no doubt helpful to your cause; but the
 main thing is absolute unattachment to sense-enjoyments,
 which is predominantly helpful in turning God ward. When
@@ -4470,8 +4255,7 @@ constant companions. Hence make point to turn towards God,
 <!-- Page 122 -->
 ## Page 122
 
-How toAttain Eternal Happiness
-122
+122 How toAttain Eternal Happiness
 however it may be. Do it even forcibly.
 Remember: Your face will be considered to have turn
 towards God completely and irretrievably only when y" mind
@@ -4506,8 +4290,7 @@ Remember: Nothing is impossible for the Lord. He is
 <!-- Page 123 -->
 ## Page 123
 
-All Bestowing Lord stands by you
-123
+All Bestowing Lord stands by you 123
 capable of becoming whatever He likes and can do, undo
 and alter anything. Throw yourself at His mercy in every
 respect with unwavering and full faith. All the hurdles in
@@ -4544,8 +4327,7 @@ in the ocean of doubt. This is a perverted state of mind. Have
 <!-- Page 124 -->
 ## Page 124
 
-How toAttain Eternal Happiness
-124
+124 How toAttain Eternal Happiness
 faith, full faith in God. This sham ocean of doubt will dry at
 once and you will find yourself in the real and ever-cosy
 arms of God.
@@ -4580,8 +4362,7 @@ you as your own, He is making the benign arrangements to
 <!-- Page 125 -->
 ## Page 125
 
-Always experience the grace of God
-125
+Always experience the grace of God 125
 keep you nearest to Himself in order to confer the highest
 blessing on you.
 Remember: Every dispensation of the Lord is directed
@@ -4618,8 +4399,7 @@ Lord has been shaped according to His all-comprehending
 <!-- Page 126 -->
 ## Page 126
 
-How toAttain Eternal Happiness
-126
+126 How toAttain Eternal Happiness
 vision. How that dispensation will operate and how and in
 what form it will bear fruit stands predetermined. Therefore
 never feel bored, never get nervous, never be impatient, never
@@ -4655,8 +4435,7 @@ consequence in proportion as your conception of 'self is
 <!-- Page 127 -->
 ## Page 127
 
-Identify with the omnipresent and bring happiness to all
-127
+Identify with the omnipresent and bring happiness to all 127
 broad-extensive. He who contemplates and pursues his own
 individual good only or at the most the good of his own
 family-considers his self-interest to lie in this alone, forgets
@@ -4694,8 +4473,7 @@ sublimated.
 <!-- Page 128 -->
 ## Page 128
 
-How toAttain Eternal Happiness
-128
+128 How toAttain Eternal Happiness
 Remember: He who is given over to sensuous enjoyment,
 he who seeks the false gratification of name and form, he
 who seeks the reward of every action in terms of material
@@ -4731,8 +4509,7 @@ human beings but all living beings of the whole universe are
 <!-- Page 129 -->
 ## Page 129
 
-Play your role to please the Lord
-129
+Play your role to please the Lord 129
 eternal fragments of God or one with the same Spirit. That
 you are manifest in the form of this body is a Maya
 (enchantment) of the Lord or His Play. Recognizing this body,
@@ -4770,8 +4547,7 @@ of that other country foremost in your mind, you will be
 <!-- Page 130 -->
 ## Page 130
 
-How toAttain Eternal Happiness
-130
+130 How toAttain Eternal Happiness
 bom in that very country and in the same way as you cherish
 a liking for this country and a dislike for the other land, you
 will then begin to cherish a liking for the other country and
@@ -4804,8 +4580,7 @@ times in a uniform degree.
 <!-- Page 131 -->
 ## Page 131
 
-You are very dear to Him indeed
-131
+You are very dear to Him indeed 131
 47. You are very dear to Him indeed
 Just see, what your condition is-the body is afflicted with
 illness, the mind is fickle and impure, the intellect is fickle
@@ -4838,8 +4613,7 @@ you. Pray, save me from this terrible fear!'
 <!-- Page 132 -->
 ## Page 132
 
-How toAttain Eternal Happiness
-132
+132 How toAttain Eternal Happiness
 Take it for certain-If your call is sincere! He will surely save
 you. He will not see-who you are, what kind of a man you
 are, how you act and think or whether you are virtuous or
@@ -4874,8 +4648,7 @@ full of apprehension and despondency. Feel that the Lord is
 <!-- Page 133 -->
 ## Page 133
 
-See God's hand in every action and be happy
-133
+See God's hand in every action and be happy 133
 with you every moment of your life, that the Lord is with
 you in every activity of your life.
 Remember: Really speaking, the Lord alone is manifest in
@@ -4912,8 +4685,7 @@ Him in all these.
 <!-- Page 134 -->
 ## Page 134
 
-How toAttain Eternal Happiness
-134
+134 How toAttain Eternal Happiness
 Remember: The aforesaid Lord alone comprises everything.
 Make Him your own, treating Him as your mother, father,
 teacher, husband, brother, friend or whatever you like,
@@ -4947,8 +4719,7 @@ every moment and your life will become blessed.
 <!-- Page 135 -->
 ## Page 135
 
-Adversity: An indication of God's supreme benevolence
-135
+Adversity: An indication of God's supreme benevolence 135
 49. Adversity: An indication of God's
 supreme benevolence
 Remember: The Lord is one. The entire cosmos exists in
@@ -4982,8 +4753,7 @@ burning will not cease.
 <!-- Page 136 -->
 ## Page 136
 
-How toAttain Eternal Happiness
-136
+136 How toAttain Eternal Happiness
 Remember: It is very difficult to recognize Him in the crowd
 of congeniality. At that time there is such a hubbub all round
 you that you lose yourself in it. In order to disclose His
@@ -5019,8 +4789,7 @@ Do not have any contact or forge any relationship with any
 <!-- Page 137 -->
 ## Page 137
 
-Serve Him with whatever you have
-137
+Serve Him with whatever you have 137
 living being, object or situation with a craving for enjoyment.
 Nevertheless extend your love to all, make sacrifices for the
 sake of all in their interest, with a view to gratifying them
@@ -5057,8 +4826,7 @@ and helplessness, it seems as if God expects you in those
 <!-- Page 138 -->
 ## Page 138
 
-How toAttain Eternal Happiness
-138
+138 How toAttain Eternal Happiness
 forms and under those circumstances to serve Him according
 to the merits of each case with His own materials handed
 over to you begs of you His own things for His own purpose,
@@ -5133,8 +4901,7 @@ everlasting, uninterrupted and limitless joy and joy alone;
 <!-- Page 140 -->
 ## Page 140
 
-How toAttain Eternal Happiness
-140
+140 How toAttain Eternal Happiness
 for this Divine Play is a manifestation of the said Lord alone,
 who is infinite and supreme Bliss personified. The said
 sportive Lord alone is manifest in the form of His Play.
@@ -5170,8 +4937,7 @@ your own enjoyment, or simply lay them by, you not only
 <!-- Page 141 -->
 ## Page 141
 
-Dedicate your all to God's service
-141
+Dedicate your all to God's service 141
 commit a blunder but also swerve from your duty and play
 the thief. As a consequence of this you will not only be
 deprived of these possessions, which are never yours, but
@@ -5208,8 +4974,7 @@ worldly possession-treating it as one's own; nay, it is the
 <!-- Page 142 -->
 ## Page 142
 
-How toAttain Eternal Happiness
-142
+142 How toAttain Eternal Happiness
 root of all evil, sin and bondage. The object which you call
 your own is not yours nor will it remain yours. It has, on the
 other hand, been granted to you by the Lord only to make
@@ -5243,8 +5008,7 @@ personified.
 <!-- Page 143 -->
 ## Page 143
 
-Dedicate your all to God's service
-143
+Dedicate your all to God's service 143
 [2]
 Remember: This human life of yours is certainly not for
 gathering a crop of sin, nay, not even for being frittered away
@@ -5280,8 +5044,7 @@ gain vouchsafed to you and are indulging in pursuits which
 <!-- Page 144 -->
 ## Page 144
 
-How toAttain Eternal Happiness
-144
+144 How toAttain Eternal Happiness
 will result not only in the wastage of this precious time and
 the loss of a golden opportunity but also in your being hurled
 into demoniac wombs from birth to birth and in undergoing
@@ -5319,8 +5082,7 @@ and speak solely with a view to the gratification of the Lord.
 <!-- Page 145 -->
 ## Page 145
 
-Ethics of service and a true servant
-145
+Ethics of service and a true servant 145
 In this way when your body, mind and speech continue to
 render service to the Lord alone every moment, remaining
 ever united with Him, your life will be fulfilled and having
@@ -5355,8 +5117,7 @@ in service in a disinterested spirit.
 <!-- Page 146 -->
 ## Page 146
 
-How toAttain Eternal Happiness
-146
+146 How toAttain Eternal Happiness
 Remember: A servant should have the following seven
 characteristics:- ( 1 ) faith in service, (2 ) purity of service,
 (3 ) esteem for service, ( 4) self-restraint in service, ( 5 ) zeal
@@ -5393,8 +5154,7 @@ looks upon his object of service as God Himself and considers
 <!-- Page 147 -->
 ## Page 147
 
-Shun showiness and secure the pleasure of the Lord
-147
+Shun showiness and secure the pleasure of the Lord 147
 his own self as His perpetual servant.
 Remember: A servant neither seeks honour or applause, nor
 does he want to lord it over others, nor does he cherish love or
@@ -5429,8 +5189,7 @@ by the motive of displaying it or giving publicity to it.
 <!-- Page 148 -->
 ## Page 148
 
-How toAttain Eternal Happiness
-148
+148 How toAttain Eternal Happiness
 Remember: A gift should be made for the benefit of the
 individual whom you seek to benefit and for your own
 satisfaction; help should be given to relieve the distress of
@@ -5467,8 +5226,7 @@ fund, take care to refrain as far as possible from divulging
 <!-- Page 149 -->
 ## Page 149
 
-Be a devotee, not a slave of worldly enjoyments
-149
+Be a devotee, not a slave of worldly enjoyments 149
 your name. Even if you make your contribution through some
 institution, let not your name be given publicity as far as
 possible. This will raise the value of your gift and render it
@@ -5503,8 +5261,7 @@ about the greatness of God.
 <!-- Page 150 -->
 ## Page 150
 
-How toAttain Eternal Happiness
-150
+150 How toAttain Eternal Happiness
 Remember: Devotion is necessary even for true knowledge
 of the reality about God's greatness; for, without very close
 intimacy nobody can know the real character, the intrinsic
@@ -5541,8 +5298,7 @@ Remember: When a devotee does not crave even for
 <!-- Page 151 -->
 ## Page 151
 
-Be a devotee, not a slave of worldly enjoyments
-151
+Be a devotee, not a slave of worldly enjoyments 151
 emancipation, much less will he hanker for enjoyments either
 of this world or of the other. He is neither perturbed by any
 sorrow nor does he hanker for any pleasure. The well-known
@@ -5574,8 +5330,7 @@ and is always and constantly communing with Him.
 <!-- Page 152 -->
 ## Page 152
 
-How toAttain Eternal Happiness
-152
+152 How toAttain Eternal Happiness
 55. Who is a real Saint?
 Remember: It is not necessary that a saint or exalted soul
 should come into limelight and should be called or
@@ -5610,8 +5365,7 @@ adamant in the midst of the greatest calamity appearing to
 <!-- Page 153 -->
 ## Page 153
 
-Who is a real Saint?
-153
+Who is a real Saint? 153
 befall his own self, he is softer than a flower in others'
 distress. He melts under stress or the slightest agony
 experienced by another and sets about relieving his or her
@@ -5648,8 +5402,7 @@ with a saint or exalted soul, whether it is brought about
 <!-- Page 154 -->
 ## Page 154
 
-How toAttain Eternal Happiness
-154
+154 How toAttain Eternal Happiness
 consciously or unconsciously, bums away one's sins and
 affliction and confers immortality in the shape of final
 beatitude. Although it is not easy to recognize a saint or
@@ -5685,8 +5438,7 @@ that whichever comes to be will surely perish. Like its
 <!-- Page 155 -->
 ## Page 155
 
-Why fear death?
-155
+Why fear death? 155
 creation its dissolution too is quite natural and normal. Your
 real self, however, which is spiritual in essence, is eternal, it
 is free from boyhood, youth, old age, disease, death and so
@@ -5723,8 +5475,7 @@ Remember: The fulfillment of human life too lies in this
 <!-- Page 156 -->
 ## Page 156
 
-How toAttain Eternal Happiness
-156
+156 How toAttain Eternal Happiness
 alone. Human life has been vouchsafed to us for this very
 purpose that in this the soul may be freed from the false
 bondage of matter, that, realizing its true nature, it may
@@ -5760,8 +5511,7 @@ nor stand in any relation with you.
 <!-- Page 157 -->
 ## Page 157
 
-It is not yet too late!
-157
+It is not yet too late! 157
 Remember: It is due to your identification vriii ikm rco,
 and the names denoting relationships with it that you have
 begun to look upon the body as your own self and living
@@ -5798,8 +5548,7 @@ get established in God once for all.
 <!-- Page 158 -->
 ## Page 158
 
-How toAttain Eternal Happiness
-158
+158 How toAttain Eternal Happiness
 Remember: It is not yet too late, things can be mended even
 now by waking up and returning to the path of virtue. Human
 life can still be made a success. Realize and accept) above
@@ -5835,8 +5584,7 @@ noble pursuit through fear, misgiving opposition from the
 <!-- Page 159 -->
 ## Page 159
 
-Undaunted march ahead
-159
+Undaunted march ahead 159
 people and other causes goes down in the scale of spiritual
 evolution. Your pursuit should be innocent and of the right
 type in the eyes of God-in the eyes of your own self (Atma).
@@ -5874,8 +5622,7 @@ innocent spiritual discipline.
 <!-- Page 160 -->
 ## Page 160
 
-How toAttain Eternal Happiness
-160
+160 How toAttain Eternal Happiness
 Mind you: There should be no ostentation in your Sadhana.
 Outward show of Sadhana is a sheer humbug. Remain
 inwardly devoted to spiritual discipline. Purging your heart
@@ -5913,8 +5660,7 @@ and so on. Guarding against both these types of impediments
 <!-- Page 161 -->
 ## Page 161
 
-Undaunted march ahead
-161
+Undaunted march ahead 161
 remain constantly engaged with supreme devotion in an
 innocent spiritual discipline.
 Mind you: There should be no ostentation in your Sadhana.
@@ -5948,8 +5694,7 @@ for meeting the Beloved.
 <!-- Page 162 -->
 ## Page 162
 
-How toAttain Eternal Happiness
-162
+162 How toAttain Eternal Happiness
 How to attain eternal joy and peace
 Remember: Joy and peace do not inhere in the living beings
 and inanimate objects in which you seek for them; they
@@ -5984,8 +5729,7 @@ not give way to error and sloth. Neither engage in idle and
 <!-- Page 163 -->
 ## Page 163
 
-How to attain eternal joy and peace
-163
+How to attain eternal joy and peace 163
 harmful pursuits not worth undertaking nor put off the
 endeavour for the realization of your end for the morrow.
 Engage this very moment with an undivided mind in the
@@ -6022,8 +5766,7 @@ and a 'fountain of misery'.
 <!-- Page 164 -->
 ## Page 164
 
-How toAttain Eternal Happiness
-164
+164 How toAttain Eternal Happiness
 Upasana in True Sense
 Remember: Recognizing that all living beings comprised
 in the whole universe are so many manifestations of the Lord,
@@ -6058,8 +5801,7 @@ uttering the names and praises of the Lord and continue at
 <!-- Page 165 -->
 ## Page 165
 
-Upasana in True Sense
-165
+Upasana in True Sense 165
 all times to drink with your ears with great eagerness and
 joy the names and praises of the Lord being sung or loudly
 uttered. This too constitutes a form of Upasana (sitting by
@@ -6096,8 +5838,7 @@ ability for the attainment of this goal, remaining constantly
 <!-- Page 166 -->
 ## Page 166
 
-How toAttain Eternal Happiness
-166
+166 How toAttain Eternal Happiness
 on the alert, constitutes the paramount duty of man. True
 Upasana consists in remaining scrupulously engaged in
 discharging this obligation. Contrary to this, all endeavour
@@ -6133,8 +5874,7 @@ one should personally be up and doing.
 <!-- Page 167 -->
 ## Page 167
 
-Tread the path of God-realization
-167
+Tread the path of God-realization 167
 Remember: A man begins to do a thing the moment he
 makes up his mind to do it. Therefore, instead of putting off
 the work for the morrow, make up your mind this very day
@@ -6172,8 +5912,7 @@ compassionate disposition and remain constantly engaged
 <!-- Page 168 -->
 ## Page 168
 
-How toAttain Eternal Happiness
-168
+168 How toAttain Eternal Happiness
 in the thought of the Lord, to practice Japa (जप) or Kirtana
 (कीर्तन-chanting) of any particular name or names of the Lord,
 adoration and meditation, to cultivate the fellowship of saints,
@@ -6206,8 +5945,7 @@ allowed to mar our undertaking.
 <!-- Page 169 -->
 ## Page 169
 
-Animate or Inanimate-All is God
-169
+Animate or Inanimate-All is God 169
 Animate or Inanimate-All is God
 Remember: The entire universe consisting of animate and
 inanimate beings is a manifestation of one and the same God.
@@ -6243,8 +5981,7 @@ the Divine Essence. In fact, he alone who has been
 <!-- Page 170 -->
 ## Page 170
 
-How toAttain Eternal Happiness
-170
+170 How toAttain Eternal Happiness
 mind' (स्थित प्रज्ञ) and he alone who is "entirely free from desire,
 fear and anger" is ever 'liberated' (मुक्त).
 Remember: Attachment, desire, fear and anger appear only
@@ -6282,8 +6019,7 @@ to horrible tortures.
 <!-- Page 171 -->
 ## Page 171
 
-Animate or Inanimate-All is God
-171
+Animate or Inanimate-All is God 171
 Remember: No living being can escape the consequences
 of his or her doings. Therefore, perceiving the same Lord or
 the same Spirit in all, do good to all, gratify all, treat all with

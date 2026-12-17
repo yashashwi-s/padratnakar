@@ -4,7 +4,7 @@
 - **Original PDF asset:** [preeti-rasavatar-radha-baba-part-1__96.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/preeti-rasavatar-radha-baba-part-1__96.pdf)
 - **Decision:** `KEEP`
 - **Pages:** 1
-- **Conversion method:** Chanakya-to-Unicode (span-level font-aware via padratnakar convert_json.cjs)
+- **Conversion method:** Chanakya + Shree-Dev/AkrutiDev span-level decoder with visual-coordinate reading order (rotation-normalized, column-aware)
 
 ---
 

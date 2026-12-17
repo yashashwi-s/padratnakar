@@ -4,7 +4,9 @@
 - **Original PDF asset:** [look-beyond-the-veil__Look_Beyond_the_Veil.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/look-beyond-the-veil__Look_Beyond_the_Veil.pdf)
 - **Decision:** `KEEP`
 - **Pages:** 140
-- **Conversion method:** Direct text extraction (PyMuPDF, searchable English PDF)
+- **Conversion method:** Visual-coordinate PyMuPDF extraction + Shree-Dev/AkrutiDev decoding for embedded Sanskrit/Devanagari spans
+- **Note:** Secondary legacy font spans (TT2673O00, TT2676O00, 419 chars) decoded via verified Shree-Dev-0708/AkrutiDev mapping.
+- **Note:** Alankar ornamental divider spans normalized to `* * *`.
 
 ---
 
@@ -16,7 +18,6 @@
 <!-- Page 2 -->
 ## Page 2
 
-1
 || Shri Hari ||
 Look Beyond the Veil
 tvameva mata cha pita tvameva
@@ -27,6 +28,7 @@ By
 Hanumanprasad Poddar
 (Rendered into English by Shri C. L.Goswami
 and his associates)
+1
 
 <!-- Page 3 -->
 ## Page 3
@@ -36,7 +38,6 @@ and his associates)
 <!-- Page 4 -->
 ## Page 4
 
-3
 II Shri Hari II
 P R E F A C E
 This handy volume is a collection of a number of inspiring
@@ -67,12 +68,11 @@ followed with reverence, are sure to take them to lofty
 spiritual heights.
 The articles have also appeared in a number of handy
 volumes in Hindi and we are reproducing below the words
+3
 
 <!-- Page 5 -->
 ## Page 5
 
-4
-Look Beyond the Veil
 of the author himself introducing the very first volume to
 the readers:-
 "The mind is an ocean of thought-waves. Many such
@@ -99,177 +99,75 @@ the caption "Look Beyond the Veil" with the hope that it
 will be read with the same interest and benefit as the three
 preceding ones.
 Gorakhpur,
-Guru Purnima,
-- C. L. Goswami
+Guru Purnima, - C. L. Goswami
 1971.
+4 Look Beyond the Veil
 
 <!-- Page 6 -->
 ## Page 6
 
-5
 CONTENTS
-l.
-Look Beyond the Veil..............................................
-7
-2.
-God Alone Pervades All ..........................................
-9
-3.
-Nothing Apart from God .........................................
-11
-4.
-The Reality Behind Duality ....................................
-13
-5.
-Goal of Human Life ................................................
-16
-6.
-Life's Paramount Duty.............................................
-18
-7.
-Road to Bliss ...........................................................
-21
-8.
-Path to Permanent Peace .........................................
-23
-9.
-Real Happiness ........................................................
-25
-10.
-How to Be Eternally Happy? ..................................
-27
-11.
-Index of Greatness...................................................
-30
-12.
-Supreme Wealth ......................................................
-32
-13.
-Recall Your Reality .................................................
-34
-14.
-Realize Your True Nature ........................................
-36
-15.
-You Ever Abide in God ...........................................
-38
-16.
-Secret of Success .....................................................
-40
-17.
-Cultivate Faith in God .............................................
-42
-18.
-God is Ever Ready to Redeem ................................
-44
-19.
-God is the Source of Peace and Happiness .............
-46
-20.
-God's Grace-Your Great Refuge .............................
-48
-21.
-Refuge in God Averts All Calamities ......................
-51
-22.
-All Decrees of God are Equipped with Mercy........
-53
-23.
-Miseries and Joys as Aids to Bliss ..........................
-55
-24.
-Weal and Woe Both are God's Lilas ........................
-59
-25.
-Cultivate Continuous God-consciousness ...............
-62
+l. Look Beyond the Veil.............................................. 7
+2. God Alone Pervades All .......................................... 9
+3. Nothing Apart from God ......................................... 11
+4. The Reality Behind Duality .................................... 13
+5. Goal of Human Life ................................................ 16
+6. Life's Paramount Duty............................................. 18
+7. Road to Bliss ........................................................... 21
+8. Path to Permanent Peace ......................................... 23
+9. Real Happiness ........................................................ 25
+10. How to Be Eternally Happy? .................................. 27
+11. Index of Greatness................................................... 30
+12. Supreme Wealth ...................................................... 32
+13. Recall Your Reality ................................................. 34
+14. Realize Your True Nature ........................................ 36
+15. You Ever Abide in God ........................................... 38
+16. Secret of Success ..................................................... 40
+17. Cultivate Faith in God ............................................. 42
+18. God is Ever Ready to Redeem ................................ 44
+19. God is the Source of Peace and Happiness ............. 46
+20. God's Grace-Your Great Refuge ............................. 48
+21. Refuge in God Averts All Calamities ...................... 51
+22. All Decrees of God are Equipped with Mercy........ 53
+23. Miseries and Joys as Aids to Bliss .......................... 55
+24. Weal and Woe Both are God's Lilas ........................ 59
+25. Cultivate Continuous God-consciousness ............... 62
+5
 
 <!-- Page 7 -->
 ## Page 7
 
-6
-Look Beyond the Veil
-26.  Proceed God-ward from Childhood ...........................
-64
-27.
-Welcome All That Helps God-realization ...............
-67
-28.
-God is Attained by Desire .......................................
-69
-29.  Marks of Enlightenment .............................................
-72
-30.
-Wherein Lies Wisdom? ...........................................
-74
-31.
-How to Tread the God-ward Path ...........................
-76
-32.
-Recognize Your Own Nature ..................................
-79
-33.
-Expand Yourself ......................................................
-81
-34.
-Forget the Body, Seek the Self ................................
-83
-35.
-Do Not   Wait for a Favorable Time ........................
-85
-36.
-The Greatest Folly...................................................
-87
-37.
-Beware of Attachment .............................................
-89
-38.
-Attachment and Desire Mean Bondage...................
-91
-39.
-Man's Greatest Enemy.............................................
-93
-40.
-Renounce Desires: Seek God ..................................
-95
-41.
-Seek True Delight....................................................
-97
-42.
-Seek Not Sense-enjoyments But God .....................
-100
-43.
-Develop  Dispassion................................................
-103
-44.
-Mind the Mind.........................................................
-105
-45.
-Worship God by Serving All ...................................
-107
-46.
-Act for the Pleasure of God.....................................
-111
-47.
-Act Not Under Excitement ......................................
-115
-48.
-Realize the Lord within You ...................................
-117
-49.
-Pursue the Highest Interest......................................
-120
-50.
-Correct Your Own Self ............................................
-123
-51.
-An Alarm Signal......................................................
-126
+26. Proceed God-ward from Childhood ........................... 64
+27. Welcome All That Helps God-realization ............... 67
+28. God is Attained by Desire ....................................... 69
+29. Marks of Enlightenment ............................................. 72
+30. Wherein Lies Wisdom? ........................................... 74
+31. How to Tread the God-ward Path ........................... 76
+32. Recognize Your Own Nature .................................. 79
+33. Expand Yourself ...................................................... 81
+34. Forget the Body, Seek the Self ................................ 83
+35. Do Not Wait for a Favorable Time ........................ 85
+36. The Greatest Folly................................................... 87
+37. Beware of Attachment ............................................. 89
+38. Attachment and Desire Mean Bondage................... 91
+39. Man's Greatest Enemy............................................. 93
+40. Renounce Desires: Seek God .................................. 95
+41. Seek True Delight.................................................... 97
+42. Seek Not Sense-enjoyments But God ..................... 100
+43. Develop Dispassion................................................ 103
+44. Mind the Mind......................................................... 105
+45. Worship God by Serving All ................................... 107
+46. Act for the Pleasure of God..................................... 111
+47. Act Not Under Excitement ...................................... 115
+48. Realize the Lord within You ................................... 117
+49. Pursue the Highest Interest...................................... 120
+50. Correct Your Own Self ............................................ 123
+51. An Alarm Signal...................................................... 126
+6 Look Beyond the Veil
 
 <!-- Page 8 -->
 ## Page 8
 
-7
 Look Beyond the Veil
 Remember: The whole of this creation and all its
 activities are nothing else than God. It is God who
@@ -297,12 +195,11 @@ Remember: there are a variety of vessels made of
 clay, a variety of ornaments made of gold and toys,
 bearing various names and forms, made of sugar. But
 are all those vessels of clay anything other than clay?
+7
 
 <!-- Page 9 -->
 ## Page 9
 
-8
-Look Beyond the Veil
 Are all those gold ornaments anything apart from gold?
 And are those playthings of sugar anything but sugar,
 which is full of sweetness through and through? Just as
@@ -333,12 +230,11 @@ Who is eternally true and always present everywhere
 Remember: neither you have to fetch God from
 somewhere nor are you required to go anywhere for the
 sake of God. Detaching yourself from your name and
-Look Beyond the Veil
+8 Look Beyond the VeilLook Beyond the Veil
 
 <!-- Page 10 -->
 ## Page 10
 
-9
 form your gaze on your real self; and removing the veil
 of worldly names and forms, let God look at you. Really
 speaking, God stands ever realized.
@@ -351,6 +247,7 @@ own form. Realize I realize Him everywhere at every
 moment and attain the goal of your life. In fact, you
 have already attained it. Correct the error of refusing
 to believe that you have attained it.
+* * *
 God Alone Pervades All
 Remember: just as ice consists of water and water
 alone, an earthen jar consists of earth and earth alone, a
@@ -365,13 +262,11 @@ water; an earthen jar will cease to exist if there is no earth;
 a gold necklace will cease to exist if there is no gold and
 a piece of cloth will cease to exist if there is no yarn.
 Even so the world will cease to exist if there is no God.
-hhhhh
+9
 
 <!-- Page 11 -->
 ## Page 11
 
-10
-Look Beyond the Veil
 On the other hand, water continues to exist even when
 there is no ice; earth persists even when there is no
 earthen jar; gold is there even when there is no necklace
@@ -401,11 +296,11 @@ speedily realizes Him and becomes one with Him. This
 very God eternally resides in the transcendent regions
 consisting of Truth, Consciousness and Bliss, in the
 divine forms of Sri Maha Visnu, Sri Sada Siva, Sri Rama,
+10 Look Beyond the Veil
 
 <!-- Page 12 -->
 ## Page 12
 
-11
 Sri Krsna and so on - which are all supremely delightful
 and enchanting, are embodiments of Truth,
 Consciousness and Bliss and are endowed with a beauty
@@ -431,14 +326,12 @@ existences, subject to old age and death, and appearing
 only at an intermediate stage, they are essentially divine,
 eternal, absolutely real, beyond space and time and
 embodiments of Consciousness and Bliss.
-God Alone Pervades All
-hhhhh
+* * *
+God Alone Pervades All 11
 
 <!-- Page 13 -->
 ## Page 13
 
-12
-Look Beyond the Veil
 Nothing Apart from God
 Remember: the world is permeated by God-is full
 of Him in the same way as a gold necklace is full of
@@ -468,11 +361,11 @@ nothing remains and if water is taken away from the ice
 nothing is left as a residue. The name and form disappear;
 for it was gold that had assumed the name and shape of
 necklace and because it was water alone that had turned
+12 Look Beyond the Veil
 
 <!-- Page 14 -->
 ## Page 14
 
-13
 into a solid mass and became known as ice. In the same
 way, if God is withdrawn the world ceases to exist; it is
 in God Himself that the name and form of the world
@@ -503,17 +396,16 @@ of the world.
 Remember: just as in a rosary made of thread-
 beads strung on the same thread there is thread and
 thread alone, in the same way it is in God alone that the
-Nothing Apart from God
+Nothing Apart from God 13
 
 <!-- Page 15 -->
 ## Page 15
 
-14
-Look Beyond the Veil
 world exists and it is God alone who stands revealed in
 the form of the world. There is nothing else apart from
 Him. Realize this truth and become one with Him
 without any effort.
+* * *
 The Reality Behind Duality
 Remember: it is the personality of the Lord as
 united with His divine potency that is designated as His
@@ -536,12 +428,11 @@ Perpetually two (not only in the relative plane but in
 reality too), they are eternally one; and eternally one,
 they are perpetually two; perpetually apart, they are
 eternally identical; and eternally identical, they are
-hhhhh
+14 Look Beyond the Veil
 
 <!-- Page 16 -->
 ## Page 16
 
-15
 perpetually apart. They are always two in one and
 perpetually one in two.
 Remember: Brahma, which constitutes the
@@ -572,13 +463,11 @@ the Highest Reality and transcending all-is the Cause
 of all causes, all-pervading, interpenetrating all and the
 inner Controller of all. The same most subtle, ever
 undifferentiated, immutable non-dual Supreme Reality
-The Reality Behind Duality
+The Reality Behind Duality 15
 
 <!-- Page 17 -->
 ## Page 17
 
-16
-Look Beyond the Veil
 is the Source of all created beings, moving as well as
 stationary, nay, the sole material as well as the efficient
 Cause of the endless variety of substances. It lies
@@ -609,11 +498,11 @@ unceasing enjoyment of His own infinite presence,
 infinite wisdom, infinite lordship, infinite beauty and
 infinite charm goes on uninterrupted. He alone is
 sweetness-worth relishing and He Himself is the relisher.
+16 Look Beyond the Veil
 
 <!-- Page 18 -->
 ## Page 18
 
-17
 He is Goddess Laksmi and He Himself is Lord
 Narayana; He is Goddess Uma (Parvati) and He alone
 is Lord Maheswara; He is Sita and He Himself is Sri
@@ -623,6 +512,7 @@ of this potency; He is the beloved and He alone is the
 lover. This ever-delightful dual personality of His as
 well as His transcendent amorous pastime is eternal,
 real and everlasting.
+* * *
 Goal of Human Life
 Remember: a human being in the true acceptance
 of the term is he who is endowed with humanity. And
@@ -641,13 +531,11 @@ Remember: man is possessed of intelligence bestowed
 on him by God and he has been allowed freedom of action.
 Turning this intelligence and freedom of action to good
 account, he cannot only grow to be a superman or a god but
-hhhhh
+17
 
 <!-- Page 19 -->
 ## Page 19
 
-18
-Look Beyond the Veil
 can even attain the divine state, the supreme goal of human
 existence. If, on the other hand, he abuses this divine gift, he
 lapses into transgression and turns a veritable demon. He
@@ -678,11 +566,11 @@ to leave behind while departing from this world. You
 will then have no choice left to you but to repent.
 Remember: God-realization alone is the supreme
 end of your life. Therefore, perform all your duties for
+18 Look Beyond the Veil
 
 <!-- Page 20 -->
 ## Page 20
 
-19
 the sake of His pleasure alone. Constantly merged in
 His thought, worship Him with every act of yours. Do
 everything efficiently and well; make no slips. Do not
@@ -706,14 +594,12 @@ His presence in all creatures, propitiate Him through
 benevolent service to all. Never forget the goal of your
 human life and fulfill your human existence by attaining
 this goal before you leave this body.
-hhhhh
-Goal of Human Life
+* * *
+Goal of Human Life 19
 
 <!-- Page 21 -->
 ## Page 21
 
-20
-Look Beyond the Veil
 Life's Paramount Duty
 Remember: God is beyond all and yet embraces all. There
 is no space or time, no object or living being, no concept or
@@ -743,11 +629,11 @@ lived, it will be wrong to believe that the same will be of the
 nature of bliss alone. So long as there is a feeling of want lurking
 in your mind and so long as it is haunted by a desire to supply
 the wants, nothing can ever give pleasure to you. To tell you
+20 Look Beyond the Veil
 
 <!-- Page 22 -->
 ## Page 22
 
-21
 the truth, the soul can never be free from want until it has
 realized God-who is perfect, eternal, true and spiritual. The
 soul being an eternal part of God, it naturally craves for the
@@ -779,13 +665,11 @@ is the foremost and paramount duty of life.
 Remember: if due to negligence you keep your life
 engrossed in the fruitless and baneful enjoyments of the world,
 which are productive of sorrow alone, you are a great fool and
-Life's Paramount Duty
+Life's Paramount Duty 21
 
 <!-- Page 23 -->
 ## Page 23
 
-22
-Look Beyond the Veil
 you shall have to repent very much afterwards. But then there
 will be no remedy left in your hands. Therefore, do not lose
 this excellent opportunity in the shape of human birth, obtained
@@ -793,6 +677,7 @@ by you through Divine Grace-devote every single moment of
 it to efforts for God-realization; you will be blessed thereby
 and shall have achieved the purpose of your life by attaining
 eternal and perfect happiness.
+* * *
 Road to Bliss
 Remember: just as a fire does not get extinguished
 by adding fuel to and pouring ghee on it, on the other
@@ -813,12 +698,11 @@ perceive God, the Supreme Reality who is so proximate
 to us, and His integrally blissful character; and runs
 about in quest of it throughout the outside world.
 Therefore, try to divest your mind of all cravings.
-hhhhh
+22 Look Beyond the Veil
 
 <!-- Page 24 -->
 ## Page 24
 
-23
 Remember: hankering is overcome by contentment
 alone. Contentment is not synonymous with sloth or lack
 of industry or despondency born of frustration. Suppose
@@ -849,13 +733,11 @@ cry and with all your efforts. Enjoyment will be had by
 you according to your meritorious deeds performed in
 previous lives. In fact, you have to reap only that which
 has been sown by you.
-Road to Bliss
+Road to Bliss 23
 
 <!-- Page 25 -->
 ## Page 25
 
-24
-Look Beyond the Veil
 Remember: for the realization of Supreme Bliss it
 is necessary to give up all one's desires. He, however,
 who strives to attain desirelessness should first abstain
@@ -875,6 +757,7 @@ to conquer your desires. Strongly persuade yourself that
 there is no happiness in any living being or object of
 the world. Thus you will be easily able to give up all
 desires.
+* * *
 Path to Permanent Peace
 Remember: that so long as one's mind attaches
 importance to an object and is tempted by it, nay, so
@@ -882,12 +765,11 @@ long as its possession is supposed to be the sign of good
 fortune or God's grace and its absence is taken as a
 misfortune and its necessity is felt, and so long as its
 possession is supposed to be a source of joy and
-hhhhh
+24 Look Beyond the Veil
 
 <!-- Page 26 -->
 ## Page 26
 
-25
 fulfillment, one cannot be freed from desire-one cannot
 attain disinterestedness or desirelessness.
 Nobody can attain disinterestedness by merely
@@ -917,13 +799,11 @@ devoid of God, all enjoyments are really painful and
 sources of frightful agony. Then the mind will naturally
 cease to be drawn towards them.
 You may give no utterance to your conviction that
-Path to Permanent Peace
+Path to Permanent Peace 25
 
 <!-- Page 27 -->
 ## Page 27
 
-26
-Look Beyond the Veil
 the objects of senses are sources of pleasure; but you
 will not be able to overcome their temptation. You may
 go on repeating old age-and in all states such as waking
@@ -936,7 +816,7 @@ immortal life and thrown you into a vortex of illusion.
 The moment this illusion disappears the Self shines forth
 and eternal and immortal life, which is your very being,
 is attained.
-      Remember: the sensation of delight that is
+Remember: the sensation of delight that is
 experienced on the senses coming in contact with objects
 of enjoyment of one's liking is no real gratification. Such
 gratification, really speaking, is only instrumental in
@@ -955,11 +835,11 @@ are all transient and full of suffering. Dissociating
 yourself from them, learn to make the best use of them.
 Taking care not to be enslaved by the senses and sense-
 delights and overcoming likes and dislikes when you
+26 Look Beyond the Veil
 
 <!-- Page 28 -->
 ## Page 28
 
-27
 are able to subdue your senses, mind and body and make
 the best use of the sense-objects by duly devoting them
 to the service of the Lord through your completely
@@ -969,6 +849,7 @@ and then all your trials and tribulations will cease and
 your intellect will be established in God as a matter of
 course. You will come to realize true life and you will
 be freed from bondage forever.
+* * *
 How to Be Eternally Happy?
 Remember: so long as you identify yourself with
 the body or the name and regard the living beings or
@@ -987,13 +868,11 @@ make you unhappy and uneasy of mind. When a part of
 space is enclosed by four walls and a roof is built over
 them, it assumes the form of a room, which turns out to
 be small in comparison with some and large as compared
-hhhhh
+27
 
 <!-- Page 29 -->
 ## Page 29
 
-28
-Look Beyond the Veil
 to others. Where it is small, it accounts itself small and
 has consequently to cringe before the larger ones; and
 where it is large it deems itself large in comparison to
@@ -1024,11 +903,11 @@ upon the creatures and objects of this world as illusory
 like the objects seen in a dream, destroy the very
 foundation of mineness. And identify yourself with the
 eternal, uncaused and ever undeniable Supreme Reality
+28 Look Beyond the Veil
 
 <!-- Page 30 -->
 ## Page 30
 
-29
 known by the name of the Spirit or the Absolute. Even
 as the space enclosed within a room may get rid of the
 misconception about its separateness and smallness and,
@@ -1059,14 +938,12 @@ your life. If you do this, you will be able to attain
 everlasting happiness by betaking yourself to the Lord,
 who is an embodiment of eternal, true, perfect and
 infinite joy.
-How to Be Eternally Happy?
+How to Be Eternally Happy? 29
 
 <!-- Page 31 -->
 ## Page 31
 
-30
-Look Beyond the Veil
- Remember: then will your nasty wretchedness
+Remember: then will your nasty wretchedness
 caused by want of worldly things disappear and your
 dirty egotism engendered by the acquisition of
 ephemeral things vanish. A divine humility will manifest
@@ -1078,6 +955,7 @@ raise you to the exalted position of a servant, a divine
 attendant of the Lord, the Supreme Ruler of all the
 worlds, Who is your best friend and Who is so fond of
 His servants.
+* * *
 Index of Greatness
 Remember: the real prestige of a man lies in godly
 virtues manifested in every department of his life-in his
@@ -1093,12 +971,11 @@ dealings, and who are setting up a mean and depraved
 ideal before the world through their immoral acts, may
 for a while win false acclamation and esteem by
 overawing with their wealth and authority a section of
-hhhhh
+30 Look Beyond the Veil
 
 <!-- Page 32 -->
 ## Page 32
 
-31
 humanity who are generally vain flatterers, deluded and
 given to sensuous enjoyment. But they are bound to reap
 the terrible consequences of their misdeeds.
@@ -1111,7 +988,7 @@ honour, applause and reputation, further degrade him.
 And he can never elude the observation, laws and
 punishment of the Omnipotent Lord, who awards the
 fruit of all good and evil deeds.
-Remember:  a man may practice hypocrisy by
+Remember: a man may practice hypocrisy by
 pretending goodness and putting on the garb of a
 gentleman in order to cheat guileless folk, and may even
 succeed in his evil designs. But his dissimulation can
@@ -1128,13 +1005,11 @@ principal divine traits or divine virtues; fearlessness,
 purity of mind, fixity in Jnanayoga (spiritual wisdom),
 munificence (in its Sattvika form), control of the senses,
 Yajna (a tendency to worship God and perform sacrifices
-Index of Greatness
+Index of Greatness 31
 
 <!-- Page 33 -->
 ## Page 33
 
-32
-Look Beyond the Veil
 for His propitiation), habitual study of the Vedas and
 other scriptures and chanting of Divine Names, austerity,
 guilelessness, non-violence in thought, word and deed,
@@ -1145,7 +1020,7 @@ amiability, sense of shame in committing evil deeds,
 absence of frivolity, sublimity, forbearance, fortitude,
 external purity, bearing enmity to none and absence of
 self-esteem.
-Remember:  they who are endowed with the above-
+Remember: they who are endowed with the above-
 mentioned divine gifts shall secure their release from
 the bondage of mundane existence and attain God-
 realization thus realizing the goal of their human birth.
@@ -1153,7 +1028,7 @@ Contrary to this, they who possess the demoniac and
 devilish traits depicted earlier will not only meet with
 their downfall here but will be further involved
 interminably in the trammels of worldly existence.
-Remember:  the manhood of a man lies only in
+Remember: the manhood of a man lies only in
 adoring the Lord Himself and inducing others to do the
 same. On the other hand, he who is given to the pursuit
 of sensual pleasures alone is a veritable beast; while he
@@ -1161,14 +1036,14 @@ who resorts to violence, mendacity, unlawful means,
 hypocrisy and actions prohibited by the scriptures for
 the sake of obtaining sensuous enjoyment is a demon
 or devil in human garb.
-hhhhh
+* * *
+32 Look Beyond the Veil
 
 <!-- Page 34 -->
 ## Page 34
 
-33
 Supreme Wealth
-Remember:  he alone who is possessed of supreme
+Remember: he alone who is possessed of supreme
 wealth in the form of reverence for God, faith in God
 and practice of God-remembrance is a truly rich man
 and from this very wealth flow eternal peace, eternal
@@ -1194,12 +1069,11 @@ and happiness, even though he is impecunious in the
 eyes of the world. While the so-called millionaires, men
 in authority, rulers and leaders wail and weep, he
 constantly revels in his sublime and natural peace.
+33
 
 <!-- Page 35 -->
 ## Page 35
 
-34
-Look Beyond the Veil
 Remember: desire is a formidable fire, which
 blazes all the more furiously when successively fed with
 fuel and clarified butter in the form of sense-enjoyments.
@@ -1230,11 +1104,11 @@ Remember: worldly loss, however great, is no loss
 at all. It is only the want or non-acquisition of a worldly
 object or the destruction or disappearance of an object
 already in your possession that you regard as your loss.
+34 Look Beyond the Veil
 
 <!-- Page 36 -->
 ## Page 36
 
-35
 This loss you are bound to suffer nolens volens the
 moment you die. You may be the owner of countless
 invaluable things; nevertheless, on your death you will
@@ -1246,6 +1120,7 @@ its object. And that object will be realized only by giving
 up the attachment and infatuation for worldly objects
 and developing reverence for and faith in God, and
 practicing His adoration.
+* * *
 Recall Your Reality
 Remember: so long as you find delight in the
 pleasures of sense and so long as there exists in your
@@ -1262,13 +1137,11 @@ the Lord. Even if they pursue pleasures of the sense
 conformable to the teachings of the scriptures, they do
 it for the sake of the Lord alone. Such pleasures as are
 not agreeable to the Lord or appear even the least
-hhhhh
+35
 
 <!-- Page 37 -->
 ## Page 37
 
-36
-Look Beyond the Veil
 harmful to His adoration and remembrance, they
 forthwith renounce-even as one would give up food
 mixed with poison-however charming, delightful, sweet
@@ -1299,11 +1172,11 @@ your worldly duties only for show just like a man playing
 his allotted part in a drama. Never get attached to them in
 the least nor should you look upon any object or living
 being of the world as your own. As regards adoration of
+36 Look Beyond the Veil
 
 <!-- Page 38 -->
 ## Page 38
 
-37
 God, practice it with the utmost attachment and,
 withdrawing all your sense of possession from everything
 else; direct it exclusively towards the Lord. Be firmly
@@ -1333,16 +1206,14 @@ embodiment of bliss and your life will turn out to be a
 truly human life and get fulfilled. The globe will be
 blessed by your birth, by your very existence, and the
 universe will be hallowed thereby.
-Recall Your Reality
-hhhhh
+* * *
+Recall Your Reality 37
 
 <!-- Page 39 -->
 ## Page 39
 
-38
-Look Beyond the Veil
 Realize Your True Nature
-Remember:  you are an eternal part of the Supreme
+Remember: you are an eternal part of the Supreme
 Spirit, which is Truth, Consciousness and Bliss
 solidified. Nay, you are the very Spirit which is Truth,
 Consciousness and Bliss in essence. Birth and death,
@@ -1369,11 +1240,11 @@ no other than you.
 Remember: loss and gain, honour and ignominy,
 praise and scandal do not belong to you. Nothing is your
 own or foreign to you; there is no enjoyer or anything
+38 Look Beyond the Veil
 
 <!-- Page 40 -->
 ## Page 40
 
-39
 enjoyable in you. You are one and eternally established
 in your own self. All these are nothing but your own
 forms evolved by your own volition. There is nothing
@@ -1382,7 +1253,7 @@ Remember: you alone are the universe and you
 alone are beyond it; for you are no other than the eternal
 Supreme Spirit, which pervades and at the same time
 transcends all.
-Remember:  in the parlance of devotees you are
+Remember: in the parlance of devotees you are
 an eternal servant of your Deity. But beyond the Lord
 and His devotees there is no third entity even there.
 Standing duplicated, for enjoyment of sport, as the Lord
@@ -1404,13 +1275,11 @@ blissful, they remain full of dejection in spite of their
 being the immortal sons of Immortality personified,
 they keep dying again and again. It is the presence of
 such men that has rendered the world a home of
-Realize Your True Nature
+Realize Your True Nature 39
 
 <!-- Page 41 -->
 ## Page 41
 
-40
-Look Beyond the Veil
 perennial sorrow and ever transient.
 Remember: the human body has been vouchsafed
 to us only in order to enable us to emerge from the realm
@@ -1431,18 +1300,18 @@ attention.
 Remember: this is not a hard job; for here you have
 only to realize your true nature, which is a positively
 and eternally accomplished fact.
+* * *
 You Ever Abide in God
 Remember: God is always within you and you ever
 abide in Him. You are never disunited or torn away from
 God. But until you come to believe this truth, you fail
 to realize it and, haunted by baseless fear and considering
 yourself to be under the domination of Asurika Maya,
-hhhhh
+40 Look Beyond the Veil
 
 <!-- Page 42 -->
 ## Page 42
 
-41
 you remain terror-stricken, sullen, overwhelmed with
 grief and full of worry. That is why you continue to
 burn day and night with unrest and internal agony.
@@ -1472,13 +1341,11 @@ eternal, immortal and ever-growing.
 Remember: it is the prospect of acquiring agreeable
 objects in the world, receiving friendly treatment from
 living beings of this world and meeting with favourable
-You Ever Abide in God
+You Ever Abide in God 41
 
 <!-- Page 43 -->
 ## Page 43
 
-42
-Look Beyond the Veil
 circumstances in the world that constantly harasses you.
 Such expectation never brings joy; for it is entirely
 dependent on others, fleeting and full of sorrow. Rid
@@ -1488,7 +1355,7 @@ on earthly objects and circumstances persists, there will
 be no complete faith in God and without faith in God
 mental unrest and the sufferings that follow in its wake
 never come to an end.
-Remember:  during your lifetime you will have to
+Remember: during your lifetime you will have to
 wait for that moment, to reach that stage when and where
 all expectation from and reliance and dependence on
 worldly beings, objects and circumstances would cease.
@@ -1506,14 +1373,14 @@ from you. Put faith in this. The moment your faith grows
 strong you will begin to realize this fact; for it is a
 supreme truth. And the realization of this truth will
 divinize your life.
-hhhhh
+* * *
+42 Look Beyond the Veil
 
 <!-- Page 44 -->
 ## Page 44
 
-43
 Secret of Success
-Remember:  the whole secret of real peace, true
+Remember: the whole secret of real peace, true
 happiness and real success is faith in God or self-
 confidence. When you are assured that happiness, peace
 and success do not depend on external circumstances
@@ -1531,7 +1398,7 @@ responsibility of your well-being, immediate as well as
 future, that He is guarding you against every chance of
 a fall. Then a natural sense of fearlessness and
 carefreeness will dawn on you.
-Remember:  there is no shortcoming which you
+Remember: there is no shortcoming which you
 cannot get rid of; there is no hurdle which you cannot
 cross over and there is no situation which you cannot
 control. The only thing needed is faith in God, faith in
@@ -1539,12 +1406,11 @@ His grace and faith in His power.
 Remember: there is no enviable position which
 you cannot attain, no exalted state which is not real and
 no high level which you cannot reach. The entire success
+43
 
 <!-- Page 45 -->
 ## Page 45
 
-44
-Look Beyond the Veil
 relating to the future lies in your hands; only you must
 have faith in the unfailing grace of the Omnipotent Lord,
 Who is your supreme well-wisher for all time. You
@@ -1575,14 +1441,15 @@ the Supreme Ruler of all the spheres, is your friend,
 who wants nothing from you in return. He is ever ready
 to exalt you through His own consummate greatness.
 Repose faith in His mercy, have faith in His power,
+44 Look Beyond the Veil
 
 <!-- Page 46 -->
 ## Page 46
 
-45
 omniscience and motiveless goodwill and, conquering
 sins, adverse circumstances and hardships, attain true
 happiness, peace and success.
+* * *
 Cultivate Faith in God
 Remember: God is our inner controller, all-
 pervading and having eyes on all sides. You can neither
@@ -1594,7 +1461,7 @@ Remember: when you cannot entertain any thought
 without His knowledge, it is absolutely futile on your
 part to think that you have performed a certain act most
 secretly so that none can know of it.
-Remember:  really speaking, you have no
+Remember: really speaking, you have no
 unquestioning faith even in the existence of God. If you
 had such faith within you, you would have certainly
 felt that God knew and perceived each and every
@@ -1607,13 +1474,11 @@ respectable person or government official present, you
 cannot even think of doing an evil act there-in his
 presence. Who else could be more respectable and
 exercising a greater authority than God, the Ruler of all
-hhhhh
+45
 
 <!-- Page 47 -->
 ## Page 47
 
-46
-Look Beyond the Veil
 the spheres as well as of guardians-the Supreme Lord
 of the entire universe? Therefore, in His presence, at
 any rate you can never do any wrong. You however, do
@@ -1644,11 +1509,11 @@ depending on God in the same way as a suckling totally
 depends on the mother in every respect.
 Remember: God Himself will then take the whole
 responsibility of your perpetual well-being. The All-
+46 Look Beyond the Veil
 
 <!-- Page 48 -->
 ## Page 48
 
-47
 powerful God will look after and conserve everything
 conducive to your good already in your possession and
 will also procure whatever is essential for you and
@@ -1663,6 +1528,7 @@ in the existence, omnipresence, inner controllership,
 benevolence; omnipotence and infinite knowledge of
 God and throwing yourself entirely at His feet fulfill
 your human life thereby.
+* * *
 God is Ever Ready to Redeem
 Granted that the people of the world hold a good
 opinion about you; that you have earned a great
@@ -1676,13 +1542,11 @@ feelings.
 Remember: if you seek to cherish sublime thoughts
 and noble feelings independently instead of rearing them
 on the solid foundation of God, they will give rise to
-hhhhh
+47
 
 <!-- Page 49 -->
 ## Page 49
 
-48
-Look Beyond the Veil
 one stupendous evil in the shape of egotism, which will
 drive away all good ideas and noble feelings.
 Practice introspection, review the past and examine
@@ -1712,11 +1576,11 @@ He is the disinterested friend of all who breathe; the portals
 of His heart are ever open for all, you can fearlessly resort
 to His feet; but you are not doing so, precisely because
 you have no hatred for your evil traits, vicious thoughts
+48 Look Beyond the Veil
 
 <!-- Page 50 -->
 ## Page 50
 
-49
 and immoral habits. You have not only given them shelter
 in the sphere of your life but you love them, you recognize
 them as your companions. Nay, you are anxious to cherish
@@ -1746,14 +1610,12 @@ your sins have been wiped out: your sins and agonies,
 evil traits, ignoble thoughts and immoral habits have
 all disappeared; you have become My devotee. You can
 never fall. You are Mine and will continue to be Mine."
-God is Ever Ready to Redeem
-hhhhh
+* * *
+God is Ever Ready to Redeem 49
 
 <!-- Page 51 -->
 ## Page 51
 
-50
-Look Beyond the Veil
 God is the Source of Peace and
 Happiness
 Remember: God existed even when this world and
@@ -1767,7 +1629,7 @@ space and matter themselves are comprised in God.
 Nothing ever has any existence apart from God. God is
 full everywhere; in fact, everything exists in Him; nay,
 God and God alone exists.
-Remember:  there is no vice in the world or in its
+Remember: there is no vice in the world or in its
 animate and inanimate creation; the fault lies in your
 latent desire for the pleasures of sense, in your craving
 for enjoyment and in your attachment to the senses. If
@@ -1781,11 +1643,11 @@ of worship and loses its negligible entity in the exalted
 and infinite entity of God. Peace and happiness then
 become a part of your very being.
 Remember: you seek peace and happiness. In fact,
+50 Look Beyond the Veil
 
 <!-- Page 52 -->
 ## Page 52
 
-51
 everyone craves for them. But nobody seeks the abode
 of peace and happiness; on the other hand, people tread
 the opposite road. God is the real centre of all joy and
@@ -1805,7 +1667,7 @@ train but eventually destroys the house, the pleasures
 of sense too appear agreeable and delightful at the
 beginning, but are poisonous in effect and lead to
 terrible suffering.
-Remember:  although on acquiring objects of
+Remember: although on acquiring objects of
 enjoyment you forget yourself in the first instance
 and feel gratified, this gratification of yours is akin
 to that which a drunkard finds in his drunkenness.
@@ -1816,13 +1678,11 @@ the wine of enjoyment.
 Remember: a thing is found only where it exists.
 Oil is not extracted from sand, nor even from water.
 Darkness does not proceed from the sun. Sparks do not
-God is the Source of Peace and Happiness
+God is the Source of Peace and Happiness 51
 
 <!-- Page 53 -->
 ## Page 53
 
-52
-Look Beyond the Veil
 shoot forth from the moon. Even so peace and happiness
 cannot be had from any quarter other than God; for they
 exist nowhere else.
@@ -1840,6 +1700,7 @@ nor repose faith in anything other than God. Sense-
 objects coming in contact with them no longer remain
 objects of attachment but fill them with the sublime
 realization of God.
+* * *
 God's Grace -Your Great Refuge
 Remember: just as darkness disperses with the
 rising of the sun, even so life's trials and turmoil cease
@@ -1849,12 +1710,11 @@ Remember: the so-called troubles and difficulties
 exist only in your mind; it is your mind, steeped in
 carnality and viewing this phenomenal world as real,
 which creates around itself Cimmerian darkness. Armed
-hhhhh
+52 Look Beyond the Veil
 
 <!-- Page 54 -->
 ## Page 54
 
-53
 with the strength of Divine Grace, it gets disillusioned
 and cleansed of all impurities. Thereafter it never dreams
 of any trouble whatsoever; everywhere and at all times
@@ -1885,13 +1745,11 @@ miserable, unhappy, detested, humiliated, neglected,
 destitute or even filthy-this does not in any way lessen
 His love and affection for you. A doubt about its
 slackness would arise only in the event of a change in
-God's Grace -Your Great Refuge
+God's Grace -Your Great Refuge 53
 
 <!-- Page 55 -->
 ## Page 55
 
-54
-Look Beyond the Veil
 the nature of the Lord, the friend of all creatures. As the
 Lord Himself is eternally the same and uniform, so is
 His universal love, which constitutes His very nature.
@@ -1922,11 +1780,11 @@ the bestower of bliss, the centre of bliss, bliss
 personified. He can be reached only by His bounteous
 grace, and to that grace everybody has ever an
 indefeasible claim, inasmuch as it belongs to Him who
+54 Look Beyond the Veil
 
 <!-- Page 56 -->
 ## Page 56
 
-55
 is the natural Well-Wisher of all. If you regard it as
 something difficult to attain and over which you have no
 legitimate claim, then, you will surely remain deprived
@@ -1934,6 +1792,7 @@ of it. On the other hand, as soon as you lay claim to it, it
 will come to be in your possession and ending all your
 trials and tribulations will deluge your heart with an
 endless enrapturing ocean of supreme peace.
+* * *
 Refuge in God Averts All Calamities
 Remember: God is omnipotent, omniscient and
 your greatest friend. Have faith in Him: His grace will
@@ -1954,20 +1813,18 @@ potency of such remedies is limited and meager. God,
 on the other hand, is an inexhaustible storehouse of
 immense power; if you take refuge in Him and solely
 and entirely depend on Him, that vast divine power will
-hhhhh
+55
 
 <!-- Page 57 -->
 ## Page 57
 
-56
-Look Beyond the Veil
 begin to help you. When you can easily secure the help
 of an infinite and great power, why should you waste
 your time in running after a finite and trifling power?
 Remember: however great your calamities,
 however thick the gloom, however terrible your
 sufferings, however powerful your bondage, if you fall
-upon-entirely depend on the power of  Divine Grace,
+upon-entirely depend on the power of Divine Grace,
 you will find yourself resting in the abode of Bliss, which
 is free from all these.
 Remember: whenever the circumstances are
@@ -1991,11 +1848,11 @@ end to your adversity, calamities and difficulties. All
 that is needed is that you open out your heart to Him.
 Be not afraid; never harbour depressing thoughts in your
 mind. Never think that you have to wander in the
+56 Look Beyond the Veil
 
 <!-- Page 58 -->
 ## Page 58
 
-57
 wilderness of gloom, adversity and misfortune forever.
 It is a kind of sin to think like that in the kingdom of the
 All-blissful Lord.
@@ -2016,19 +1873,18 @@ nature and His kinship with you. Advance towards Him,
 depend on Him. By the great power of His grace you
 will be easily rid of all troubles, bondage and the
 darkness of ignorance.
+* * *
 All Decrees of God are Equipped
 with Mercy
 Remember: that alone comes to be and that alone
 is going to take place, which the ever-infallible, eternally
 vigilant and supremely just and all-merciful Lord, the
 molder of our destinies, has decreed. You can neither
-hhhhh
+57
 
 <!-- Page 59 -->
 ## Page 59
 
-58
-Look Beyond the Veil
 alter nor escape from it by any effort or strength of yours.
 Remember: however much you cry, or wail, fret
 or curse, rave or roar, nothing will avail. You must suffer
@@ -2058,11 +1914,11 @@ Remember: everybody in the world is seized with
 fear and tormented with grief; every living being and
 inanimate object here is perishable. Man is ever haunted
 by fear of destruction and he is agonized with grief when
+58 Look Beyond the Veil
 
 <!-- Page 60 -->
 ## Page 60
 
-59
 destruction actually befalls him. Everyone is troubled
 with the fear of losing that which one has come to regard
 as one's own, such as one's kith and kin, animals and
@@ -2091,14 +1947,12 @@ auspicious Lord- designed by His benignant will-take
 it to be supremely auspicious for you and, remaining
 ever grateful to the all-blissful Lord continue to dwell
 on His blessed thought.
-All Decrees of God are Equipped with Mercy
-hhhhh
+* * *
+All Decrees of God are Equipped with Mercy 59
 
 <!-- Page 61 -->
 ## Page 61
 
-60
-Look Beyond the Veil
 Miseries and Joys as Aids to Bliss
 Remember: a favourable or unfavourable
 circumstance is a conception of your own mind. The
@@ -2127,11 +1981,11 @@ own desire. Your wisdom, nevertheless, lies in exploiting
 both for your own real purpose.
 Remember: infliction of what you do not want goes
 by the name of misery in your vocabulary and
+60 Look Beyond the Veil
 
 <!-- Page 62 -->
 ## Page 62
 
-61
 acquisition of what you hanker after is termed as
 happiness. You know and believe that misery or
 misfortune is the outcome of sin and happiness is the
@@ -2162,13 +2016,11 @@ painful situation.
 Fourthly, conclude that it is in adversity that one is
 put in mind of God and develops a sort of distaste for
 the world. Hence, being a reminder of God and
-Miseries and Joys as Aids to Bliss
+Miseries and Joys as Aids to Bliss 61
 
 <!-- Page 63 -->
 ## Page 63
 
-62
-Look Beyond the Veil
 contributory to disinclination for the world your misery
 is a great blessing. "Taking refuge in God in this
 miserable plight, let me repeatedly remember Him and
@@ -2199,11 +2051,11 @@ be incurred by you in hankering and running after
 enjoyment will have to be bitterly repaid hereafter. Nay,
 your human life will have been wasted in consequence
 of your forgetting God. Which itself will be the greatest
+62 Look Beyond the Veil
 
 <!-- Page 64 -->
 ## Page 64
 
-63
 loss to you. Therefore, in order to convert your present
 happiness into a means of awakening thought of God,
 make up your mind to go on dedicating your happiness
@@ -2234,13 +2086,11 @@ unfavourable circumstances, they will prove helpful
 to you in attaining the real goal of your life, viz.,
 God-realization. Therefore, neither crave nor seek
 to alter any particular situation you may find
-Miseries and Joys as Aids to Bliss
+Miseries and Joys as Aids to Bliss 63
 
 <!-- Page 65 -->
 ## Page 65
 
-64
-Look Beyond the Veil
 yourself faced with. Make the most of whatever
 situation confronts you.
 Instead of visualizing any situation as
@@ -2249,6 +2099,7 @@ the Lord's Maya. Simply go on watching it and
 without being affected in the least by it, remain
 established in your real Self. In this way too you
 will be making the best use of your circumstances.
+* * *
 Weal and Woe Both are God's Lilas
 Remember: you are not the body! Hence you are
 neither subject to birth nor to death. It is body that
@@ -2267,12 +2118,11 @@ He alone is diseased. You are, really speaking, the Spirit
 beyond Matter, are ever free from malady; be established
 in your own being, the Spirit; be self-poised (ÒSß-SÍÓ).
 All the agonies attendant on the malady of
-hhhhh
+64 Look Beyond the Veil
 
 <!-- Page 66 -->
 ## Page 66
 
-65
 metempsychosis will come to an end. The ocean of
 mundane existence will get dry for you.
 Remember: if the world-process is a pastime of
@@ -2303,13 +2153,11 @@ neutralized in this way, rendering one pure to that extent.
 suffering; a distaste for worldly pleasures is aroused in
 him, he gets an idea of others' afflictions, is shorn of
 pride and put in mind of God, with the result that his
-Weal and Woe Both are God's Lilas
+Weal and Woe Both are God's Lilas 65
 
 <!-- Page 67 -->
 ## Page 67
 
-66
-Look Beyond the Veil
 mind gets purified. Judged from this point of view,
 sickness and suffering etc., purify one's body and mind
 as well as one's stock of Karma.
@@ -2339,11 +2187,11 @@ even of death, the rare good fortune of enjoying His
 sweet embrace is actually had.
 Remember: if it is imperative to undergo treatment
 in the form of taking medicine etc., with a view to
+66 Look Beyond the Veil
 
 <!-- Page 68 -->
 ## Page 68
 
-67
 counteracting a disease and hardship etc., according to
 one's As"rama or stage in life and circumstances, it
 should be taken in a disinterested spirit as a matter of
@@ -2358,6 +2206,7 @@ be undertaken for the pleasure of the Lord, for the sake
 of carrying out His behest or for implementing a decree
 of the Lord and not as impelled by any egotistic feeling,
 attachment or desire.
+* * *
 Cultivate Continuous God -
 Consciousness
 Remember: you never turn your eyes towards your
@@ -2370,13 +2219,11 @@ will naturally give rise to hatred for them and hatred
 ripens into malice. Malice seeks destruction or
 degradation; hence it culminates in enmity and violence.
 The result is that even after death enmity and violence
-hhhhh
+67
 
 <!-- Page 69 -->
 ## Page 69
 
-68
-Look Beyond the Veil
 continue in the lives to come, constantly giving rise to
 sin and agony.
 Remember: when you discover others' faults, their
@@ -2407,11 +2254,11 @@ depraved and everyone appears to you as your hater
 and enemy. Your life gets disquietened and your
 moments pass in perpetual agony.
 Mind you what is conducive to your supreme good
+68 Look Beyond the Veil
 
 <!-- Page 70 -->
 ## Page 70
 
-69
 is that you constantly think of God with your mind and
 perceive God and God alone in all, at every place and
 time with your eyes aided by reason and concept. Devote
@@ -2441,14 +2288,12 @@ disinterested love to all, recognizing them as so many
 manifestations or embodiments of the Deity; and fulfill
 your life by rendering disinterested service to all to the
 best of your ability.
-Cultivate Continuous God - Consciousness
-hhhhh
+* * *
+Cultivate Continuous God - Consciousness 69
 
 <!-- Page 71 -->
 ## Page 71
 
-70
-Look Beyond the Veil
 Proceed God - wards from
 Childhood
 Remember: human life is meant for the
@@ -2461,7 +2306,7 @@ of human life. This gross error should be scrupulously
 eschewed.
 Remember: you have been granted the privilege
 of a human birth only for attaining this Liberation
-(Mukti-cegefkeÌle) or God-realization. Therefore, life is to
+(Mukti-मुक्ति) or God-realization. Therefore, life is to
 be built up from the very childhood with this end in
 view. It is nothing but stupidity to believe that this is a
 pursuit suitable for the old. Who knows whether one
@@ -2477,12 +2322,12 @@ children in the knowledge of Brahma, the Absolute,
 through her very lullabies. Similarly, Prahlada's godlike
 mother, Kayadhu made it possible for Prahlada, while
 he was still in her womb, to receive instruction in the
+70 Look Beyond the Veil
 
 <!-- Page 72 -->
 ## Page 72
 
-71
-path of Devotion (Bhakti-YeefkeÌle) through the celestial
+path of Devotion (Bhakti-भक्ति) through the celestial
 Narada. In order that the air of a home should breathe
 the presence of God and exert a salutary effect on a
 child's mind, discourses on the Puranas were held in
@@ -2512,13 +2357,11 @@ once and away evil propensities, immoral conduct,
 vicious thoughts and unholy company and cultivate ideal
 virtues, an exemplary conduct, noble thoughts and the
 fellowship of godly people. Reverence, faith, obedience,
-Proceed God - wards from Childhood
+Proceed God - wards from Childhood 71
 
 <!-- Page 73 -->
 ## Page 73
 
-72
-Look Beyond the Veil
 discipline, well-regulated life, temperance, plain living
 and sense-control are the main factors helpful to such a
 course of life. Therefore, start developing these virtues
@@ -2543,12 +2386,12 @@ Remember: the utility of wealth, learning, might,
 manliness, eminence and prudence lies only in their
 being conducive to God-realization, otherwise, they are
 all useless and hurl one into the hell-fire.
-hhhhh
+* * *
+72 Look Beyond the Veil
 
 <!-- Page 74 -->
 ## Page 74
 
-73
 Welcome All That Helps God -
 realization
 Remember: the supreme and ultimate end of
@@ -2576,12 +2419,11 @@ welcome, charming and useful these obstacles in the
 form of living beings, material objects and
 circumstances may appear and bear a relation of the
 most loving affinity to you.
+73
 
 <!-- Page 75 -->
 ## Page 75
 
-74
-Look Beyond the Veil
 Remember: as regards living beings, material
 objects and circumstances which are helpful in
 realizing the summum bonum or the sole personal end
@@ -2612,11 +2454,11 @@ material objects and circumstances appearing attractive
 at first sight and possessing glamour of their own, you
 will fail to realize your summum bonum and will have
 frittered away your human life.
+74 Look Beyond the Veil
 
 <!-- Page 76 -->
 ## Page 76
 
-75
 Remember: to conceive a fondness for luxuries
 appearing attractive at first sight and to devote one's
 life to their pursuit, forgetting God, is just like partaking
@@ -2630,6 +2472,7 @@ end of human pursuit, make it a point to realize it at the
 earliest date. Herein lies your wisdom that constitutes
 your good fortune; that is the highest virtue and that is
 your paramount duty.
+* * *
 God is Attainable by Desire
 Remember: (1) God is attainable through desire.
 Of course, this desire should be of the nature of a want
@@ -2643,13 +2486,11 @@ will control the senses and purify the mind. Thus sins
 will not be committed.
 5) Feelings of attachment and aversion, enmity and
 antagonism, hope and the sense of ownership and the
-hhhhh
+75
 
 <!-- Page 77 -->
 ## Page 77
 
-76
-Look Beyond the Veil
 like will disappear even as one endeavors to realize God.
 Therefore, peace will reign in the heart even during the
 period of striving for God-realization.
@@ -2678,11 +2519,11 @@ enjoyments lack of control of the senses and mental
 impurity will grow, leading inevitably to the commission
 of new sins.
 5) With the desire and Endeavour for obtaining
+76 Look Beyond the Veil
 
 <!-- Page 78 -->
 ## Page 78
 
-77
 sense-enjoyments, attachment and aversion, enmity
 and antagonism, hope and sense of possession will
 continue to increase. This will keep the mind ever
@@ -2712,19 +2553,18 @@ Remember: Out of these two you can choose any
 one for yourself. One means the highest consummation
 of human life and liberation from the cycle of
 transmigration resulting in the attainment of eternal bliss.
-God is Attainable by Desire
+God is Attainable by Desire 77
 
 <!-- Page 79 -->
 ## Page 79
 
-78
-Look Beyond the Veil
 The other means complete failure of human life and the
 reaping of terrible miseries and torture while wandering
 in the cul-de-sac of metempsychosis. Remember: Life
 is fleeting. Death can come any moment. Success and
 eternal bliss must be a man's objective. Therefore, apply
 your life to that end and be rewarded.
+* * *
 Marks of Enlightenment
 Remember: he alone is a true man of wisdom,
 who is really established in the Self, and such a man
@@ -2746,12 +2586,11 @@ remaining bodily engaged in action or otherwise
 depends on his erstwhile disposition. Really
 speaking, he is ever actionless, because there is none
 in him to claim the doership of action.
-hhhhh
+78 Look Beyond the Veil
 
 <!-- Page 80 -->
 ## Page 80
 
-79
 Remember: an enlightened soul is undoubtedly
 beyond the pale of injunctions and interdictions; yet he
 is incapable of perpetrating acts prohibited by the
@@ -2765,11 +2604,7 @@ is entirely free from all desires and longings even of a
 dormant type, so that commission of sin by him is out
 of the question inasmuch as desire for sense-gratification
 is the only incentive to the commission of sins.
-Remember: 
-far 
-from 
-recognizing 
-the
+Remember: far from recognizing the
 pleasurableness of luxuries, the sinless mind of an
 enlightened soul located in the Self, sated in the Self,
 delighted in the Self and firmly established in the Self,
@@ -2782,17 +2617,15 @@ acts prompted by attachment or desire. If such acts
 continue to be performed by anyone, it must be concluded
 that true wisdom has not yet dawned on him.
 Remember: though untouched by action, the
-personality of an egoless Jnani (%eeveer) will survive and
+personality of an egoless Jnani (ज्ञानी) will survive and
 will be found to undergo both agreeable and disagreeable
-experiences according to good or evil Prarabdha (ÒeejyOe)
+experiences according to good or evil Prarabdha (प्रारब्ध)
 till the destiny responsible for his present life has been
-Marks of Enlightenment
+Marks of Enlightenment 79
 
 <!-- Page 81 -->
 ## Page 81
 
-80
-Look Beyond the Veil
 worked out. The body of an enlightened soul may remain
 entirely free from malady or continue to be most
 unhealthy. His personality may enjoy great honour and
@@ -2809,6 +2642,7 @@ the caprices of fate. But though properly handling each
 such situation, he remains absolutely unattached to and
 unaffected by it. His conviction is that all that meets the
 eye is false and possesses a relative existence only.
+* * *
 Wherein Lies Wisdom?
 Remember: they who nurse hatred and ill-will
 towards you, wrong and harm you, mar your interests
@@ -2820,12 +2654,11 @@ disservice with generosity and good offices. Disregard
 your own interests in order to safeguard theirs. You will
 get love and good offices from all quarters and your
 real interest will be served. Therein lies your wisdom.
-hhhhh
+80 Look Beyond the Veil
 
 <!-- Page 82 -->
 ## Page 82
 
-81
 Remember: the entire universe represents the
 cosmic body of one and the same God and you are a
 part of it. You have no separate interest, no separate
@@ -2856,13 +2689,11 @@ thoughts you will only be aggravating his wickedness
 and hatred even as by pouring oblations into the fire
 you cause it to flare up. This will prove harmful both to
 you and him. Your well-being consists in requiting his
-Wherein Lies Wisdom?
+Wherein Lies Wisdom? 81
 
 <!-- Page 83 -->
 ## Page 83
 
-82
-Look Beyond the Veil
 wickedness and hatred with love and good offices.
 Therein lies your wisdom.
 Remember: the more you think and conclude that
@@ -2891,12 +2722,12 @@ love. And as proximity to God develops the easier it
 becomes for you to perceive Him in all. Then you will
 see everywhere and in all nothing but God and His Divine
 virtues. Therefore do this alone. Herein lies your wisdom.
-hhhhh
+* * *
+82 Look Beyond the Veil
 
 <!-- Page 84 -->
 ## Page 84
 
-83
 How to Tread the God-ward Path?
 Remember: so long as your mind is attached to
 the pleasures of sense, so long as you are keen to retain
@@ -2925,20 +2756,19 @@ everything-degradation of the soul. How, then, can there
 be any divine grace in the attainment of objects that put
 God out of mind and thereby lead to a spiritual fall?
 Rather it is losing sight of the divine grace. Divine grace
+83
 
 <!-- Page 85 -->
 ## Page 85
 
-84
-Look Beyond the Veil
 is there only when the mind gets solely devoted to the
 thought of God.
 Remember: divine grace consists hi the
 uninterrupted and undivided thought of God. Thought
 of God, remembrance of God alone is real wealth; while
 forgetfulness of God is the greatest misfortune -
-efJeHeoes vewJe efJeHeoë mecHeoes vewJe mecHeoë~
-efJeHeod efJemcejCeb efJe<Ceesë mecHevveeje³eCemce=efle~~
+विपदो नैव विपदः सम्पदो नैव सम्पदः।
+विपद् विस्मरणं विष्णोः सम्पन्नारायणस्मृति॥
 "Worldly misfortune (in the shape of loss of men
 and money, honour and fame) is no misfortune and
 worldly prosperity (in the shape of their acquisition) is
@@ -2959,11 +2789,11 @@ So long as you are engaged in worshipping the pleasures
 of sense, you are removed from the God ward path.
 Remember: the Lord does not appear in a place
 stinking with the dirt of sensuality. Even if He comes,
+84 Look Beyond the Veil
 
 <!-- Page 86 -->
 ## Page 86
 
-85
 He goes into hiding. Therefore, cleanse your heart first;
 then you will be able to have a charming vision of the
 Lord therein.
@@ -2985,19 +2815,18 @@ there can be no greater loss than this. Every moment of
 your life should be devoted to the sweet and happy
 thought of the Lord; then alone is your life fulfilled and
 shall have reaped the highest good.
+* * *
 Recognize Your Own Nature
 Remember: the whole universe is a manifestation
 of God. God alone is the efficient cause of this entire
 cosmos; He alone is the material cause. The whole
 universe exists in God and He pervades the entire
 cosmos. But God is not exhausted by this universe; He
-hhhhh
+85
 
 <!-- Page 87 -->
 ## Page 87
 
-86
-Look Beyond the Veil
 extends beyond the universe too. Besides being
 transcendent, He is all-formed too.
 Remember: God ever exists in His entirety: He is
@@ -3028,18 +2857,18 @@ nature; He behaves like an ordinary mortal while
 continuing to be the Ruler of all the worlds, the suzerain
 Lord of all the spheres; He reveals Himself within space
 and time while actually existing beyond space and time;
+86 Look Beyond the Veil
 
 <!-- Page 88 -->
 ## Page 88
 
-87
 He manifests Himself in the form of various
 transformations even though transcending all
 transformations. Yet He does all this by dint of His
 blissful will. He is neither bound by action nor does He
 descend in matter as impelled by ties of Karma.
 Remember: the Lord not only transcends the three
-Gunas (iegCe) or modes of Prakrati (Òeke=Àefle) -is ever
+Gunas (गुण) or modes of Prakrati (प्रकृति) -is ever
 unqualified and devoid of form; He alone is the Maker
 of the universe, the Controller of His creation,
 all-pervading, qualified though formless; He alone
@@ -3063,13 +2892,11 @@ as pointed out above, you will continue to be burnt by
 the terrible fire of agony and restlessness caused by want
 even though you are blissful by nature.
 Remember: this agony of yours born of want will
-Recognize Your Own Nature
+Recognize Your Own Nature 87
 
 <!-- Page 89 -->
 ## Page 89
 
-88
-Look Beyond the Veil
 not be got rid of by any circumstances, condition, object
 or living being. In your pursuit after happiness in this
 world you will continue to be entangled by a series of
@@ -3077,6 +2904,7 @@ snares of infatuation and to be consumed by the fire of
 newer and newer wants. Therefore recognize your own
 nature and that of the Lord and realize the truth that the
 Lord is yours and you are the Lord's.
+* * *
 Expand Yourself
 Remember: the narrower and smaller the 'self and
 'self-interest', the greater the suffering, misery, agony,
@@ -3097,12 +2925,11 @@ extract oil from sand but have the adverse effect of
 perverting the mind and leading to sin.
 Remember: if the man whose 'self is confined to
 the 'name of the body' and the 'body' alone, ever performs
-hhhhh
+88 Look Beyond the Veil
 
 <!-- Page 90 -->
 ## Page 90
 
-89
 any noble act, it is only to hear his name being exalted
 to the skies and to secure homage to the mass of flesh
 and bones going under the name 'body'. A graceful and
@@ -3133,13 +2960,11 @@ they deserve our adoration and service; and considered
 from the point of view of Spirit, all are our own selves.
 Realizing this truth, expand your 'self let your own self
 embrace all entirely every moment. Then everybody's
-Expand Yourself
+Expand Yourself 89
 
 <!-- Page 91 -->
 ## Page 91
 
-90
-Look Beyond the Veil
 interest will become your own. Like the pure water of a
 running stream it will become unadulterated, pure and
 unsullied, and beneficent to all living beings.
@@ -3152,8 +2977,9 @@ conviction with you, whatever will be done by you will
 be an act of worship to the Lord; and being an act of
 worship every activity and movement of yours will
 become extremely holy and most propitious.
+* * *
 Forget the Body, Seek the Self
-Remember: the soul or Atma (Deelcee), which is the
+Remember: the soul or Atma (आत्मा), which is the
 knower of the mind, intellect, senses etc., and is the
 witness of every bodily activity, is eternal, real,
 spiritual, all-blissful, imperishable and immutable. The
@@ -3167,12 +2993,11 @@ enemies like lust and overwhelmed with joy and sorrow
 is only this that you have come to regard the body as
 your own self or something belonging to you. In fact,
 there exists no relation whatsoever between you and this
-hhhhh
+90 Look Beyond the Veil
 
 <!-- Page 92 -->
 ## Page 92
 
-91
 body, much less between you and the visible world. You
 have assumed your relationship with the body and thus
 you have come to be related with the world. And this
@@ -3203,13 +3028,11 @@ tribulations and obstacles. Such a life will no longer be a
 life of the flesh. It will be the eternal life of the spirit.
 Remember: it is because of your assuming
 relationship with the body that you find joy in the
-Forget the Body, Seek the Self
+Forget the Body, Seek the Self 91
 
 <!-- Page 93 -->
 ## Page 93
 
-92
-Look Beyond the Veil
 enjoyments of the world and love them, try to secure
 them and feel sorry on failing to get them; and it is for
 this very reason that you have begun to regard enemies
@@ -3232,12 +3055,12 @@ with the world or with any worldly object or body etc.;
 none of these is yours. Either you are the Spirit or God
 alone is yours and you bear an eternal, true, indissoluble
 and exclusive relationship with Him.
-hhhhh
+* * *
+92 Look Beyond the Veil
 
 <!-- Page 94 -->
 ## Page 94
 
-93
 Do Not Wait for a Favourable Time
 Remember: living beings, material possessions and
 circumstances-everything in this world is fleeting,
@@ -3247,7 +3070,7 @@ and that is why they lead to frustration alone every time.
 Remember: in the first place you cannot hope to
 secure living beings, material objects and circumstances
 of your liking; they will be available to you according
-to your past Karma (Prarabdha-ÒeejyOe) alone. Even if you
+to your past Karma (Prarabdha-प्रारब्ध) alone. Even if you
 get them, they will not abide for ever; they are sure to
 part from you or to perish. They too which fall to your
 lot will come to you only in part. In such circumstances
@@ -3266,12 +3089,11 @@ get attached to them nor regard them as your own nor
 hope or seek to derive gratification from them.
 Remember:God-realization or attainment of
 God-love is the sole end of your life. This human life
+93
 
 <!-- Page 95 -->
 ## Page 95
 
-94
-Look Beyond the Veil
 has been vouchsafed to you for that very end and all
 the resources and materials of this human body and
 human life have to be employed for that very end.
@@ -3302,11 +3124,11 @@ Remember: instead of seeking to foster or alter
 the living beings, material possessions and
 circumstances already secured by you, you would do
 well to apply yourself to God-remembrance or spiritual
+94 Look Beyond the Veil
 
 <!-- Page 96 -->
 ## Page 96
 
-95
 practice with those very living beings and so on and
 thereby proceed to make your human life a success. The
 man who scrupulously and lovingly, applies himself to
@@ -3320,6 +3142,7 @@ have thrown away the rare boon of a human life and
 stumbled into a deep abyss after having climbed up a
 high state (in the form of human birth, which is a
 passport for salvation).
+* * *
 The Greatest Folly
 Remember: if your life remains devoted to luxury,
 frustration will be the dominating note of your life,
@@ -3334,13 +3157,11 @@ Desire is a fire that always keeps burning you.
 Gratification of the senses stimulates desire in the same
 way as fire blazes forth when fed with fuel or clarified
 butter. Satiety will never come. And if no gratification
-hhhhh
+95
 
 <!-- Page 97 -->
 ## Page 97
 
-96
-Look Beyond the Veil
 is had, the frustrated desire itself will take the form of
 anger and bring about your total ruin. Thus
 disappointment and agony will continue to haunt you
@@ -3370,11 +3191,11 @@ Therefore, a man given over to luxury does not, truly
 speaking, even deserve to be called a human being.
 Considering this, give up your addiction to sense-
 gratification and be devoted to God.
+96 Look Beyond the Veil
 
 <!-- Page 98 -->
 ## Page 98
 
-97
 Remember: the moment devotion to God appears
 in you, you will no longer be required to change your
 routine of duties; on the other hand, every act of yours
@@ -3393,6 +3214,7 @@ wisdom, an ideal major virtue, an inexhaustible store
 of riches and an eternal fearless state. Therefore,
 ponder and, giving up the addiction to luxury, be
 devoted to God.
+* * *
 Beware of Attachment
 Remember: no creature living in this world can
 help using the objects of sense. Even a recluse who
@@ -3403,13 +3225,11 @@ does perceive the varied tastes such as sour and sweet;
 his tactile sense does distinguish between hard and soft,
 hot and cold and so on. How, then, can it be possible
 to eschew the objects of sense? Therefore, abstinence
-hhhhh
+97
 
 <!-- Page 99 -->
 ## Page 99
 
-98
-Look Beyond the Veil
 from such objects really means refraining from
 enjoying them with zest. Where there is no attachment
 the use of unnecessary and harmful objects of sense
@@ -3440,11 +3260,11 @@ he attains placidity or purity of mind, as a result of which
 all his sorrows come to an end and his reason gets firmly
 established in God.
 Remember: although it is true that you cannot
+98 Look Beyond the Veil
 
 <!-- Page 100 -->
 ## Page 100
 
-99
 avoid the use of sense-objects, enjoy such pleasures
 alone as may lead you towards God, the ultimate goal
 of your life. See pictures of the Lord as well as saints
@@ -3474,14 +3294,12 @@ any sense-object. Beware lest your mind be carried away
 by any of your senses towards any object. Subjugating
 your mind and senses, direct them to such objects alone
 as you think fit; never do anything as their slave.
-hhhhh
-Beware of Attachment
+* * *
+Beware of Attachment 99
 
 <!-- Page 101 -->
 ## Page 101
 
-100
-Look Beyond the Veil
 Attachment and Desire Mean
 Bondage
 Remember: attachment and desire mean bondage.
@@ -3509,11 +3327,11 @@ Desirelessness breaks asunder all the bonds of a man,
 while desire binds him with ever new chains, although
 their form may vary. A fetter is a fetter after all, be it of
 gold or iron.
+100 Look Beyond the Veil
 
 <!-- Page 102 -->
 ## Page 102
 
-101
 Remember: it is desire that leads a man to sin. Desire
 begets sins. Desirelessness leaves no room for sin.
 Remember: when it is clear that birth, existence and
@@ -3543,13 +3361,11 @@ allotted duty heartily enjoys this game. But he who comes
 to conceive an attachment for it or to entertain a longing
 for it gets badly entrapped. Therefore, continue to work,
 but never allow yourself to be caught in the trap.
-Attachment and Desire Mean Bondage
+Attachment and Desire Mean Bondage 101
 
 <!-- Page 103 -->
 ## Page 103
 
-102
-Look Beyond the Veil
 Remember: actions performed for the sake of God
 will be naturally auspicious-they will be invariably pious
 acts. They will be free from all talk of seizing others'
@@ -3559,6 +3375,7 @@ others nor will they ever prove harmful to anybody. They
 will naturally do good to the world; for service of the
 world consists in serving the Lord, who controls the
 internal feelings of all and appears as all.
+* * *
 Man's Greatest Enemy
 Remember: the root of all sins is the craving for
 sense-gratification. If the spirit remains awake, if the
@@ -3577,12 +3394,11 @@ again, which deludes him and leads him astray.
 Remember: this desire is most sinful; it is the
 greatest enemy of man. Once the mind of man is
 possessed by desire, his judgement is clouded in the
-hhhhh
+102 Look Beyond the Veil
 
 <!-- Page 104 -->
 ## Page 104
 
-103
 same way as fire is covered by smoke, a mirror by dirt
 or a foetus by the amnion.
 Remember: the desire is never satiated. The more
@@ -3612,13 +3428,11 @@ irresistible. The power of all these is insignificant and
 negligible in comparison with yours. Nay, the potency
 which appears to inhere in them flows from your own
 fountain of strength.
-Man's Greatest Enemy
+Man's Greatest Enemy 103
 
 <!-- Page 105 -->
 ## Page 105
 
-104
-Look Beyond the Veil
 Remember: the moment you assert your supremacy
 over the senses and the mind (your supremacy is already
 there, but you have forgotten your real self and recognize
@@ -3644,14 +3458,14 @@ are the eternal, pure and awakened self; that you are
 unconquerable, everlasting, immortal, uniform,
 immutable, constant, immovable, the ever true and
 supremely blissful.
-hhhhh
+* * *
+104 Look Beyond the Veil
 
 <!-- Page 106 -->
 ## Page 106
 
-105
 Renounce Desires: Seek God
-Remember:  that it does not lie within your power
+Remember: that it does not lie within your power
 to satisfy all your worldly desires. You may have any
 number of desires, but they will be never fulfilled if
 they are not destined to be fulfilled. On the other hand,
@@ -3678,12 +3492,11 @@ will be no more painful experience of imperfection
 or want, of suffering or unfavourable circumstances.
 Then everything will become auspicious and joy will
 be pervasive.
+105
 
 <!-- Page 107 -->
 ## Page 107
 
-106
-Look Beyond the Veil
 It should not be forgotten that even when the
 desirable objects are obtained their enjoyment will cease
 or they will perish, and thus ultimately they will cause
@@ -3714,11 +3527,11 @@ Remember: that the fate of man after his death is
 determined by the prevailing thought in his mind at the
 last moment. Accordingly, one hankering after worldly
 enjoyments is reborn in low species and abodes of
+106 Look Beyond the Veil
 
 <!-- Page 108 -->
 ## Page 108
 
-107
 suffering. And the devotee of God goes to His Adored
 or Blissful Abode.
 It should not be forgotten that you are never a free
@@ -3726,6 +3539,7 @@ agent in obtaining the desired objects of enjoyment, but
 you are quite free in renouncing desires and devoting
 yourself to God and His worship. It is, therefore, proper
 to renounce desires and cultivate devotion to the Lord.
+* * *
 Seek True Delight
 Remember: there are three kinds of delight in this
 world- (1) the delight of transgression, (2) the delight
@@ -3746,13 +3560,11 @@ The mind or reason of a man involved in error sees
 everything just the reverse of what it actually is. It
 recognizes virtue as sin, and sin as virtue; good as evil
 and evil as good; righteousness as unrighteousness and
-hhhhh
+107
 
 <!-- Page 109 -->
 ## Page 109
 
-108
-Look Beyond the Veil
 unrighteousness as righteousness. Hence he naturally
 commits novel sins with great zeal and zest and feels
 proud and exalted at heart on having done so. That is
@@ -3783,11 +3595,11 @@ concentration of mind, pursuing the Yoga of
 Disinterested Action and Knowledge and other spiritual
 disciplines and, when essential, even performing actions
 involving wild excitement, without attachment and
+108 Look Beyond the Veil
 
 <!-- Page 110 -->
 ## Page 110
 
-109
 seeking for fruit, nay, for the pleasure of God alone-as
 an act of worship to Him, and with one's thought
 constantly fixed on God and while observing the laws
@@ -3818,19 +3630,18 @@ sufferings, torments and hardships, which are
 multiplying day by day.
 Remember: to dream of enjoying real peace and
 happiness so long as your life is steeped in error, is to
-Seek True Delight
+Seek True Delight 109
 
 <!-- Page 111 -->
 ## Page 111
 
-110
-Look Beyond the Veil
 indulge in the vain hope of getting coolness while sitting
 close to a blazing fire.
 Remember: true, undying and absolute bliss or
 delight, which is perennial, pure and sweet, is found in
 Sri Bhagvan alone, because Sri Bhagvan Himself is real
-delight personified- ’jmees Jew meë“
+delight personified- “रसो वै सः”
+* * *
 Seek Not Sense-enjoyments But God
 Remember: so long as there lurks in your mind a
 belief in the reality of sense-delights, so long as you
@@ -3843,7 +3654,7 @@ step. In this way adoration of God on your part will
 give place to worship of luxury. Even if you hymn His
 praises and pray to Him or remember and worship Him
 that will be only as a means of securing luxury.
-Remember: prayer and  eulogy of God,
+Remember: prayer and eulogy of God,
 remembrance and worship of God, even if carried on
 as a means of securing sense-gratification, is neither
 sinful nor worth giving up; nor is God-remembrance
@@ -3851,12 +3662,11 @@ or worship useless. On the other hand, it must be
 continued at all events, in whatever form and from
 whatever motive it done, and is supremely beneficial
 too. Yet true worship or adoration of God is that alone
-hhhhh
+110 Look Beyond the Veil
 
 <!-- Page 112 -->
 ## Page 112
 
-111
 which is practiced for its own sake and goes on
 automatically without interruption.
 Remember: practice of adoration is one thing, and
@@ -3887,13 +3697,11 @@ luxury that was being worshipped for the sake of luxury
 under the name of God.
 Remember: a man practicing adoration for the sake
 of enjoyment would not take to the worship of God even
-Seek Not Sense-enjoyments But God
+Seek Not Sense-enjoyments But God 111
 
 <!-- Page 113 -->
 ## Page 113
 
-112
-Look Beyond the Veil
 on securing the enjoyment sought by him; for the
 attainment of luxury does not eradicate the craving for
 enjoyment. Even as fire grows stronger and more
@@ -3918,14 +3726,14 @@ you into demoniac wombs and subject you to frightful
 torments in hell. Therefore, make an attempt to banish
 the world from your mind and relinquish all hopes of
 deriving joy from the objects of sense. "In the absence
-of expectation lies supreme felicity-’vewjem³eb Hejceb megKeced“ Here
+of expectation lies supreme felicity-“नैरास्यं परमं सुखम्” Here
 you have the recipe.
-hhhhh
+* * *
+112 Look Beyond the Veil
 
 <!-- Page 114 -->
 ## Page 114
 
-113
 Develop Dispassion
 Remember: you wanted to enjoy pleasure in the
 world, but could not. In fact, the world itself is devouring
@@ -3954,12 +3762,11 @@ Remember: sense-enjoyment is always beset with
 the fear of destruction; dispassion, on the other hand, is
 ever immune from fear. Gratification of the senses is
 attended with slavery, while dispassion is characterized
+113
 
 <!-- Page 115 -->
 ## Page 115
 
-114
-Look Beyond the Veil
 by independence. Again, dispassion is not insipid; it
 possesses a peculiar sweetness in the shape of
 contentment. Dispassion does not convert the heart into
@@ -3974,7 +3781,7 @@ you to drink the nectar of divine love and also induces a
 disinclination for and indifference towards the
 enjoyment of sense-delights, which keep away the nectar
 of divine love.
- Dispassion means total absence of thirst or craving
+Dispassion means total absence of thirst or craving
 for all the enjoyments of this or the other world whether
 seen or heard of.
 Remember: as night and the sun cannot co-exist
@@ -3983,18 +3790,18 @@ luxuries and God-love cannot exist together. Aversion
 to the pleasures of sense is extremely necessary for the
 sprouting of Divine Love as aversion to the pleasures
 of sense engenders God-love.
-Remember: Vairagya (dispassion-Jewjeie) is of two
-types- higher (Para-Heje) and lower (Apara-DeHeje). The
+Remember: Vairagya (dispassion-वैराग) is of two
+types- higher (Para-परा) and lower (Apara-अपरा). The
 aversion one feels for the enjoyments of this world on
 perceiving the agony and evils inherent in them is
-referred to as the lower type of Vairagya (Jewjeie); whereas
+referred to as the lower type of Vairagya (वैराग); whereas
 the natural aversion that one feels for the chaffy
 substances of this world consequent on the realization
+114 Look Beyond the Veil
 
 <!-- Page 116 -->
 ## Page 116
 
-115
 of God, the only True Substance, or on developing love
 for God is known by the name of Para Vairagya.
 Remember: renunciation of pleasures of sense that
@@ -4013,6 +3820,7 @@ Attachment is an attitude of the mind and hence it is
 shaken off by the mind alone. For real spiritual progress
 such non-attachment is the most essential and supreme
 mental discipline.
+* * *
 Mind the Mind
 Remember: if your destination lies towards the east
 and you set forth westwards you will keep receding from
@@ -4021,13 +3829,11 @@ give the reins to thoughts of sensuous enjoyments, the
 former will get remoter and remoter from you and your
 life will meet with no success in this direction.
 Remember: a man gets molded according to the
-hhhhh
+115
 
 <!-- Page 117 -->
 ## Page 117
 
-116
-Look Beyond the Veil
 trend of his thoughts. Continuing to think of sense-
 enjoyments, he gets immersed in them and then
 identified with them; while thinking of God at all times,
@@ -4057,12 +3863,12 @@ Divine virtues, contemplation on the substance and
 essential character of God, conversing about God and
 other such pursuits accentuate the thought of God. And
 the more you dwell on the thought of God the more will
-you experience a stream of Satvika (meeeflJekeÀ) joy and peace
+you experience a stream of Satvika (सात्विक) joy and peace
+116 Look Beyond the Veil
 
 <!-- Page 118 -->
 ## Page 118
 
-117
 flowing in your heart, which will take you nearer and
 nearer to God.
 Remember: the thought of the world goes on filling
@@ -4084,33 +3890,32 @@ Remember: whereas contemplation upon the erotic
 sentiment figuring in the Lord as well as on His amorous
 sports proved to be the holiest and an unfailing means
 of enjoying the nectar of unalloyed and transcendent
-love of God in the case of Sukadeva (MegkeÀosJe), Lord
-Chaitanya (®ewlev³e ceneÒeYeg), Sanatana (meveeleve) and Rupa
-Goswami (ªHe ieesmJeeceer), Suradasa (metjoeme), Nandadasa (vevooeme)
+love of God in the case of Sukadeva (शुकदेव), Lord
+Chaitanya (चैतन्य महाप्रभु), Sanatana (सनातन) and Rupa
+Goswami (रूप गोस्वामी), Suradasa (सूरदास), Nandadasa (नन्ददास)
 and other such lovers of God, who were all averse to
 the pleasures of sense, nay, it constituted their very life,
 such contemplation is likely to awaken and accentuate
 the craving for enjoyment in the mind of persons
 addicted to luxuries and given to the gratification of
 their senses, and prove conducive to their abject
-Mind the Mind
+Mind the Mind 117
 
 <!-- Page 119 -->
 ## Page 119
 
-118
-Look Beyond the Veil
 degradation. Therefore be cautious. Be introspective and
 constantly vigilant lest your mind gets contaminated by
 the least craving for sense-enjoyment.
+* * *
 Worship God by Serving All
 [1]
-Remember:  that everything in the world is an
+Remember: that everything in the world is an
 embodiment of God and He resides in all objects. Not
 only in human beings, but in animals, birds, worms and
 moths, and even in all inanimate objects He is present.
-The great Yogi (³eesieer), Kavi (keÀefJe), says in Srimad
-Bhagavata (Þeerceod YeeieJele) that ether, air, fire, water, earth,
+The great Yogi (योगी), Kavi (कवि), says in Srimad
+Bhagavata (श्रीमद् भागवत) that ether, air, fire, water, earth,
 stars and planets, living beings, the four quarters, trees,
 herbs, rivers, oceans-all constitute the body of God; and
 knowing this, one should devotedly bow down to them
@@ -4126,12 +3931,11 @@ the world. Look upon yourself as a devoted servant.
 It should be remembered that there are seven classes
 of men. The best of them are those who sacrifice their
 interest for the good of others. Next to them are those
-hhhhh
+118 Look Beyond the Veil
 
 <!-- Page 120 -->
 ## Page 120
 
-119
 who help others without any loss to themselves. In the
 third category are placed all those persons who,
 regardless of others' interests, promote their own; and
@@ -4162,14 +3966,12 @@ all times worship God through every action of theirs.
 It should be remembered that a vision of the Divine is
 seen everywhere when God's presence is realized in every
 being. And then all actions manifest the Divine Sport.
-Worship God by Serving All
+Worship God by Serving All 119
 
 <!-- Page 121 -->
 ## Page 121
 
-120
-Look Beyond the Veil
-Remember:  that none will appear alien to you
+Remember: that none will appear alien to you
 when you have realized God's presence everywhere and
 at all times. In that state enmity and discord, desires
 and cravings, attachment and aversion, and other such
@@ -4198,11 +4000,11 @@ gifts to himself, they rot like stored up seeds. To him,
 however, who shares them with others they return in an
 enhanced measure like seeds scattered in a rich soil.
 Remember: if you befriend others, share their
+120 Look Beyond the Veil
 
 <!-- Page 122 -->
 ## Page 122
 
-121
 suffering, comfort them in their anguish, ever treat them
 with love, servitude, sympathy and magnanimity, you
 will be able to win the whole world. You will continue
@@ -4226,21 +4028,21 @@ of service to the Lord, visualizing His presence in all,
 or for the sake of His pleasure alone, you will attain
 God-realization and develop love for Him-which is
 something very rare- through this very discipline.
-Remember:  this existence of yours is never
+Remember: this existence of yours is never
 intended to afflict anyone, to rob others of their joy and
 subject them to hardship. Such a life is characteristic of
 ogres alone. You are a human being. Your life is meant
 for service alone- for gratifying all even at the cost of
 whatever you have. Then alone you deserve to be called
 a human being; there lies the glory of your human life;
+121
 
 <!-- Page 123 -->
 ## Page 123
 
-122
-Look Beyond the Veil
 and the consummation of human life lies in accepting
 this glory for the sake of His pleasure alone.
+* * *
 Act for the Pleasure of God
 [1]
 Know it for certain: all that has been given to you
@@ -4266,12 +4068,11 @@ upon Himself the whole responsibility of looking after
 and maintaining them and has relieved you of the
 burden. If you feel like that, you are rid of all worries
 and anxieties. If the Lord allots to you some other work,
-hhhhh
+122 Look Beyond the Veil
 
 <!-- Page 124 -->
 ## Page 124
 
-123
 well and good; otherwise, think of Him with a care-free
 mind and attain the goal of your life.
 Swayed by the ego, however, if you do not accept
@@ -4302,13 +4103,11 @@ accuse Him of gross injustice and proclaim your
 intention to revolt against Him.
 The Lord again smilingly observes: "Look here, My
 boy! nothing really speaking, belonged to you nor does
-Act for the Pleasure of God
+Act for the Pleasure of God 123
 
 <!-- Page 125 -->
 ## Page 125
 
-124
-Look Beyond the Veil
 anything belong to you. Drunk with the wine of
 infatuation you falsely arrogate all these things to you
 and lay the blame at My door. Besides, taking these
@@ -4339,11 +4138,11 @@ type of miseries. Contact of the senses with their objects
 accompanied by a desire to enjoy them appears sweet as
 nectar itself in the beginning. But ultimately it proves
 baneful as poison-as a sweetmeat mixed with a poisonous
+124 Look Beyond the Veil
 
 <!-- Page 126 -->
 ## Page 126
 
-125
 substance like arsenic. Therefore, never indulge in the
 objects of senses with a desire to relish them.
 Remember: if your senses are under your control
@@ -4374,13 +4173,11 @@ be the same, results differ with a difference in attitude.
 Remember: if you enjoy the various objects with
 your senses only for the pleasure of God, for His
 gratification and worship, every activity of your senses
-Act for the Pleasure of God
+Act for the Pleasure of God 125
 
 <!-- Page 127 -->
 ## Page 127
 
-126
-Look Beyond the Veil
 turns into His worship and proves to be the supreme cause
 of His gratification. Then your seeing, hearing, tasting,
 smelling and touching, nay, every activity of yours takes
@@ -4410,12 +4207,12 @@ get initiated by all sorts of errors and flaws and such
 actions will acquire the name of sin. As a result you will
 be landed in misery and whoever will walk in your
 footsteps will likewise incur sin and undergo suffering.
-hhhhh
+* * *
+126 Look Beyond the Veil
 
 <!-- Page 128 -->
 ## Page 128
 
-127
 Act Not Under Excitement
 Remember: that a hasty action done under an
 impulse or excitement proves very harmful and later
@@ -4443,12 +4240,11 @@ the scriptures, to injure or torment others, or commit a
 sin, postpone the action. Discrimination will assert itself
 after some time and it will then turn your mind and save
 you from a great evil and its terrible consequences.
+127
 
 <!-- Page 129 -->
 ## Page 129
 
-128
-Look Beyond the Veil
 Note that if you happen to know any fault of
 anybody, is he a friend, relation, kinsman or servant or
 a woman; do not expose it then and there. Judge it well
@@ -4471,12 +4267,12 @@ guilty. You must realize the anguish that your action
 will cause to him. Think how restless you would be to
 establish your innocence and how deeply wounded you
 would be if falsely blamed or accused.
-hhhhh
+* * *
+128 Look Beyond the Veil
 
 <!-- Page 130 -->
 ## Page 130
 
-129
 Realize the Lord within You
 Remember: time and effort are needed for
 contracting relationship with worldly objects and beings.
@@ -4505,12 +4301,11 @@ Him and will get united with Him. You will secure
 admittance into the realm of His transcendent sports as
 a matter of course.
 Remember: the aforesaid Lord is always yours and
+129
 
 <!-- Page 131 -->
 ## Page 131
 
-130
-Look Beyond the Veil
 you ever belong to Him. This relationship of yours is
 eternal and indissoluble; but you are oblivious of it. That
 is why, cribbing yourself within a small compass and
@@ -4541,11 +4336,11 @@ poison of sense-enjoyment.
 Look here: going a bit deeper, turn your eyes
 towards the Lord and develop an inclination to turn
 yourself towards Him. Then His spontaneous grace will
+130 Look Beyond the Veil
 
 <!-- Page 132 -->
 ## Page 132
 
-131
 shower forth and you will as a matter of course be
 enriched with a complacent, peaceful, unblemished,
 sinless, eternal, energetic, supremely sweet and
@@ -4566,6 +4361,7 @@ to these beings, objects and circumstances; look up to
 God! Then all agreeability as willed by the Lord will
 automatically appear and kiss your soles and your agony
 as well as its causes will be wiped out for ever.
+* * *
 Pursue the Highest Interest
 Remember: the luxuries of this world stand on an
 equal footing with children's playthings. Even as
@@ -4573,13 +4369,11 @@ children sport with glass balls of various colours and
 toys of clay, stone or metal, conceive attachment for
 and a feeling of ownership with regard to them, grieve
 and cry on the toys being wrested from them or being
-hhhhh
+131
 
 <!-- Page 133 -->
 ## Page 133
 
-132
-Look Beyond the Veil
 destroyed, get angry with those who snatch or destroy
 their playthings, quarrel and contend with them, resent
 their being insulted and seek to be avenged for it, you
@@ -4610,11 +4404,11 @@ ties with them and conceive attachment for them and
 entertain a feeling of mineness with regard to them. One
 sorrow is followed by another new unpleasant situation
 and one bondage is followed by another new bondage.
+132 Look Beyond the Veil
 
 <!-- Page 134 -->
 ## Page 134
 
-133
 In the event of fellow travelers quarrelling and hating
 or entering into hostility with one another, turmoil, strife
 and affliction ensue and in some cases where litigation
@@ -4644,23 +4438,21 @@ service all the time. Every breath, every thought and
 every activity of your life, nay every object belonging
 to you should be employed in the service of God alone.
 There alone lies their utility. Otherwise they are not only
-useless but a positive evil (DeveLe&).
-Pursue the Highest Interest
+useless but a positive evil (अनर्थ).
+Pursue the Highest Interest 133
 
 <!-- Page 135 -->
 ## Page 135
 
-134
-Look Beyond the Veil
 Remember: whatever moment, whatever thought
 and whatever action of your life is devoted to the service
-of God serves your interest (DeLe&) in the real acceptance
+of God serves your interest (अर्थ) in the real acceptance
 of the term- and this interest alone constitutes your
-highest interest (HejceeLe&). That which is made use of in
+highest interest (परमार्थ). That which is made use of in
 procuring and attaining innocent enjoyment is futile
-(J³eLe&), while that which is devoted to the attainment and
+(व्यर्थ), while that which is devoted to the attainment and
 enjoyment of sinful and forbidden luxuries is absolutely
-accursed-a positive "evil" (DeveLe&). Forswear an "evil" at
+accursed-a positive "evil" (अनर्थ). Forswear an "evil" at
 all events, wholly abjure it. Relinquish even that which
 is "useless" inasmuch as your life is wasted by pursuing
 it; and pursue that alone which constitutes your real
@@ -4668,8 +4460,8 @@ it; and pursue that alone which constitutes your real
 "Highest Interest".
 Remember: that is why an exalted soul has
 interpreted the four categories of Bhaktas enumerated
-in the Gita, viz., "Arta (Deele&)", "Jijnasu (efpe%eemeg)", "Artharthi
-(DeLee&Leer)" and "Jnani (%eeveer)" in the following senses in order
+in the Gita, viz., "Arta (आर्त)", "Jijnasu (जिज्ञासु)", "Artharthi
+(अर्थाथी)" and "Jnani (ज्ञानी)" in the following senses in order
 of sequence. A devotee of the "Arta" type is he who is
 extremely impatient, pining with grief-sheds tears of
 grief in his eagerness, to realize God, Who constitutes
@@ -4683,15 +4475,16 @@ devotee of the "Artharthi" type is he who is seized with
 a most passionate and exclusive longing to realize God,
 his only "interest". And a "Jnani" (enlightened) type
 of devotee is he who has already found and realized
+134 Look Beyond the Veil
 
 <!-- Page 136 -->
 ## Page 136
 
-135
 God. Therefore, earn you the title of a true "Artharthi"
 by conceiving a longing for that alone which
 constitutes your real "interest". God alone represents
 that real interest of yours.
+* * *
 Correct Your Own Self
 Remember: Society is the name of a body of
 individuals, while a number of societies go to make
@@ -4715,13 +4508,11 @@ any civilized society. He delivers speeches, writes
 articles and books, frames rules for conduct, enacts laws
 but does not view them with disfavour himself nor
 despises them nor seeks to renounce them. How can
-hhhhh
+135
 
 <!-- Page 137 -->
 ## Page 137
 
-136
-Look Beyond the Veil
 society be purged of them, how can society be reformed
 in such circumstances?
 Remember: so long as man does not despise evil
@@ -4740,7 +4531,7 @@ society. Society will be reformed and through the
 reformation of societies the world itself will be reformed.
 Remember: man is endowed with three principal
 instruments of actions-intellect, mind and body. Of these
-intellect or reason (Buddhi-yegef×) is the most important.
+intellect or reason (Buddhi-बुद्धि) is the most important.
 Buddhi alone drives the chariot of the body and
 determines the path to be followed by it. When reason
 begins to put him on the wrong scent and to pronounce
@@ -4752,11 +4543,11 @@ the mind and his bodily activities too will be free from
 guilt. The individual will then be automatically
 reformed. The reformation of the world consists in the
 reformation of the individual alone.
+136 Look Beyond the Veil
 
 <!-- Page 138 -->
 ## Page 138
 
-137
 Remember: the fire of discord that is raging in the
 world today, the undesirable developments that are
 taking place everywhere from an humble cottage to the
@@ -4784,14 +4575,12 @@ put faith in the potency of His Grace. Putting an end
 to all the obstacles in your way it will speedily push
 you ahead. Then your society and nation, nay, the world
 itself will be automatically reformed.
-Correct Your Own Self
-hhhhh
+* * *
+Correct Your Own Self 137
 
 <!-- Page 139 -->
 ## Page 139
 
-138
-Look Beyond the Veil
 An Alarm Signal
 Hie thee hence! Get away from this huge
 conflagration of Maya quickly. Lo! The terrible flames
@@ -4815,7 +4604,8 @@ Nay, you will be rid of all fear and become immortal.
 Let yourself be gone! Make haste or you will continue
 to burn as you are doing at present. Awake! Arise! Shake
 off your lethargy!
-hhhhh
+* * *
+138 Look Beyond the Veil
 
 <!-- Page 140 -->
 ## Page 140

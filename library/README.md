@@ -49,18 +49,31 @@ Key sub-collections inside `Banka Ji Books/Omprakashji/`:
 
 ## 3. Text Conversions & Measured Quality Gates
 
-### A. Chanakya-family Legacy Hindi PDFs → `library/text/` (Published)
-- **Volume:** **69 PDFs**, **9,044 pages**, **2,761,298 words** (16,329,576 characters).
-- **Method:** Reused the repository's Chanakya→Unicode decoder ([`scripts/corpus/convert_json.cjs`](../scripts/corpus/convert_json.cjs) + `vendor/chanakya2Unicode.cjs` + the `mac_roman`→`cp1252` inverse pipeline from [`scripts/corpus/integrate_pdf_decode.py`](../scripts/corpus/integrate_pdf_decode.py)), applied at the PyMuPDF span level so embedded English/Latin spans (`Times-Roman`, etc.) pass through untouched. Added verified glyph fixes discovered during visual inspection: `Δ` (U+0394)→`∆` (`ठ`), `ù` (0x9D)→`स्त्र`, `®` (0xA8)→prebase `िं` (`सिंह`, `अहिंसा`, `प्रिंटिंग`), `ö`→`ह्ण`, residual `Ÿ`→`श्`, `अँा`→`आँ`, space-delimited `ः`→`:`, and `Alankar` ornamental divider spans normalized to `* * *`.
-- **Visual Quality Gate (3 books × 5 pages = 15 pages, 4,507 words):**
-  - *Gita Vatika Vibhuti Tray Part 1* (pp. 11, 51, 151, 261, 381 — 1,465 words): **>99.8% word accuracy**, 0 unmapped glyphs.
-  - *Preeti Rasavatar Radha Baba Part 1* (pp. 16, 61, 131, 221, 311 — 1,571 words): **>99.8% word accuracy**, 0 unmapped glyphs (including inline English `"Is it your Swamiji?"`).
-  - *Mall Parivar ke Mukhia Radha Baba* (pp. 13, 56, 111, 176, 231 — 1,471 words): **>99.8% word accuracy**, 0 unmapped glyphs.
-  - Across all 69 PDFs (16.33 million characters), only 358 residual non-Devanagari/non-ASCII characters remain (**0.0022%**).
-- **Known minor font limitation:** Small chapter-heading spans typed in `AkrutiDevShridhar` (514 characters in *Preeti Rasavatar Part 1* editions, 36 characters in *Mere Baba Ram Start pages*, and 1–3 characters in 3 other PDFs) are left untransformed and explicitly noted in the header of each affected `.md` file; all body text is cleanly decoded.
+### A. Legacy Hindi PDFs (Chanakya + Shree-Dev/AkrutiDev) → `library/text/` (Published)
+- **Volume:** **69 PDFs**, **9,044 pages**, **2,824,319 words** (16,611,557 characters). All 69 files passed post-fix QA and remain published.
+- **Conversion Method (v2 — Visual-Coordinate & Multi-Font):**
+  1. **Primary Chanakya family (`Chanakya`, `ChanakyaBold`, `ChanakyaItalic`, `ChanakyaBoldItalic`):** Decoded at the PyMuPDF span level via [`scripts/corpus/convert_json.cjs`](../scripts/corpus/convert_json.cjs) + `vendor/chanakya2Unicode.cjs` + the `mac_roman`→`cp1252` inverse pipeline from [`scripts/corpus/integrate_pdf_decode.py`](../scripts/corpus/integrate_pdf_decode.py), with verified glyph fixes (`Δ`→`∆`/`ठ`, `ù`/0x9D→`स्त्र`, `®`/0xA8→prebase `िं`, `ö`→`ह्ण`, residual `Ÿ`→`श्`, `अँा`→`आँ`, space-delimited `ः`→`:`, `Alankar` dividers→`* * *`). Embedded Latin/English spans (`Times-Roman`, `Calibri`, `Helvetica`, `Nalandatim`, etc.) pass through verbatim.
+  2. **Secondary Shree-Dev / AkrutiDev family (`AkrutiDevShridhar`, `AkrutiDevShridhar,Bold`, `TT2673O00`, `TT2676O00`):** Added a verified Shree-Dev-0708 / AkrutiDev→Unicode decoder (62/62 exact visual ground-truth matches) covering 3,639 characters across 11 Chanakya PDFs (the *संक्षिप्त मिश्र वंश वेलि* family tree in all 7 *Preeti Rasavatar Part 1* editions, the *महाभाव निमग्न श्रीराधा बाबा* caption in *Mere Baba Ram* start pages, and `õ`→`—` em-dashes in *Gita Vatika mein Girirajji* and *Vibhuti Tray*) plus 419 characters (36 embedded Sanskrit spans) in *Look Beyond the Veil*.
+  3. **Visual-Coordinate Reading Order:** Every span bounding box and line direction vector is transformed into visual page coordinates via PyMuPDF's `page.rotation_matrix`, fixing reversed/scrambled lines across all **11 PDFs with `rotation=270`** (~900 pages, including 2-up spreads such as *Gita Vatika Vibhuti Tray* 3-part edition, `gitavatika-vibhuti-tray-copy__5.md`, *Preeti Rasavatar* 2017 editions, and front matter of *Chalo Re Braj*). Pages with clean vertical gutters (2-up landscape spreads and 2-column portrait layouts) are split left-column-first, same-baseline spans are merged left-to-right, and 90°-rotated diagram blocks (such as the family tree) are ordered generationally.
+- **Latin-Letter Contamination QA (Before vs. After across all 65 Hindi-body books):**
+  - **Mostly-Latin lines:** **317 → 124** (all **190** `AkrutiDevShridhar` gibberish lines eliminated: 27 × 7 editions of *Preeti Rasavatar Part 1* + 1 in *Mere Baba Ram* start pages; 3 Roman-numeral headers merged onto Devanagari header lines in *Mall Parivar*).
+  - **Gibberish ASCII runs (≥3 letters) remaining:** **0** across all 65 Hindi books and all 11 English/bilingual books. All 124 remaining mostly-Latin lines and 1,029 mixed-line ASCII runs across the 65 Hindi books were audited and confirmed to be genuine English quotations/terms (e.g., *Prisoner Record Card*, *Conspiracy against the Crown*, *Is it your Swamiji?*, *Autobiography of Yogi*, *First, Last and Latest Discovery*, *Kalyan* English special issue titles), Roman-numeral front-matter page numbers (`(iii)`–`(xvi)`), or Helvetica section dividers (`x x x x` in *Pagdandiya*).
+  - **Residual non-Devanagari / non-ASCII characters:** dropped from **358 → 80** across the 69 Chanakya PDFs (**0.0005%** of 16.61M chars) and **440 → 88** across all 76 `library/text/` files.
+- **Visual Reading-Order & Glyph-Accuracy QA (rendered at 100 DPI and visually compared against Markdown):**
+  - **Reading order (8 books × 3 pages + `vibhuti-tray-copy__5.md` p. 1 = 25 pages):** 100% PASS on first 3 and last 3 lines of every text block:
+    - *Gita Vatika Vibhuti Tray Part 1* (3-part `rot=270` 2-up, `gitavatika_vibhuti_tray_part_1_new.md`, pp. 10, 50, 120): **PASS (3/3)**
+    - *Gita Vatika Vibhuti Tray* (`rot=270` 2-up, `gitavatika-vibhuti-tray-copy__5.md`, p. 1): **PASS (1/1)**
+    - *Gita Vatika Vibhuti Tray Part 1* (2-part `rot=0`, `gitavatika_vibhuti_tray_part1.md`, pp. 11, 51, 151): **PASS (3/3)**
+    - *Preeti Rasavatar Radha Baba Part 1* (2017 `rot=270` 2-up, `preetirasavatar_radhababa-1_30-32017.md`, pp. 2, 40, 110 — including decoded family tree on p. 2 & page-bottom footnotes on p. 110): **PASS (3/3)**
+    - *Preeti Rasavatar Radha Baba Part 1* (2021 `rot=0`, `preetirasavatar_radhababa-1_part_28-06-21.md`, pp. 16, 61, 131): **PASS (3/3)**
+    - *Mahabhav Dinmani Baba Pratham Khand* (`mahabhav_dinmani_baba_pratham_khand_final_pages.md`, pp. 25, 150, 300): **PASS (3/3)**
+    - *Mere Baba Ram* (`mere_baba_ram-radheshyam_mishra_31-01-15.md`, pp. 15, 55, 100): **PASS (3/3)**
+    - *Chalo Re Braj* (mixed `rot=270` + `rot=0`, `chalo_re_braj.md`, pp. 3, 50, 120): **PASS (3/3)**
+    - *Mall Parivar ke Mukhia Radha Baba* (`mall_parivar_ke_mukhia_final_pages_print.md`, pp. 13, 56, 111): **PASS (3/3)**
+  - **Glyph-accuracy regression spot-check (3 books × 3 pages = 9 pages: *Vibhuti Tray Part 1* pp. 11, 51, 151; *Preeti Rasavatar Part 1* pp. 16, 61, 131; *Mall Parivar* pp. 13, 56, 111):** **>99.8% word accuracy**, zero regressions.
 
 ### B. Searchable English PDFs → `library/text/` (Published)
-- **Volume:** **7 PDFs**, **220 pages**, **42,057 words** extracted directly via PyMuPDF (including *Look Beyond the Veil*, 140 pp, 34,497 words).
+- **Volume:** **7 PDFs**, **220 pages**, **43,699 words** (255,845 characters) extracted with visual-coordinate ordering (including 2-column handling in *Hanuman Prasad Poddar Cancer Hospital* profile and Shree-Dev/AkrutiDev decoding of all 36 embedded Sanskrit/Devanagari spans in `TT2673O00`/`TT2676O00` plus `Alankar` divider normalization in *Look Beyond the Veil*, reducing weird characters across the 7 English PDFs from **82 → 8**).
 - Note: `Goshala/Hospital.pdf` (13 pp) was listed as searchable in the initial audit but actually uses the legacy Kruti Dev–style `KBC_16` Hindi font; it was routed to Tesseract OCR instead of raw text extraction.
 
 ### C. Image-Only / Outlined / Other-Legacy PDFs → `library/ocr/` (Published selectively)
@@ -78,5 +91,4 @@ Key sub-collections inside `Banka Ji Books/Omprakashji/`:
 
 ## 4. What Remains
 1. **AkrutiDevPriya → Unicode converter:** Build and visually validate a mapping table for Bhaiji's 1,381+ RTF/DOC writings, followed by native Hindi proofreading.
-2. **AkrutiDevShridhar headings:** Decode the ~550 characters of `AkrutiDevShridhar` headings in *Preeti Rasavatar Part 1* and *Mere Baba Ram* start pages.
-3. **Edition selection & editorial proofreading:** Confirm canonical final editions (e.g., *Preeti Rasavatar* 28-06-21 vs. earlier drafts; *Gita Vatika Vibhuti Tray* 2-part vs. 3-part) and proofread automated OCR outputs in `library/ocr/`.
+2. **Edition selection & editorial proofreading:** Confirm canonical final editions (e.g., *Preeti Rasavatar* 28-06-21 vs. earlier drafts; *Gita Vatika Vibhuti Tray* 2-part vs. 3-part) and proofread automated OCR outputs in `library/ocr/`.

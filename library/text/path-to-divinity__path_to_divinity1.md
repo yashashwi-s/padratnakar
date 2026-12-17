@@ -4,8 +4,8 @@
 - **Original PDF asset:** [path-to-divinity__Path_to_Divinity1.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/path-to-divinity__Path_to_Divinity1.pdf)
 - **Decision:** `KEEP`
 - **Pages:** 146
-- **Conversion method:** Chanakya-to-Unicode (span-level font-aware via padratnakar convert_json.cjs)
-- **Note:** Mixed Latin/English font spans preserved verbatim without Chanakya decoding.
+- **Conversion method:** Chanakya + Shree-Dev/AkrutiDev span-level decoder with visual-coordinate reading order (rotation-normalized, column-aware)
+- **Note:** Embedded Latin/English font spans preserved verbatim without legacy Hindi decoding.
 
 ---
 
@@ -30,8 +30,7 @@ Hanumanprasad Poddar
 <!-- Page 2 -->
 ## Page 2
 
-2
-Path to Divinity
+2 Path to Divinity
 
 <!-- Page 3 -->
 ## Page 3
@@ -62,8 +61,7 @@ lofty spiritual heights.
 <!-- Page 4 -->
 ## Page 4
 
-4
-Path to Divinity
+4 Path to Divinity
 The articles have also appeared in a number of handy
 volumes in Hindi and we are reproducing below the words
 of the author himself introducing the very first volume to
@@ -93,98 +91,57 @@ this second volume of the series under the title of "Path to
 Divinity". I hope this will also be welcomed by English-
 reading public with the same enthusiasm with which they
 received the first volume.
-Gorakhpur Rasa Pumima, 1970
-- C. L. Goswami
+Gorakhpur Rasa Pumima, 1970 - C. L. Goswami
 
 <!-- Page 5 -->
 ## Page 5
 
 5
 Contents
-1.
-Turn Your Eyes Towards God ..............................7
-2.
-Feel the Presence of God ................................... 10
-3.
-Truth is God .......................................................14
-4.
-Know the All-Powerful Soul .............................18
-5.
-Realize Your True Self .......................................20
-6.
-You are the Soul .................................................24
-7.
-Turn Faithfully to God .......................................29
-8.
-Ever Cling to God ..............................................32
-9.
-Get Merged in God ............................................ 34
-10.
-Discover God's Grace in All Circumstances..... 36
-11.
-Go Ahead with God Overhead ...........................39
-12.
-How to Get Your Spiritual Welfare Assured? ... 42
-13.
-Only Purity Breeds a Powerful Will .................. 46
-14.
-Stick to Sadhana................................................. 49
-15.
-Pursue Piety .......................................................52
-16.
-Develop a Pure Medium ....................................55
-17.
-First Reform Yourself ........................................ 58
-18.
-Correct Yourself .................................................62
-19.
-Obstacles on the Way .........................................65
-20.
-Kick off Infatuation............................................67
-21.
-Do Not Glorify Your Own Personality.............. 71
-22.
-Shun Greed, Lust and Renown ..........................74
+1. Turn Your Eyes Towards God ..............................7
+2. Feel the Presence of God ................................... 10
+3. Truth is God .......................................................14
+4. Know the All-Powerful Soul .............................18
+5. Realize Your True Self .......................................20
+6. You are the Soul .................................................24
+7. Turn Faithfully to God .......................................29
+8. Ever Cling to God ..............................................32
+9. Get Merged in God ............................................ 34
+10. Discover God's Grace in All Circumstances..... 36
+11. Go Ahead with God Overhead ...........................39
+12. How to Get Your Spiritual Welfare Assured? ... 42
+13. Only Purity Breeds a Powerful Will .................. 46
+14. Stick to Sadhana................................................. 49
+15. Pursue Piety .......................................................52
+16. Develop a Pure Medium ....................................55
+17. First Reform Yourself ........................................ 58
+18. Correct Yourself .................................................62
+19. Obstacles on the Way .........................................65
+20. Kick off Infatuation............................................67
+21. Do Not Glorify Your Own Personality.............. 71
+22. Shun Greed, Lust and Renown ..........................74
 
 <!-- Page 6 -->
 ## Page 6
 
-6
-Path to Divinity
-23.
-Methods for Cultivation of Dispassion .............. 76
-24.
-How to Arrest Your Downfall ............................ 83
-25.
-Helpful Hints .....................................................85
-26.
-Eschew Enjoyments: Woo Sorrow.....................S7
-27.
-Destroy Your Deformities ..................................90
-28.
-Advance and Attain............................................92
-29.
-Cultivate Inward Purity ...................................... 95
-30.
-Rise Above Praise and Blame ............................98
-31.
-Characteristics of a Saint .................................101
-32.
-How to Serve a Saint ?.....................................104
-33.
-Reward of Serving Saints ................................120
-34.
-True Education ................................................. 122
-35.
-Real Virtue .......................................................126
-36.
-The Secret of Equality .....................................129
-37.
-How to Achieve Universal Good .....................132
-38.
-The Truth of the Vedanta .................................135
-39.
-Yoga a Means to God-Realization ................... 139
+6 Path to Divinity
+23. Methods for Cultivation of Dispassion .............. 76
+24. How to Arrest Your Downfall ............................ 83
+25. Helpful Hints .....................................................85
+26. Eschew Enjoyments: Woo Sorrow.....................S7
+27. Destroy Your Deformities ..................................90
+28. Advance and Attain............................................92
+29. Cultivate Inward Purity ...................................... 95
+30. Rise Above Praise and Blame ............................98
+31. Characteristics of a Saint .................................101
+32. How to Serve a Saint ?.....................................104
+33. Reward of Serving Saints ................................120
+34. True Education ................................................. 122
+35. Real Virtue .......................................................126
+36. The Secret of Equality .....................................129
+37. How to Achieve Universal Good .....................132
+38. The Truth of the Vedanta .................................135
+39. Yoga a Means to God-Realization ................... 139
 
 <!-- Page 7 -->
 ## Page 7
@@ -214,8 +171,7 @@ by these evils, you are far away from God.
 <!-- Page 8 -->
 ## Page 8
 
-8
-Path to Divinity
+8 Path to Divinity
 Try to enthrone the Lord permanently in your hear::
 thieves will then automatically disappear, just as darkress
 disappears before the sun? Tack the mind on to the Lord-.et
@@ -254,8 +210,7 @@ which you see before you now will at once disappear.
 <!-- Page 9 -->
 ## Page 9
 
-Turn Your Eyes Towards God
-9
+Turn Your Eyes Towards God 9
 Stay in the world like a traveller in an inn-always
 circumspect, with no sense of permanence, and always ready
 to depart. Never allow yourself to be unwary, for thieves
@@ -272,8 +227,7 @@ this human life again. Therefore, always be alert.
 <!-- Page 10 -->
 ## Page 10
 
-10
-Path to Divinity
+10 Path to Divinity
 Feel the Presence of God
 The entire universe rests on your mind and the shape
 and colour in which it appears to you have been lent to it by
@@ -302,8 +256,7 @@ of God, that He never leaves you alone, that He is always
 <!-- Page 11 -->
 ## Page 11
 
-Feel the Presence of God
-11
+Feel the Presence of God 11
 there both within and without you, that sin and worldly
 affliction can never dare to approach you because of His
 constant presence with you, that lust and anger can never
@@ -341,8 +294,7 @@ path of Bliss. If in the Process of rejecting evil thoughts,
 <!-- Page 12 -->
 ## Page 12
 
-12
-Path to Divinity
+12 Path to Divinity
 evil impulses and evil deeds, and adopting in their stead
 noble thoughts, noble virtues and noble deeds such as
 remembrance of God, non-injury to others, truthfulness,
@@ -380,8 +332,7 @@ spirituality-revolving these thoughts repeatedly in your mind,
 <!-- Page 13 -->
 ## Page 13
 
-Feel the Presence of God
-13
+Feel the Presence of God 13
 give up the fascination for honour and fame and shake off
 irreverence and devote yourself exclusively to pursuits
 leading to God-realization. You will be able to do this easily
@@ -406,8 +357,7 @@ looks after your safety.
 <!-- Page 14 -->
 ## Page 14
 
-14
-Path to Divinity
+14 Path to Divinity
 Truth is God
 God is everywhere, He is in everything; nay, He is
 everything; in fact, He alone exists. This is the reality. Yet
@@ -438,8 +388,7 @@ self-deception.
 <!-- Page 15 -->
 ## Page 15
 
-Truth is God
-15
+Truth is God 15
 Always have a leaning towards Truth, observe
 truthfulness, think of Truth, reflect on Truth; be truthful in
 dealings, truthful in conduct and truthful in action; feel Truth,
@@ -477,8 +426,7 @@ Realization of this Truth is the ultimate purpose of the
 <!-- Page 16 -->
 ## Page 16
 
-16
-Path to Divinity
+16 Path to Divinity
 unending circle of Kaunas of our endless existence.
 Liberation (Mukti), fulfilment of life and God-realization
 are only synonyms for the realization of this Truth. True,
@@ -517,8 +465,7 @@ Endurance (तितिक्षा), indifference to worldly objects (उपर
 <!-- Page 17 -->
 ## Page 17
 
-Truth is God
-17
+Truth is God 17
 So long as you distinguish between ‘good’ and ‘evil’
 you can never call them identical in essence. Therefore, if you
 seek your own well-being, if you really desire to attain peace
@@ -535,8 +482,7 @@ bless your efforts!
 <!-- Page 18 -->
 ## Page 18
 
-18
-Path to Divinity
+18 Path to Divinity
 Know the Ail-Powerful Soul
 Remember: The soul possesses infinite strength; it is
 only covered by the thick shroud of Delusion. That is why
@@ -563,8 +509,7 @@ servant, you have lost the memory of your Real Self, that is
 <!-- Page 19 -->
 ## Page 19
 
-Know the Ail-Powerful Soul
-19
+Know the Ail-Powerful Soul 19
 why you have fallen to this deplorable state. Stand firm on
 the Self, then you will find yourself to be possessed of infinite
 strength.
@@ -589,8 +534,7 @@ Self. Take refuge in them- adopt them to your life for shelter.
 <!-- Page 20 -->
 ## Page 20
 
-20
-Path to Divinity
+20 Path to Divinity
 Realize Your True Self
 Feel as if an infinite ocean of eternal existence, perfect
 consciousness and absolute bliss is advancing towards you
@@ -618,8 +562,7 @@ this process of elimination goes on there must be some
 <!-- Page 21 -->
 ## Page 21
 
-Realize Your True Self
-21
+Realize Your True Self 21
 mental effort behind this elimination; when this residual
 effort also ceases of itself, then alone you reach a stage where
 everything is truly renounced. This is the true nature of the
@@ -657,8 +600,7 @@ Prakrti (Primordial Matter), which itself owes its existence
 <!-- Page 22 -->
 ## Page 22
 
-22
-Path to Divinity
+22 Path to Divinity
 to your thought and is made active through your presence.
 Realize this properly and, knowing everything to be the
 Atma, merge yourself completely in the Atma.
@@ -694,8 +636,7 @@ the body, all these are your slaves. You can control and
 <!-- Page 23 -->
 ## Page 23
 
-Realize Your True Self
-23
+Realize Your True Self 23
 subdue them, but they cannot exercise any power over you.
 You forget your strength and your true character, therefore
 you imagine yourself to be under the subjection of mind
@@ -719,8 +660,7 @@ you are of this nature.
 <!-- Page 24 -->
 ## Page 24
 
-24
-Path to Divinity
+24 Path to Divinity
 You are the Soul
 Consider who you really are. The body which you
 imagine to be your own self and referring to which you very
@@ -749,8 +689,7 @@ dies, but you remain eternally in the same state of existence.
 <!-- Page 25 -->
 ## Page 25
 
-You are the Soul
-25
+You are the Soul 25
 Then, why do you imagine yourself to be the same as the
 body? Why do you identify yourself with the honour or
 dishonour, pleasure or pain, birth or death of the body? Is it
@@ -787,8 +726,7 @@ unsound condition. Is it not, then, a mistake on your part to
 <!-- Page 26 -->
 ## Page 26
 
-26
-Path to Divinity
+26 Path to Divinity
 imagine that you are the senses?
 Now, you will very likely say you are the mind. But just
 ponder before you say so; when the mind is crowded by diverse
@@ -825,8 +763,7 @@ yourself as 'I' while established in the Atma, your real Self, that
 <!-- Page 27 -->
 ## Page 27
 
-You are the Soul
-27
+You are the Soul 27
 would have been perfectly all right; but instead of this you assert
 your ego while identifying yourself with the totality of body,
 senses, mind and intellect. In fact, you are a seer even of this ego.
@@ -863,8 +800,7 @@ to read and write the above lines, or by cultivating the art of
 <!-- Page 28 -->
 ## Page 28
 
-28
-Path to Divinity
+28 Path to Divinity
 speaking. Even a parrot can repeat things by rote. Every student
 of Vedanta knows these things by heart, but of what avail is
 this knowledge to him? True knowledge is that in which there
@@ -902,8 +838,7 @@ accomplished Mahatma, only in name.
 <!-- Page 29 -->
 ## Page 29
 
-Turn Faithfully to God
-29
+Turn Faithfully to God 29
 Turn Faithfully to God
 Do not despair; firmly hold to the belief that the
 propitious hand of God is constantly over your head and is
@@ -929,8 +864,7 @@ affectionate call of the child. When the mother is at a
 <!-- Page 30 -->
 ## Page 30
 
-30
-Path to Divinity
+30 Path to Divinity
 distance, she may not even hear the call; but this Mother of
 yours, the embodiment of Sat, Cit and Ananda. constantly
 stays with you. Whenever you call for Her. you will get a
@@ -965,8 +899,7 @@ not forget the fire may, in its ignorance, weep all the more.
 <!-- Page 31 -->
 ## Page 31
 
-Turn Faithfully to God
-31
+Turn Faithfully to God 31
 It feels extremely grieved. The mother does not care for its
 weeping but at the same time she cannot bear to see the
 child grieve for anything. She makes a sound indicating
@@ -988,8 +921,7 @@ state of Moksa, or beatitude.
 <!-- Page 32 -->
 ## Page 32
 
-32
-Path to Divinity
+32 Path to Divinity
 Ever Cling to God
 A believer in God, in the real sense of the term, is only
 he whose belief remains unshaken even in the midst of
@@ -1019,8 +951,7 @@ pursuit of honour, fame and aggrandizement of self is sinful.
 <!-- Page 33 -->
 ## Page 33
 
-Ever Cling to God
-33
+Ever Cling to God 33
 And lower still is he, who forgetting God, engages
 himself in pursuit of wealth for the sake of physical comfort
 and enjoyment of the senses. Not even he who forgets God
@@ -1054,8 +985,7 @@ of course.
 <!-- Page 34 -->
 ## Page 34
 
-34
-Path to Divinity
+34 Path to Divinity
 Get Merged in God
 Show compassion to all, regard the suffering of others
 to be your own suffering; feel happy through the happiness
@@ -1092,8 +1022,7 @@ harmed by anybody, do not wish harm to him in return. When
 <!-- Page 35 -->
 ## Page 35
 
-Get Merged in God
-35
+Get Merged in God 35
 the tongue is bitten by the teeth or the right toe strikes against
 your left ankle and hurts it, do you rouse yourself up ‘to pull
 out the teeth or inflict a counter-injury on the right toe ? You
@@ -1132,8 +1061,7 @@ right and pure.
 <!-- Page 36 -->
 ## Page 36
 
-36
-Path to Divinity
+36 Path to Divinity
 Discover God's Grace in All
 Circumstances
 Do not get perplexed in the face of suffering. It is for
@@ -1166,8 +1094,7 @@ maintain under all circumstances a state of undisturbed joy.
 <!-- Page 37 -->
 ## Page 37
 
-Discover God's Grace in All Circumstances
-37
+Discover God's Grace in All Circumstances 37
 Realizing that whatever happens in the world is nothing but
 the sport of God, His play, do not cherish any attraction or
 attachment, and hatred or hostility to anything and thus
@@ -1204,8 +1131,7 @@ neither dishonoured nor defamed, neither does it get ill nor
 <!-- Page 38 -->
 ## Page 38
 
-38
-Path to Divinity
+38 Path to Divinity
 die. Under all circumstances it remains the same. Then, why
 do you call incidents connected with your name and form
 by the term sorrow, and feel pain therefrom? Give up this
@@ -1235,8 +1161,7 @@ decree of Providence. Then, there will be joy and joy alone.
 <!-- Page 39 -->
 ## Page 39
 
-Go Ahead with God Overhead
-39
+Go Ahead with God Overhead 39
 Go Ahead with God Overhead
 Why do you worry at all thinking about yourself? The
 function of thinking all about you lies with Him, and Him
@@ -1268,8 +1193,7 @@ and virtuous action. These qualities and actions, again, should
 <!-- Page 40 -->
 ## Page 40
 
-40
-Path to Divinity
+40 Path to Divinity
 be acquired and performed only as means of worship of the Lord.
 If instead you make the mistake of regarding worldly recognition,
 honour and fame which you get in lieu of them as the fruit of
@@ -1307,8 +1231,7 @@ such acting brings you honour and fame, do not be led by
 <!-- Page 41 -->
 ## Page 41
 
-Go Ahead with God Overhead
-41
+Go Ahead with God Overhead 41
 them to forget your actual spiritual state. Men of the world,
 fascinated by your words, may be misled, but you cannot
 deceive God, who is seated within your heart and knows
@@ -1343,8 +1266,7 @@ their good disposition and manners.
 <!-- Page 42 -->
 ## Page 42
 
-42
-Path to Divinity
+42 Path to Divinity
 How to Get Your Spiritual Welfare
 Assured?
 True Reality and the Paramatma are one. Though
@@ -1375,8 +1297,7 @@ Mahavisnu, Mahasakti, the Lord of Saketa (transcendent
 <!-- Page 43 -->
 ## Page 43
 
-How to Get Your Spiritual Welfare Assured?
-43
+How to Get Your Spiritual Welfare Assured? 43
 Ayodhya) i.e., Sri Rama, the abode of infinite bliss, and as
 the Lord of Goloka, viz., Sri Krsna the ocean of ambrosial
 Beauty. All these various forms are true and eternal. Although
@@ -1414,8 +1335,7 @@ Should you take it into your head that the Forms worshipped
 <!-- Page 44 -->
 ## Page 44
 
-44
-Path to Divinity
+44 Path to Divinity
 by others are different from your God, you will be
 circumscribing and thereby belittling your own God and
 reducing Him to the position of one among many Gods. He
@@ -1474,8 +1394,7 @@ assured.
 <!-- Page 46 -->
 ## Page 46
 
-46
-Path to Divinity
+46 Path to Divinity
 Only Purity Breeds a Powerful Will
 God is Truth. Where there is truth, there is no fear. Truth
 is the goal of human life as well as the means of attaining it;
@@ -1502,8 +1421,7 @@ dealings have the capacity to lead all to truth.
 <!-- Page 47 -->
 ## Page 47
 
-Only Purity Breeds a Powerful Will
-47
+Only Purity Breeds a Powerful Will 47
 By meditating on Truth, undertaking a vow of Truth,
 contemplating on Truth, seeking for Truth, experimenting
 with Truth, speaking Truth, and dwelling repeatedly on the
@@ -1539,8 +1457,7 @@ get firmly rooted and when your will-power is fully wedded
 <!-- Page 48 -->
 ## Page 48
 
-48
-Path to Divinity
+48 Path to Divinity
 to mercy and the spirit of service, Divine Grace will descend
 on*the individual whom you will seek to oblige and serve
 and necessary services will be automatically rendered to him
@@ -1571,8 +1488,7 @@ compassion and the spirit of service.
 <!-- Page 49 -->
 ## Page 49
 
-Stick to Sadhana
-49
+Stick to Sadhana 49
 Stick to Sadhana
 However much you may sermonize on equanimity and
 however glibly you may discuss the state of supreme bliss
@@ -1601,8 +1517,7 @@ has become a dwelling-place for the Lord; while on who
 <!-- Page 50 -->
 ## Page 50
 
-50
-Path to Divinity
+50 Path to Divinity
 nourishes thoughts of sensual enjoyments in one's mine is,
 truly speaking, a man of the world.
 ******
@@ -1675,8 +1590,7 @@ be realized by obtaining a delicate touch of His blessed hand.
 <!-- Page 52 -->
 ## Page 52
 
-52
-Path to Divinity
+52 Path to Divinity
 Pursue Piety
 Always carefully examine every nook and comer of
 your heart. Within that internal palace of yours, pillagers
@@ -1701,8 +1615,7 @@ you trace them, close up with them for their overthrow.
 <!-- Page 53 -->
 ## Page 53
 
-Pursue Piety
-53
+Pursue Piety 53
 Try as far as possible not to associate willingly with
 people who are swayed by egotism, lust, anger or greed.
 Through their association your mind will be contaminated
@@ -1741,8 +1654,7 @@ heart before the Lord residing within your heart, the show
 <!-- Page 54 -->
 ## Page 54
 
-54
-Path to Divinity
+54 Path to Divinity
 of goodness on your part will be as good as a pitcher of gold
 containing poison.
 ******
@@ -1773,8 +1685,7 @@ thriving.
 <!-- Page 55 -->
 ## Page 55
 
-Develop a Pure Medium
-55
+Develop a Pure Medium 55
 Develop a Pure Medium
 God exists. He is Absolute Existence, Pure Intelligence
 and Infinite Bliss. He is present everywhere at every time.
@@ -1804,8 +1715,7 @@ unceasingly. The purer the medium becomes through
 <!-- Page 56 -->
 ## Page 56
 
-56
-Path to Divinity
+56 Path to Divinity
 constant and faithful endeavour, the fitter will it grow to
 catch the Divine reflection and then you will also begin to
 enjoy your Sadhana. The little pleasure that you derive in
@@ -1843,8 +1753,7 @@ not be able to bear the pressure of it and will begin to give
 <!-- Page 57 -->
 ## Page 57
 
-Develop a Pure Medium
-57
+Develop a Pure Medium 57
 nand, the energy stays in such a medium, there is every
 possibility of the energy not only going in vain but also
 yielding contrary results. Just as butter proves unwholesome
@@ -1881,8 +1790,7 @@ medium of its own accord.
 <!-- Page 58 -->
 ## Page 58
 
-58
-Path to Divinity
+58 Path to Divinity
 First Reform Yourself
 Abandoning all thoughts of reforming and redeeming
 the world, reform and redeem yourself in the first instance.
@@ -1912,8 +1820,7 @@ be possible for you to determine what is conducive to the welfare
 <!-- Page 59 -->
 ## Page 59
 
-First Reform Yourself
-59
+First Reform Yourself 59
 of a particular individual. For that course alone will commend
 itself to you for which you have a liking or predilection. But
 quite likely, that course may not be the right course.
@@ -1951,8 +1858,7 @@ reformed, you will no longer take upon yourself the
 <!-- Page 60 -->
 ## Page 60
 
-60
-Path to Divinity
+60 Path to Divinity
 responsibility of reforming the world. For then every action
 of yours will contribute to the reformation of the world. Your
 very existence in this world, your respiration, your eating,
@@ -1990,8 +1896,7 @@ becomes your object, you will have to abandon the idea of
 <!-- Page 61 -->
 ## Page 61
 
-First Reform Yourself
-61
+First Reform Yourself 61
 service altogether. You will then do only that which is
 pleasant to the taste of the people. For that alone will bring
 you the desired honour and glory. You will then refrain from
@@ -2020,8 +1925,7 @@ governed by the spirit of renunciation.
 <!-- Page 62 -->
 ## Page 62
 
-62
-Path to Divinity
+62 Path to Divinity
 Correct Yourself
 There are lacs of hearers, thousands of preachers,
 hundreds of those who have understood (what is to be done),
@@ -2049,8 +1953,7 @@ good. You will then find only good things exhibited before
 <!-- Page 63 -->
 ## Page 63
 
-Correct Yourself
-63
+Correct Yourself 63
 you. In a mart only such commodities are put on sale for
 which there may be a demand.
 Bear in mind the maxim-the greatest of gain lies in
@@ -2087,8 +1990,7 @@ remember when you are the recipient of good. Forget when
 <!-- Page 64 -->
 ## Page 64
 
-64
-Path to Divinity
+64 Path to Divinity
 any evil is inflicted on you; but remember when you do any
 evil yourself.
 ******
@@ -2105,8 +2007,7 @@ whether true or false go on gathering evils in your heart.
 <!-- Page 65 -->
 ## Page 65
 
-Obstacles on the way
-65
+Obstacles on the way 65
 Obstacles on the way
 Speak as little as possible, speak only where it is
 unavoidable to speak; never hasten to offer unsolicited
@@ -2133,8 +2034,7 @@ compassion, love and sympathy. Do not try to detect the
 <!-- Page 66 -->
 ## Page 66
 
-66
-Path to Divinity
+66 Path to Divinity
 shortcomings of another; attempt to see God everywhere.
 ******
 Through the body, render service unto all as is their
@@ -2187,8 +2087,7 @@ should always scrupulously guard himself against these evils.
 <!-- Page 68 -->
 ## Page 68
 
-68
-Path to Divinity
+68 Path to Divinity
 Kick off Infatuation
 O, how great is the fascination of Maya that even men
 possessing sagacity and wisdom are forgetting their real duty,
@@ -2217,8 +2116,7 @@ What sort of propriety are you talking of? What ideal do
 <!-- Page 69 -->
 ## Page 69
 
-Kick off Infatuation
-69
+Kick off Infatuation 69
 you mean? Is it proper for you to keep yourself entangled in
 the meshes of Maya? Is it your ideal not to extricate yourself
 from the clutches of ignorance? You say people will give a
@@ -2256,8 +2154,7 @@ you are able to protect it from disease and death. When you
 <!-- Page 70 -->
 ## Page 70
 
-70
-Path to Divinity
+70 Path to Divinity
 cannot discharge your responsibility even in respect of your
 body, what other responsibility can you discharge? Have
 you not assumed this responsibility officiously of your own
@@ -2294,8 +2191,7 @@ worrying over ideas of propriety and impropriety?
 <!-- Page 71 -->
 ## Page 71
 
-Kick off Infatuation
-71
+Kick off Infatuation 71
 The eternal spirit, that you are, is neither born nor dies;
 it has neither sprung from any other source, nor undergone
 any transformation of itself. It is unborn, eternal, constant
@@ -2310,8 +2206,7 @@ forthwith.
 <!-- Page 72 -->
 ## Page 72
 
-72
-Path to Divinity
+72 Path to Divinity
 Do Not Glorify Your Own
 Personality
 Take care that you do not begin to glorify your own
@@ -2339,8 +2234,7 @@ personality will prove a hindrance to the propagation of the
 <!-- Page 73 -->
 ## Page 73
 
-Do Not Glorify Your Own Personality
-73
+Do Not Glorify Your Own Personality 73
 very ideas for which he stood and for disseminating which
 he entered the arena of activity. To enhance his own
 personal glory, he will seek popularity and will thus deviate
@@ -2378,8 +2272,7 @@ of spiritual ideas and love of God.
 <!-- Page 74 -->
 ## Page 74
 
-74
-Path to Divinity
+74 Path to Divinity
 A person who seeks popularity is not necessarily a man
 of pure and irreproachable conduct. He has to be more careful
 about his external behaviour and conduct. That is why he
@@ -2413,8 +2306,7 @@ that the message is seen to fructify.
 <!-- Page 75 -->
 ## Page 75
 
-Shun Greed, Lust and Renown
-75
+Shun Greed, Lust and Renown 75
 Shun Greed, Lust and Renown
 Sadhaka should never develop identification with
 wealth, which is a source of great intoxication. It is difficult
@@ -2449,8 +2341,7 @@ outward thoughts of purity, etc. They will find that there is a
 <!-- Page 76 -->
 ## Page 76
 
-76
-Path to Divinity
+76 Path to Divinity
 more or less natural affinity in their heart, which in the name
 of reason or under the cloak of benevolent intentions, attract
 it towards women, specially young women. When this
@@ -2488,8 +2379,7 @@ shun honour and praise.
 <!-- Page 77 -->
 ## Page 77
 
-Methods for Cultivation of Dispassion
-77
+Methods for Cultivation of Dispassion 77
 Methods for Cultivation of
 Dispassion
 So long as one is attached to things of the world one
@@ -2522,8 +2412,7 @@ or male form which attracts the opposite sex, what is this
 <!-- Page 78 -->
 ## Page 78
 
-78
-Path to Divinity
+78 Path to Divinity
 beauty after all? Is it not a creation only of our imaginative
 faculty? The skin, bones, hairs and nails, faeces, urine, fat,
 marrow, blood and flesh-what is after all attractive in all
@@ -2561,8 +2450,7 @@ for his education and training, you have to arrange for his
 <!-- Page 79 -->
 ## Page 79
 
-Methods for Cultivation of Dispassion
-79
+Methods for Cultivation of Dispassion 79
 marriage and find ways and means to establish him in life.
 These and similar other problems, and wants continue to
 trouble you. You find your rival leaving you behind in the
@@ -2600,8 +2488,7 @@ no sin involved in it; the alternative method involves sin,
 <!-- Page 80 -->
 ## Page 80
 
-80
-Path to Divinity
+80 Path to Divinity
 but what is to be done ? The object has to be achieved
 somehow. The struggle between pure and impure impulses
 upsets the mind. There is no end to our misery. We find
@@ -2638,8 +2525,7 @@ and calm. And in the perennial and infinite joy of that blissful
 <!-- Page 81 -->
 ## Page 81
 
-Methods for Cultivation of Dispassion
-81
+Methods for Cultivation of Dispassion 81
 vision the attraction for sense-enjoyments will begin
 automatically to disappear. The taste for enjoyment will
 diminish and nothing but God will attract the mind.
@@ -2677,8 +2563,7 @@ merely continuing to perform the duties of the household
 <!-- Page 82 -->
 ## Page 82
 
-82
-Path to Divinity
+82 Path to Divinity
 The seat of dispassion is the mind. If the mind is tied to a
 certain thing you are still in the grip of attachment; if,
 however, it is free from such attachment, then it may be
@@ -2714,8 +2599,7 @@ prosperity and bliss. One who takes refuge in Him
 <!-- Page 83 -->
 ## Page 83
 
-Methods for Cultivation of Dispassion
-83
+Methods for Cultivation of Dispassion 83
 automatically acquires all these virtues. He is a boundless
 ocean of supreme power, immortality, sweetness, truth and
 beauty. He is All-auspiciousness, All-Beauty, All-Love, All-
@@ -2745,8 +2629,7 @@ at His blessed feet.
 <!-- Page 84 -->
 ## Page 84
 
-84
-Path to Divinity
+84 Path to Divinity
 How to Arrest Your Downfall
 The cause of your fall, of your spiritual death is-
 constant thought of worldly objects, and the cause of your
@@ -2782,8 +2665,7 @@ the mind for worldly enjoyments and not for God, this is
 <!-- Page 85 -->
 ## Page 85
 
-How to Arrest Your Downfall
-85
+How to Arrest Your Downfall 85
 unchastity. This is the reason why it does not feel drawn towards
 God. Try constantly that the mind's attraction may turn towards
 God: Hear the virtues of God, chant loudly His Names, see the
@@ -2820,8 +2702,7 @@ grace you will succeed.
 <!-- Page 86 -->
 ## Page 86
 
-86
-Path to Divinity
+86 Path to Divinity
 Helpful Hints
 Do not entertain hatred for anybody; for hatred gives
 rise to fear, jealousy, anger, spirit of injury and other great
@@ -2850,8 +2731,7 @@ automatically disappear.
 <!-- Page 87 -->
 ## Page 87
 
-Helpful Hints
-87
+Helpful Hints 87
 Never expect that all will accept whatever you say, all
 will support your views, carry out your behests and praise
 every one of your acts. How can you expect this from others
@@ -2887,8 +2767,7 @@ should be no time for the mind to think of anything evil.
 <!-- Page 88 -->
 ## Page 88
 
-88
-Path to Divinity
+88 Path to Divinity
 Place so many good thoughts, so many items of noble action
 before the mind that as soon as one thought or one action is
 over another may immediately take possession of it. It is an
@@ -2910,8 +2789,7 @@ yourself blessed within a few days.
 <!-- Page 89 -->
 ## Page 89
 
-Eschew Enjoyments: Woo Sorrow
-89
+Eschew Enjoyments: Woo Sorrow 89
 Eschew Enjoyments: Woo Sorrow
 Remember: worldly happiness is an impediment to your
 progress, an enemy of your evolution, the warper of your
@@ -2943,8 +2821,7 @@ critical sense and expiating your sins severs your bonds.
 <!-- Page 90 -->
 ## Page 90
 
-90
-Path to Divinity
+90 Path to Divinity
 Remember: worldly sorrow teaches you to take pride in
 your noble acts, makes your tendencies subjective, unfolds correct
 vision and allows the current of your life to take a straight course.
@@ -2980,8 +2857,7 @@ and sorrows of the world and turn them to good account.
 <!-- Page 91 -->
 ## Page 91
 
-Destroy Your Deformities
-91
+Destroy Your Deformities 91
 Destroy Your Deformities
 Remember: lust, anger, greed etc., are not natural to
 you; they are deformities of your nature. Transformation of
@@ -3012,8 +2888,7 @@ and hurl you in the abyss of hell.
 <!-- Page 92 -->
 ## Page 92
 
-92
-Path to Divinity
+92 Path to Divinity
 Remember: it is these weaknesses in the form of lust,
 anger etc., that are mainly responsible for all your sins. They
 and they alone are your most powerful enemies; yet you
@@ -3043,8 +2918,7 @@ you wake up.
 <!-- Page 93 -->
 ## Page 93
 
-Advance and Attain
-93
+Advance and Attain 93
 Advance and Attain
 God is the very embodiment of Knowledge, Love and
 Bliss. Surrendering yourself to God, if you begin to proceed
@@ -3074,8 +2948,7 @@ is why the Jiva is merged in sorrow; although behind those
 <!-- Page 94 -->
 ## Page 94
 
-94
-Path to Divinity
+94 Path to Divinity
 opposite characteristics, also, there lies the ocean of
 Knowledge, Love and Bliss.
 ******
@@ -3110,8 +2983,7 @@ No disturbing incident in this world can shake him from
 <!-- Page 95 -->
 ## Page 95
 
-95
-Advance and Attain
+Advance and Attain 95
 his established state of peace and tranquillity. Just as
 innumerable waves rise in the bosom of the infinite ocean
 and fall in the same bosom, even so the rise and fall of waves
@@ -3139,8 +3011,7 @@ and laugh!
 <!-- Page 96 -->
 ## Page 96
 
-96
-Path to Divinity
+96 Path to Divinity
 Cultivate Inward Purity
 Remember: those who are filthy within and seek to
 cover up the filth with external ornamentation, their filth
@@ -3163,8 +3034,7 @@ in you, but your heart is faultless and pure, you are truly
 <!-- Page 97 -->
 ## Page 97
 
-Cultivate Inward Purity
-97
+Cultivate Inward Purity 97
 pure. Indeed, he alone is pure and good, who is pure before
 God, who is faultless in the eyes of God.
 ******
@@ -3199,8 +3069,7 @@ even the simple belief that God, who resides within his heart,
 <!-- Page 98 -->
 ## Page 98
 
-98
-Path to Divinity
+98 Path to Divinity
 knows his hypocrisy and will be displeased with his conduct;
 such a soul does good neither to himself nor to others.
 ******
@@ -3235,8 +3104,7 @@ and realization.
 <!-- Page 99 -->
 ## Page 99
 
-Rise Above Praise and Blame
-99
+Rise Above Praise and Blame 99
 Rise Above Praise and Blame
 Remember: those who defame you are most of them
 truthful, and are doing you good, though unknowingly. And
@@ -3263,8 +3131,7 @@ only superimpositions on you representing the soul. They
 <!-- Page 100 -->
 ## Page 100
 
-100
-Path to Divinity
+100 Path to Divinity
 are subject to change and are transient. Praise and blame
 uttered with reference to them neither improve nor spoil
 anything in reality. Therefore, whatever people may say with
@@ -3301,8 +3168,7 @@ no objection to it; but in no case should you allow your
 <!-- Page 101 -->
 ## Page 101
 
-Rise Above Praise and Blame
-101
+Rise Above Praise and Blame 101
 tongue to be defiled through the utterance of defamatory
 words with reference to another. In going to defame another,
 you will naturally speak of sin or filth, which touching your
@@ -3319,8 +3185,7 @@ hear other's slanders.
 <!-- Page 102 -->
 ## Page 102
 
-102
-Path to Divinity
+102 Path to Divinity
 Characteristics of a Saint
 Remember: a true saint is practically the same as God
 Himself. Like God, the saint also is by nature All-everything
@@ -3349,8 +3214,7 @@ saint shows compassion to all in the universe. But being
 <!-- Page 103 -->
 ## Page 103
 
-Characteristics of a Saint
-103
+Characteristics of a Saint 103
 very far-sighted, or possessed of the total vision of the whole,
 his compassion works for the fulfilment of what conduces
 to real good in its effect. That is why though extremely mild
@@ -3388,8 +3252,7 @@ the self through dejection of the spirit. But he does not
 <!-- Page 104 -->
 ## Page 104
 
-104
-Path to Divinity
+104 Path to Divinity
 hesitate to do what is appropriate under all circumstances.
 Neither is he afraid of accepting honour, praise and worldly
 profit, nor does he consider it a loss from the point of view
@@ -3426,8 +3289,7 @@ above, or should follow a uniform pattern.
 <!-- Page 105 -->
 ## Page 105
 
-How to Serve a Saint?
-105
+How to Serve a Saint? 105
 How to Serve a Saint?
 Never seek any worldly object through service of a
 Mahatma, or contact with him. And if you gain any such
@@ -3457,8 +3319,7 @@ Among the associates and followers of a true Mahatma,
 <!-- Page 106 -->
 ## Page 106
 
-106
-Path to Divinity
+106 Path to Divinity
 purity of conduct is as natural as it is in the presence of the
 sun to get light and experience heat. If you observe any
 deviation from this, you should conclude that either the
@@ -3495,8 +3356,7 @@ sorrow, honour and dishonour, praise and bl friendship and
 <!-- Page 107 -->
 ## Page 107
 
-107
-How to Serve a Saint?
+How to Serve a Saint? 107
 enmity, love and hatred, etc., whose I mind and wealth are
 completely dedicated to the service of others; who having
 absorbed all selves into his own self has merged his 'self in
@@ -3534,8 +3394,7 @@ very sweet to hear; but he who is caught in the meshes of love
 <!-- Page 108 -->
 ## Page 108
 
-108
-Path to Divinity
+108 Path to Divinity
 of praise loses all hope of being released from the whirligig
 of births and deaths. A lover of praise gets used to hear only
 words of praise and cannot tolerate any criticism, however
@@ -3573,8 +3432,7 @@ are constantly engaged in securing comfort or happiness to
 <!-- Page 109 -->
 ## Page 109
 
-How to Serve a Saint?
-109
+How to Serve a Saint? 109
 the senses and the body, who are greedy of delicious food
 and covet honour and worldly position.
 Do not blame others, nor feel puffed up with pride
@@ -3611,8 +3469,7 @@ conduct you will truly transform yourself into a Mahatma.
 <!-- Page 110 -->
 ## Page 110
 
-110
-Path to Divinity
+110 Path to Divinity
 (2)
 Render devoted service and reverential homage to saints
 and holy men, ascetics and religious preceptors, but the form
@@ -3650,8 +3507,7 @@ blessings to Arjuna because the latter had supplied him with
 <!-- Page 111 -->
 ## Page 111
 
-How to Serve a Saint?
-111
+How to Serve a Saint? 111
 just the type of pillow that suited his condition and befitted
 his unique bed. Soft cotton pillows instead of bringing comfort
 to him would cause pain to the great warrior, would constitute
@@ -3688,8 +3544,7 @@ to a. realized soul, and undisturbed equilibrium, yet it must
 <!-- Page 112 -->
 ## Page 112
 
-112
-Path to Divinity
+112 Path to Divinity
 be recognized that the ideal of Samnyasa (the order of
 recluses) is dispassion and renunciation. The devotees of
 such Mahatmas should, therefore, render real services to
@@ -3727,8 +3582,7 @@ a picture of the miserable lot of his people; similarly, to
 <!-- Page 113 -->
 ## Page 113
 
-How to Serve a Saint?
-113
+How to Serve a Saint? 113
 talk of worldly enjoyments now and again before
 Sadhakas who have denied themselves worldly comforts
 and are treading the path of renunciation and to allure
@@ -3765,8 +3619,7 @@ the giver and the receiver -'अधो गच्छन्ति तामसा�
 <!-- Page 114 -->
 ## Page 114
 
-114
-Path to Divinity
+114 Path to Divinity
 "Shiva" does not mean that you should refuse to serve
 saints and holy men, serve you must, and that too with
 reverence and devotion; nay when the occasion demands
@@ -3803,8 +3656,7 @@ death overtakes you all of a sudden, you will find yourself
 <!-- Page 115 -->
 ## Page 115
 
-How to Serve a Saint?
-115
+How to Serve a Saint? 115
 unable to do anything. Wealth, honour, family prestige,
 learning, fame, power and similar other possessions, in
 which you take pride today, none of these will avail you at
@@ -3842,8 +3694,7 @@ and worship they receive, and the miracles performed by
 <!-- Page 116 -->
 ## Page 116
 
-116
-Path to Divinity
+116 Path to Divinity
 them, that is, the external side of a saint's life; and they, too,
 attempt to acquire those very objects. They are seized by
 the infatuation for honour and respect, homage and worship
@@ -3881,8 +3732,7 @@ things, whose self-evident truth substantiates all proofs,
 <!-- Page 117 -->
 ## Page 117
 
-How to Serve a Saint?
-117
+How to Serve a Saint? 117
 whose consciousness lends consciousness to all, and whose
 bliss imparts joy to all; who is not something apart from
 this Existence, Proof, Consciousness and Bliss, but is
@@ -3920,8 +3770,7 @@ souls may not believe them, but it is immaterial for saints
 <!-- Page 118 -->
 ## Page 118
 
-118
-Path to Divinity
+118 Path to Divinity
 whether you believe them or not. What interest have they in
 making others believe ? Why should they tell you their
 secrets ? What matters to them is the joy they derive from
@@ -3959,8 +3808,7 @@ God who arranges their meeting with such saints as are in
 <!-- Page 119 -->
 ## Page 119
 
-119
-How to Serve a Saint?
+How to Serve a Saint? 119
 the know of the secrets of His Love in order that their thirst
 for such meetings and association and for love of God may
 increase and may become exclusive and one-pointed. When
@@ -3997,8 +3845,7 @@ exercise no influence over such saints. Nor can such
 <!-- Page 120 -->
 ## Page 120
 
-120
-Path to Divinity
+120 Path to Divinity
 pretenders be confounded with them. An ignorant person
 may mistake a piece of glass for a diamond but a jeweller
 will never fail to distinguish one from the other.
@@ -4028,8 +3875,7 @@ and call. Then observe how speedily you attain blessedness.
 <!-- Page 121 -->
 ## Page 121
 
-Reward of Serving Saints
-121
+Reward of Serving Saints 121
 Reward of Serving Saints
 Remember: He who even once has enjoyed the privilege
 of the sight of a saint, of hearing his advice, of a touch from
@@ -4064,8 +3910,7 @@ Similarly, the saint does good even to his persecutor.
 <!-- Page 122 -->
 ## Page 122
 
-122
-Path to Divinity
+122 Path to Divinity
 Remember: It is the nature of saints to do good to others,
 they live only for other's good. They do not consciously make
 any effort, and yet automatically they bring blessing to hers.
@@ -4101,8 +3946,7 @@ and real sense.
 <!-- Page 123 -->
 ## Page 123
 
-123
-True Education
+True Education 123
 True Education
 In the language of the moderns, 'higher education' means
 securing University degrees, and institutions where students
@@ -4128,8 +3972,7 @@ of the Soul or Spiritual knowledge (अध्यात्मिक). Remember
 <!-- Page 124 -->
 ## Page 124
 
-124
-Path to Divinity
+124 Path to Divinity
 the words of the Lord uttered in the Gita 'अध्यात्मविद्या विद्यानाम्’
 (Of all knowledge, the knowledge of the Soul is the highest;
 it is divine in essence).
@@ -4165,8 +4008,7 @@ start of their career as students.
 <!-- Page 125 -->
 ## Page 125
 
-125
-True Education
+True Education 125
 The next advantage that we derive from this knowledge
 is the acquirement of noble sentiments and divine virtues.
 The knowledge which fills our mind with vicious ideas and
@@ -4202,8 +4044,7 @@ Do not neglect the world. Attend to your worldly duties
 <!-- Page 126 -->
 ## Page 126
 
-126
-Path to Divinity
+126 Path to Divinity
 properly, but keep your eyes fixed on the goal. If you always
 keep the goal before your eyes, your worldly duties will prove
 helpful to you rather than a hindrance.
@@ -4227,8 +4068,7 @@ thoughts fixed on Him, and find refuge at His sacred feet.
 <!-- Page 127 -->
 ## Page 127
 
-127
-Real Virtue
+Real Virtue 127
 Real Virtue
 Remember: the virtue, which does not tend towards
 the growth of divine Love, has some germ of evil hidden
@@ -4251,8 +4091,7 @@ a man, an insignificant lapse in another appears to him as a
 <!-- Page 128 -->
 ## Page 128
 
-128
-Path to Divinity
+128 Path to Divinity
 serious defect, he begins to attribute evils to others even
 without foundation; and, in the end, none is left in this world
 in whom he does not discover evil, in one form or another;
@@ -4288,8 +4127,7 @@ with very great care. Then, these virtues are treated as flowers
 <!-- Page 129 -->
 ## Page 129
 
-Real Virtue
-129
+Real Virtue 129
 for the worship of God and their sweet scent fills up the
 entire surrounding atmosphere spreading happiness and
 peace all about them.
@@ -4315,8 +4153,7 @@ the sacred feet of God.
 <!-- Page 130 -->
 ## Page 130
 
-130
-Path to Divinity
+130 Path to Divinity
 The Secret of Equality
 Remember: God is present in every being in this world,
 large and small, high and low, good and bad; He is the warp
@@ -4345,8 +4182,7 @@ externally to maintain equality of treatment declaring
 <!-- Page 131 -->
 ## Page 131
 
-The Secret of Equality
-131
+The Secret of Equality 131
 everybody as equal, will never succeed in maintaining
 Equality. For it is not possible to extend equality of treatment
 under all circumstances to all beings possessed of different
@@ -4383,8 +4219,7 @@ he bows down his head in reverence, and feels charmed and
 <!-- Page 132 -->
 ## Page 132
 
-132
-Path to Divinity
+132 Path to Divinity
 fascinated at the sight of the various wonderful forms,
 shapes, modes and gestures assumed by the Lord. If you
 can, similarly, see God everywhere, then the differences
@@ -4417,8 +4252,7 @@ out of unevenness, and full of the differential spirit.
 <!-- Page 133 -->
 ## Page 133
 
-133
-How to Achieve Universal Good
+How to Achieve Universal Good 133
 How to Achieve Universal Good
 Remember: your judgment is erroneous, doubtful and
 harmful in its effect, so long as your mind is obsessed with
@@ -4444,8 +4278,7 @@ wisdom.
 <!-- Page 134 -->
 ## Page 134
 
-134
-Path to Divinity
+134 Path to Divinity
 Remember: the divine virtues-renunciation,
 forgiveness, dispassion, unselfishness, love, friendliness,
 humility, fearlessness, endurance, affection and
@@ -4480,8 +4313,7 @@ Remember: when your will surrender your will to the
 <!-- Page 135 -->
 ## Page 135
 
-How to Achieve Universal Good
-135
+How to Achieve Universal Good 135
 will of God, it is only then that your decision will be impartial
 and correct.
 Remember: the will of a man, who stands in opposition
@@ -4503,8 +4335,7 @@ will be productive of good to the entire world.
 <!-- Page 136 -->
 ## Page 136
 
-136
-Path to Divinity
+136 Path to Divinity
 The Truth of the Vedanta
 By the term 'Veda' is meant the infinite store of
 Knowledge. That which is the culmination-the end (¥‹Ì) of
@@ -4536,8 +4367,7 @@ different directions. A person will move towards the goal
 <!-- Page 137 -->
 ## Page 137
 
-The Truth of the Vedanta
-137
+The Truth of the Vedanta 137
 from the point of space which he may occupy for the time
 being. It is not possible for all to start from the same direction
 because all do not stand in the same direction from the goal.
@@ -4575,8 +4405,7 @@ indifference to objects of enjoyment (उपरति), reverence (श्रद�
 <!-- Page 138 -->
 ## Page 138
 
-138
-Path to Divinity
+138 Path to Divinity
 Betake yourself to the company of holy men with a
 mind full of reverence, mutter and chant the sacred Names
 of God, ponder over the unreal and fleeting nature of the
@@ -4613,8 +4442,7 @@ in essence as the Brahma.
 <!-- Page 139 -->
 ## Page 139
 
-The Truth of the Vedanta
-139
+The Truth of the Vedanta 139
 will acquire brightness through joy, you will neither grieve
 over the loss of an object of possession, nor will you crave
 for anything; you will acquire an attitude of impartiality
@@ -4644,8 +4472,7 @@ meantime, you will have to repent afterwards.
 <!-- Page 140 -->
 ## Page 140
 
-140
-Path to Divinity
+140 Path to Divinity
 Yoga a Means to God-Realization
 Yoga means 'Union with God', True realization of God'
 or 'At-one-ment with God or God-love'. This is the supreme
@@ -4675,8 +4502,7 @@ to God-Realization. All these paths vary In their nature, yet
 <!-- Page 141 -->
 ## Page 141
 
-Yoga a Means to God-Realization
-141
+Yoga a Means to God-Realization 141
 there is agreement among them. Broadly speaking, there is
 no path which is wholly independent of another; the
 difference lies only in the emphasis given to one aspect or
@@ -4714,8 +4540,7 @@ the scriptures and spiritual experience.
 <!-- Page 142 -->
 ## Page 142
 
-142
-Path to Divinity
+142 Path to Divinity
 But it is no easy task to find a qualified spiritual Guide
 or Preceptor. An experienced and kind-hearted Guru or
 preceptor can be had only through the Grace of God as the
@@ -4754,8 +4579,7 @@ of the nervous system and the internal organs of the body;
 <!-- Page 143 -->
 ## Page 143
 
-Yoga a Means to God-Realization
-143
+Yoga a Means to God-Realization 143
 those who consider themselves great devotees and highly
 advanced in the practice of Bhaktiyoga are found to be
 sensual, and those who profess themselves to be great adepts
@@ -4793,8 +4617,7 @@ as bitter enemies and the Siddhis will be applied to their
 <!-- Page 144 -->
 ## Page 144
 
-144
-Path to Divinity
+144 Path to Divinity
 destruction. The Sadhaka will in consequence be transformed
 into a demon like Ravana and Hiranyakasipu, and will
 eventually degenerate into a Raksasa. There is no doubt that
@@ -4832,8 +4655,7 @@ form of Sadhana. He has mastered the textbooks of Yoga,
 <!-- Page 145 -->
 ## Page 145
 
-145
-Yoga a Means to God-Realization
+Yoga a Means to God-Realization 145
 but has no practical experience of Yoga nor is he an adept in
 Yoga. Theoretical knowledge of Yoga can no doubt be
 acquired through contact with such a person. For
@@ -4871,8 +4693,7 @@ reaching the final goal in this very life. Such a form of Yoga
 <!-- Page 146 -->
 ## Page 146
 
-146
-Path to Divinity
+146 Path to Divinity
 is the Yoga of Surrender to God (शरणागति योग). It means
 depending entirely on God and remembering. Him at every
 moment, with a heart full of reverence and faith, to worship
