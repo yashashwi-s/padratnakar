@@ -1,0 +1,14 @@
+# Untitled-1
+
+- **Source path on drive:** `Banka Ji Books/Omprakashji/Preeti Rasavatar Radha Baba Part - 2/Dont Use/Untitled-1.pdf`
+- **Original PDF asset:** [preeti-rasavatar-radha-baba-part-2-dont-use__Untitled-1.pdf](https://github.com/yashashwi-s/padratnakar/releases/download/library-originals-v1/preeti-rasavatar-radha-baba-part-2-dont-use__Untitled-1.pdf)
+- **Decision:** `SUPERSEDED`
+- **Pages:** 1
+- **Conversion method:** Chanakya-to-Unicode (span-level font-aware via padratnakar convert_json.cjs)
+
+---
+
+<!-- Page 1 -->
+## Page 1
+
+श्रद्धेय श्रीचिम्मनलालजी गोस्वामी
