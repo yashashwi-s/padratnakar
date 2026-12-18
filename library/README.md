@@ -4,6 +4,7 @@ This folder preserves and indexes the devotional book and document archive from 
 
 - **Original binaries (PDFs + zipped DOC/DOCX/RTF):** published as pre-release assets on [`library-originals-v1`](https://github.com/yashashwi-s/padratnakar/releases/tag/library-originals-v1) (so git history stays compact and app releases remain unaffected).
 - **Full per-file provenance & SHA-256 index:** [`MANIFEST.csv`](./MANIFEST.csv) (1,757 files).
+- **Book-by-book catalogue:** [`CATALOGUE.md`](./CATALOGUE.md) describes what every book, publication, recording and design job actually contains: author, contents and editions, plus every file of any format with its download link. [`CATALOGUE.csv`](./CATALOGUE.csv) has one row per file. Links for files still uploading to archive.org (original video discs, Bhaiji's writings) will be filled in when those uploads finish.
 - **Converted texts:** [`text/`](./text/): 6 English documents extracted exactly from their PDF text layer. Nothing else is converted; see section 3.
 
 ---
