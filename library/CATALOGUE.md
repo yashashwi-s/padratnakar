@@ -53,7 +53,7 @@ Her name never appears in a file name, only inside the Hindi text. That is why t
 
 **Who "Mamaji" is.** The foreword of *Meera Charit* is by Shri Narayandas Bhaktamali, "Mamaji", of Buxar, who gives Bhaktmal kathas. That makes him very likely the speaker in the Gita Vatika *Mamaji – Bhakt Charitra* VCDs (2003), which cover the Bhaktmal stories of Jaydev, Dhanna, Karmabai and Chandrahas. He is probably also the speaker in the 2004 "Mama Ji Pravachan" discs. This is inferred, not read from a title card.
 
-**Copyright warning.** *Yog Vigyan Pranayam* 1 & 2 are Swami Ramdev's commercial VCDs. They are public on the "Hacked" YouTube channel. Their original files were not uploaded to archive.org.
+**Copyright warning.** *Yog Vigyan Pranayam* 1 & 2 are Swami Ramdev's commercial VCDs. They were deleted from YouTube on 18 Dec 2026 and are not uploaded anywhere.
 
 **Text conversion.** Only text that is exact was converted. That means the 6 English documents with a real text layer. Legacy-font Hindi (Chanakya, Akruti, KrutiDev, Indica) is published as the original files, and nothing was OCR'd. Titles and contents quoted in this catalogue were decoded only to describe the books. They may contain small errors.
 
@@ -9813,31 +9813,31 @@ A collection of dated scenes and conversations centred on Radha Baba. Encounters
 
 | File | Format | Role | Size | Link |
 |---|---|---|---|---|
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/DEL-54` | Bhagwat | Bhagwat typesetting source | 0.005 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB1` | Bhagwat | Bhagwat typesetting source | 0.007 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB2` | Bhagwat | Bhagwat typesetting source | 0.003 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB3` | Bhagwat | Bhagwat typesetting source | 0.004 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB4` | Bhagwat | Bhagwat typesetting source | 0.004 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB5` | Bhagwat | Bhagwat typesetting source | 0.003 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB6` | Bhagwat | Bhagwat typesetting source | 0.003 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-1` | Bhagwat | Bhagwat typesetting source | 0.01 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-115` | Bhagwat | Bhagwat typesetting source | 0.013 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-12` | Bhagwat | Bhagwat typesetting source | 0.014 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-127` | Bhagwat | Bhagwat typesetting source | 0.013 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-145` | Bhagwat | Bhagwat typesetting source | 0.012 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-159` | Bhagwat | Bhagwat typesetting source | 0.008 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-164` | Bhagwat | Bhagwat typesetting source | 0.005 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-169` | Bhagwat | Bhagwat typesetting source | 0.009 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-181` | Bhagwat | Bhagwat typesetting source | 0.009 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-193` | Bhagwat | Bhagwat typesetting source | 0.012 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-205` | Bhagwat | Bhagwat typesetting source | 0.013 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-220` | Bhagwat | Bhagwat typesetting source | 0.011 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-232` | Bhagwat | Bhagwat typesetting source | 0.011 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-244` | Bhagwat | Bhagwat typesetting source | 0.012 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-258` | Bhagwat | Bhagwat typesetting source | 0.013 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-26` | Bhagwat | Bhagwat typesetting source | 0.011 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-266` | Bhagwat | Bhagwat typesetting source | 0.008 MB | not uploaded |
-| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-275` | Bhagwat | Bhagwat typesetting source | 0.012 MB | not uploaded |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/DEL-54` | Bhagwat | Bhagwat typesetting source | 0.005 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/DEL-54) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB1` | Bhagwat | Bhagwat typesetting source | 0.007 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/EX-VB1) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB2` | Bhagwat | Bhagwat typesetting source | 0.003 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/EX-VB2) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB3` | Bhagwat | Bhagwat typesetting source | 0.004 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/EX-VB3) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB4` | Bhagwat | Bhagwat typesetting source | 0.004 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/EX-VB4) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB5` | Bhagwat | Bhagwat typesetting source | 0.003 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/EX-VB5) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/EX-VB6` | Bhagwat | Bhagwat typesetting source | 0.003 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/EX-VB6) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-1` | Bhagwat | Bhagwat typesetting source | 0.01 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-1) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-115` | Bhagwat | Bhagwat typesetting source | 0.013 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-115) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-12` | Bhagwat | Bhagwat typesetting source | 0.014 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-12) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-127` | Bhagwat | Bhagwat typesetting source | 0.013 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-127) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-145` | Bhagwat | Bhagwat typesetting source | 0.012 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-145) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-159` | Bhagwat | Bhagwat typesetting source | 0.008 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-159) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-164` | Bhagwat | Bhagwat typesetting source | 0.005 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-164) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-169` | Bhagwat | Bhagwat typesetting source | 0.009 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-169) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-181` | Bhagwat | Bhagwat typesetting source | 0.009 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-181) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-193` | Bhagwat | Bhagwat typesetting source | 0.012 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-193) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-205` | Bhagwat | Bhagwat typesetting source | 0.013 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-205) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-220` | Bhagwat | Bhagwat typesetting source | 0.011 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-220) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-232` | Bhagwat | Bhagwat typesetting source | 0.011 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-232) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-244` | Bhagwat | Bhagwat typesetting source | 0.012 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-244) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-258` | Bhagwat | Bhagwat typesetting source | 0.013 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-258) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-26` | Bhagwat | Bhagwat typesetting source | 0.011 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-26) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-266` | Bhagwat | Bhagwat typesetting source | 0.008 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-266) |
+| `Banka Ji Books/Omprakashji/Bhaiji Converted Files/Bhaiji's file in Bhagwat programs/vatika vatayan/VAB-275` | Bhagwat | Bhagwat typesetting source | 0.012 MB | [archive.org](https://archive.org/download/banka-ji-collection-writings-and-book-sources/Bhaiji%20Converted%20Files/Bhaiji%27s%20file%20in%20Bhagwat%20programs/vatika%20vatayan/VAB-275) |
 | … 383 more files: see CATALOGUE.csv (work_id C051) | | | | |
 
 </details>
@@ -16370,12 +16370,12 @@ Raslila on the life of Kumbhandas (one of the Ashtachhap poets of the Vallabh sa
 | For the app | not a text work |
 | Best file to read | `GITA VATIKA/15.06.2021/Yog Vigyan Pranayam Bhag -1` |
 | Subjects | Yoga, Pranayam, Swami Ramdev |
-| Published at | YouTube (Hacked channel): https://www.youtube.com/watch?v=QN1jmPGT1UI |
+| Published at | Not published: removed from YouTube on 18 Dec 2026 (third-party copyright). Originals not uploaded. |
 | Catalogued by | Claude |
 
 A commercially produced yoga-instruction Video CD by Swami Ramdev: he teaches pranayam and asanas on a studio set with an Om backdrop while a demonstrator performs them (on-screen captions name each asana, e.g. makarasana). This is third-party commercial content, not a Gita Vatika recording.
 
-**Versions / duplicates:** COPYRIGHT: commercial VCD by a third party. It is public on YouTube now; consider taking it down to avoid a copyright strike.
+**Versions / duplicates:** COPYRIGHT: commercial VCD by a third party. Deleted from YouTube on 18 Dec 2026 and not uploaded anywhere.
 
 <sub>Evidence: 12-frame contact sheet viewed (frames evenly spaced through the recording); folder name; audit metadata</sub>
 
@@ -16411,12 +16411,12 @@ A commercially produced yoga-instruction Video CD by Swami Ramdev: he teaches pr
 | For the app | not a text work |
 | Best file to read | `GITA VATIKA/15.06.2021/Yog Vigyan Pranayam Bhag -2` |
 | Subjects | Yoga, Pranayam, Swami Ramdev |
-| Published at | YouTube (Hacked channel): https://www.youtube.com/watch?v=-l7zHakwC7U |
+| Published at | Not published: removed from YouTube on 18 Dec 2026 (third-party copyright). Originals not uploaded. |
 | Catalogued by | Claude |
 
 A commercially produced yoga-instruction Video CD by Swami Ramdev: he teaches pranayam and asanas on a studio set with an Om backdrop while a demonstrator performs them (on-screen captions name each asana, e.g. makarasana). This is third-party commercial content, not a Gita Vatika recording.
 
-**Versions / duplicates:** COPYRIGHT: commercial VCD by a third party. It is public on YouTube now; consider taking it down to avoid a copyright strike.
+**Versions / duplicates:** COPYRIGHT: commercial VCD by a third party. Deleted from YouTube on 18 Dec 2026 and not uploaded anywhere.
 
 <sub>Evidence: 12-frame contact sheet viewed (frames evenly spaced through the recording); folder name; audit metadata</sub>
 
