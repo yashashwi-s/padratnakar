@@ -15,6 +15,7 @@ import { useSearch } from "./lib/use-search";
 import { findSectionMatches, matchesSectionName } from "./lib/sections";
 import SearchSnippet from "./components/SearchSnippet";
 import Icon from "./components/Icon";
+import { useReaderMenu } from "./components/reader-menu";
 import ExitDialog from "./components/ExitDialog";
 import PadTypography from "./components/PadTypography";
 import AudioTransport from "./components/AudioTransport";
@@ -340,10 +341,23 @@ export default function App() {
     );
   });
 
-  function toggleMenu() {
-    if (view === "menu" || view === "collections") history.back();
-    else showView("menu");
-  }
+  const first = (mode) => ({
+    mode,
+    id: mode === "shodash" ? 0 : (readerCollections[mode]?.firstId ?? 1),
+  });
+  const { menuButton, menu, shelf, firstButton, select, expanded, close } =
+    useReaderMenu({
+      view,
+      route,
+      collections: readerCollections,
+      resume: (mode) => (mode === route.mode ? route : first(mode)),
+      navigate: showView,
+      open: go,
+      first,
+      number: dn,
+      shodash,
+      icon: (name) => <Icon name={name} />,
+    });
   function showView(next, section = null) {
     slider.reset();
     if (view === next && next !== "section") return;
@@ -558,7 +572,8 @@ export default function App() {
     let cancelled = false;
     let listener;
     NativeApp.addListener("backButton", () => {
-      if (exitOpen) setExitOpen(false);
+      if (expanded) close();
+      else if (exitOpen) setExitOpen(false);
       else if (view !== "reader") {
         history.replaceState(null, "", location.href);
         setView("reader");
@@ -571,7 +586,7 @@ export default function App() {
       cancelled = true;
       listener?.remove();
     };
-  }, [view, exitOpen]);
+  }, [view, exitOpen, expanded, close]);
   useEffect(() => {
     if (view === "reader") return;
     const escape = (event) => {
@@ -648,32 +663,41 @@ export default function App() {
       <a className="skip-link" href="#main-content">
         मुख्य भाग पर जाएँ
       </a>
-      <header className="app-header">
-        <div className="header-inner">
-          <button
-            className="header-action"
-            aria-label="संग्रह खोलें"
-            aria-expanded={view === "menu" || view === "collections"}
-            onClick={toggleMenu}
-          >
-            <Icon name="menu" />
-          </button>
-          <button
-            className="brand-wordmark"
-            aria-label="पहले पद पर जाएँ"
-            onClick={goHome}
-          >
-            <span aria-hidden="true">पद रत्नाकर</span>
-          </button>
-          <button
-            className="header-action"
-            aria-label="पद खोजें"
-            onClick={openQuery}
-          >
-            <Icon name="search" />
-          </button>
-        </div>
-      </header>
+      {!shelf && (
+        <header className="app-header">
+          <div className="header-inner">
+            {menuButton}
+            <button
+              className="brand-wordmark"
+              aria-label="पहले पद पर जाएँ"
+              onClick={goHome}
+            >
+              <span
+                aria-hidden="true"
+                className={
+                  firstButton && view === "reader" && route.mode !== "pad"
+                    ? "pr-volume"
+                    : ""
+                }
+              >
+                {firstButton && view === "reader"
+                  ? item
+                    ? shodash.title
+                    : activeCollection?.title || "पद रत्नाकर"
+                  : "पद रत्नाकर"}
+              </span>
+            </button>
+            <button
+              className="header-action"
+              aria-label="पद खोजें"
+              onClick={openQuery}
+            >
+              <Icon name="search" />
+            </button>
+          </div>
+        </header>
+      )}
+      {menu}
 
       {view === "reader" && (
         <>
@@ -691,11 +715,13 @@ export default function App() {
           >
             <div className="reader-chrome">
               <div className="reader-topline">
-                <span className="topline-collection">
-                  {item
-                    ? shodash.title
-                    : activeCollection?.title || "पद रत्नाकर"}
-                </span>
+                {firstButton || (
+                  <span className="topline-collection">
+                    {item
+                      ? shodash.title
+                      : activeCollection?.title || "पद रत्नाकर"}
+                  </span>
+                )}
                 {!item &&
                   (!activeCollection ||
                     activeCollection.sections.length > 0) && (
@@ -806,7 +832,7 @@ export default function App() {
               >
                 <Icon name="left" />
               </button>
-              <button aria-label="संग्रह देखें" onClick={toggleMenu}>
+              <button aria-label="संग्रह देखें" onClick={() => select("menu")}>
                 <Icon name="flower" />
               </button>
               <button
@@ -1138,64 +1164,7 @@ export default function App() {
         </main>
       )}
 
-      {(view === "menu" || view === "collections") && (
-        <main id="main-content" className="list-page">
-          <div className="list-heading collection-heading-bar">
-            <button
-              className="back-action"
-              aria-label="पद पर लौटें"
-              onClick={() => history.back()}
-            >
-              <Icon name="left" />
-            </button>
-            <h1 className="sr-only">संग्रह</h1>
-          </div>
-          <div className="list-content">
-            <button className="section-row" onClick={() => go("pad", 1)}>
-              पद रत्नाकर
-            </button>
-            <button className="section-row" onClick={() => go("shodash", 0)}>
-              षोडशगीत
-            </button>
-            {Object.entries(readerCollections).map(([mode, collection]) => (
-              <div key={mode}>
-                <button
-                  className="section-row"
-                  onClick={() => go(mode, collection.firstId)}
-                >
-                  {collection.title}
-                </button>
-                {(collection.shortcuts || []).map((entry) => (
-                  <button
-                    key={entry.id}
-                    className="section-row"
-                    onClick={() => go(mode, entry.id)}
-                  >
-                    {entry.title}
-                  </button>
-                ))}
-              </div>
-            ))}
-          </div>
-          <footer className="collection-help">
-            <a
-              href="https://padratnakar.vercel.app/support"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              सहायता
-            </a>
-            <span aria-hidden="true"> · </span>
-            <a
-              href="https://padratnakar.vercel.app/privacy"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              गोपनीयता नीति
-            </a>
-          </footer>
-        </main>
-      )}
+      {shelf}
       <div
         className={`reader-toast ${notice ? "is-visible" : ""}`}
         lang="en"

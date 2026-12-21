@@ -88,7 +88,7 @@ export function romanize(text = "") {
   return normalize(out).replace(/a\b/g, "");
 }
 // Common keyboard spellings, not editorial changes to the source text.
-function foldRoman(s) {
+export function foldRoman(s) {
   return s
     .replace(/aa/g, "a")
     .replace(/ee|ii/g, "i")

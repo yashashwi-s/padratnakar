@@ -2,6 +2,12 @@
 
 Pad Ratnakar is an offline React/Vite reader for Hindi devotional literature. Reading data, search material, fonts, and source-layout metadata ship with the app; it has no production backend or account system.
 
+## Reader menu
+
+The three lines turn into a back arrow while the four-item menu is open. Close it to keep the current reading position. The flower opens पद-संग्रह directly. Saved pads stay in the bottom bar. पहला पृष्ठ includes a return shortcut.
+
+The [Android preview](https://padratnakar.vercel.app/android#preview) installs separately. It uses the newer November reader export with प्रियतम काव्य and गिरिराज गुंजन. This checkout contains the older six-collection source. See the [preview build notes](docs/release/android-preview.md) before publishing anything from this branch.
+
 ## Collections
 
 The reader contains six collections:
@@ -63,7 +69,7 @@ Madhupark contains only the 55 numbered pads from the supplied scan, without the
 
 ## Native shells
 
-Android release 1.0.34 (version code 36) includes first-tap share preparation and native streaming audio downloads. The current signed APK is distributed from [/android](https://padratnakar.vercel.app/android); physical-device verification of these fixes remains pending.
+The native shell in this branch is 1.0.34 (36). The [Android download page](https://padratnakar.vercel.app/android) offers the regular 1.0.52 (56) APK and a separate 1.0.54-preview.1 (58) menu test.
 
 After a verified web build, copy assets into the Capacitor projects with:
 

@@ -1,6 +1,6 @@
 # Native release workflow
 
-Current candidate: **1.0.34 / version code 36**, package `org.padratnakar.reader`. See [UPLOAD-FIRST.md](UPLOAD-FIRST.md) for the owner handoff. Release binaries and signing material are intentionally outside Git.
+For Android testing, see the [preview signing folder, public fingerprint and recovery instructions](android-preview.md#signing-and-recovery). The regular direct APK is 1.0.52 (56). This branch retains the older 1.0.34 (36) shell for `org.padratnakar.reader`. See [UPLOAD-FIRST.md](UPLOAD-FIRST.md) for the owner handoff. Release binaries and signing material are intentionally outside Git.
 
 ## Build and verify
 
