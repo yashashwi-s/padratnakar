@@ -1,6 +1,13 @@
 # Android menu preview · 21 December 2026
 
-[Download the preview](https://padratnakar.vercel.app/android#preview). Version 1.0.54-preview.1 (58) uses `org.padratnakar.reader.preview` and the launcher name **पद रत्नाकर Preview**. Keep the regular app installed. This preview has independent storage, downloads and bookmarks.
+[Download the preview](https://padratnakar.vercel.app/android#preview). Version 1.0.54-preview.2 (59) uses `org.padratnakar.reader.preview` and the launcher name **पद रत्नाकर Preview**. Keep the regular app installed. This preview has independent storage, downloads and bookmarks.
+
+### What’s new in 1.0.54-preview.2 (Build 59)
+
+- Dynamic reader header always displays the open collection title (including Page 1) without duplicating it in the topline.
+- `पद-संग्रह` and `आरती एवं स्तुति` use 2-column portrait cover grids with supplied artwork; `पुस्तकें` uses the same 2-column grid.
+- `श्रवण` offers `पद रत्नाकर` and `षोडशगीत` → full searchable pad lists (with lyric search and distinct opening lines) → clean Audio Player with in-player `पद पाठ` lyrics toggle, speed control, and step-by-step Android Back support.
+- Smooth GPU-composited menu and shelf transitions; `Videos` label in English.
 
 The regular 1.0.52 (56) direct APK and the production reader were preserved. The November reader source and original signing identity were unavailable in this checkout. Do not publish the old site from this branch or use the preview key to sign a regular update.
 
@@ -44,4 +51,4 @@ The local release folder under `Documents/Pad-Ratnakar-Design/Android/1.0.54-pre
 
 ## Verification and limits
 
-The APK downloaded from production matched the signed local APK, SHA-256 `d5d86ee28a39e0a04e50e986fc5c67d25a4d7d40c729fd3625258c161381fea2`. The menu smoke test uses a simulated Capacitor bridge. No Android device test was available. The shell uses foreground playback controllers because it predates the native streaming plugin. Audio playback, notifications and background behavior need device testing. Books and videos are catalogue previews. No store submission was made.
+The signed local APK (`1.0.54-preview.2`, build 59) has SHA-256 `58b6db0b2f5d9bc15f008b6645bd3fc471c571fb0684a55bbaf1650f2fa04dd2` (12.8 MiB) and is stored locally at `$HOME/Documents/Pad-Ratnakar-Design/Android/1.0.54-preview.2/`. All 278 prepared reader and cover assets matched the APK byte-for-byte. The menu smoke test uses a simulated Capacitor bridge. No Android device test was available. The shell uses foreground playback controllers because it predates the native streaming plugin. Audio playback, notifications and background behavior need device testing. Books and videos are catalogue previews. No store submission was made.

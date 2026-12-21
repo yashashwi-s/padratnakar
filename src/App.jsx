@@ -7,6 +7,7 @@ import { App as NativeApp } from "@capacitor/app";
 import { Capacitor } from "@capacitor/core";
 import { Analytics } from "@vercel/analytics/react";
 import hymns from "./data/hymns.json";
+import shodashAudio from "./data/shodash-audio.json";
 import indexMap from "./data/index_map.json";
 import { shodashCollection as shodash } from "./lib/corpus";
 import { devanagariNumber as dn } from "./lib/search";
@@ -345,19 +346,32 @@ export default function App() {
     mode,
     id: mode === "shodash" ? 0 : (readerCollections[mode]?.firstId ?? 1),
   });
-  const { menuButton, menu, shelf, firstButton, select, expanded, close } =
-    useReaderMenu({
-      view,
-      route,
-      collections: readerCollections,
-      resume: (mode) => (mode === route.mode ? route : first(mode)),
-      navigate: showView,
-      open: go,
-      first,
-      number: dn,
-      shodash,
-      icon: (name) => <Icon name={name} />,
-    });
+  const {
+    menuButton,
+    menu,
+    shelf,
+    firstButton,
+    headerTitle,
+    headerIsVolume,
+    pageLabel,
+    select,
+    expanded,
+    close,
+    back,
+  } = useReaderMenu({
+    view,
+    route,
+    collections: readerCollections,
+    resume: (mode) => (mode === route.mode ? route : first(mode)),
+    navigate: showView,
+    open: go,
+    first,
+    number: dn,
+    shodash,
+    hymns,
+    shodashAudio,
+    icon: (name) => <Icon name={name} />,
+  });
   function showView(next, section = null) {
     slider.reset();
     if (view === next && next !== "section") return;
@@ -573,6 +587,7 @@ export default function App() {
     let listener;
     NativeApp.addListener("backButton", () => {
       if (expanded) close();
+      else if (back()) return;
       else if (exitOpen) setExitOpen(false);
       else if (view !== "reader") {
         history.replaceState(null, "", location.href);
@@ -586,15 +601,15 @@ export default function App() {
       cancelled = true;
       listener?.remove();
     };
-  }, [view, exitOpen, expanded, close]);
+  }, [view, exitOpen, expanded, close, back]);
   useEffect(() => {
     if (view === "reader") return;
     const escape = (event) => {
-      if (event.key === "Escape") history.back();
+      if (event.key === "Escape" && !back()) history.back();
     };
     window.addEventListener("keydown", escape);
     return () => window.removeEventListener("keydown", escape);
-  }, [view]);
+  }, [view, back]);
   async function shareCurrentPad() {
     if (sharePending.current) return;
     const svg = document.querySelector('[data-current="true"] .print-page');
@@ -674,17 +689,9 @@ export default function App() {
             >
               <span
                 aria-hidden="true"
-                className={
-                  firstButton && view === "reader" && route.mode !== "pad"
-                    ? "pr-volume"
-                    : ""
-                }
+                className={headerIsVolume ? "pr-volume" : ""}
               >
-                {firstButton && view === "reader"
-                  ? item
-                    ? shodash.title
-                    : activeCollection?.title || "पद रत्नाकर"
-                  : "पद रत्नाकर"}
+                {headerTitle}
               </span>
             </button>
             <button
@@ -715,13 +722,10 @@ export default function App() {
           >
             <div className="reader-chrome">
               <div className="reader-topline">
-                {firstButton || (
-                  <span className="topline-collection">
-                    {item
-                      ? shodash.title
-                      : activeCollection?.title || "पद रत्नाकर"}
-                  </span>
-                )}
+                {firstButton ||
+                  (pageLabel ? (
+                    <span className="topline-collection">{pageLabel}</span>
+                  ) : null)}
                 {!item &&
                   (!activeCollection ||
                     activeCollection.sections.length > 0) && (
@@ -733,7 +737,7 @@ export default function App() {
                       <span>
                         {[pad.section, pad.subtopic]
                           .filter(Boolean)
-                          .join(" · ")}
+                          .join(" — ")}
                       </span>
                       <Icon name="down" className="section-chevron" />
                     </button>

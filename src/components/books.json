@@ -7,23 +7,30 @@
   "C003": {
     "title": "भगवान् श्रीकृष्णकी मधुर बाललीलायें",
     "en": "Bhagavan Sri Krishna ki Madhur Bal-lilayen",
-    "author": "Hanuman Prasad Poddar"
+    "author": "Hanuman Prasad Poddar",
+    "cover": "/covers/C003.webp"
   },
   "C004": {
     "title": "भागवत-मकरन्द",
     "en": "Bhagavata Makaranda",
-    "author": "Srimad Bhagavata Purana"
+    "author": "Srimad Bhagavata Purana",
+    "cover": "/covers/C004.webp"
   },
   "C005": {
     "title": "भाईजी-चरितामृत",
     "en": "Bhaiji Charitamrit",
-    "author": "Hanuman Prasad Poddar"
+    "author": "Hanuman Prasad Poddar",
+    "cover": "/covers/C005.webp"
   },
-  "C006": { "title": "भाईजी परिचय", "en": "Bhaiji Parichay" },
+  "C006": {
+    "title": "भाईजी परिचय",
+    "en": "Bhaiji Parichay"
+  },
   "C007": {
     "title": "चलौ री, आज ब्रजराज मुख निरखिये",
     "en": "Chalo Ri, Aaj Brajraj Mukh Nirakhiye",
-    "author": "Radhabai Bhalotia"
+    "author": "Radhabai Bhalotia",
+    "cover": "/covers/C007.webp"
   },
   "C008": {
     "title": "Easy Steps to Eternal Vrindavana",
@@ -37,7 +44,8 @@
   "C011": {
     "title": "How to Attain Eternal Happiness",
     "en": "How to Attain Eternal Happiness",
-    "author": "Hanuman Prasad Poddar"
+    "author": "Hanuman Prasad Poddar",
+    "cover": "/covers/C011.webp"
   },
   "C013": {
     "title": "कहौं तो को पतियाय",
@@ -47,7 +55,8 @@
   "C014": {
     "title": "Look Beyond the Veil",
     "en": "Look Beyond the Veil",
-    "author": "Hanuman Prasad Poddar"
+    "author": "Hanuman Prasad Poddar",
+    "cover": "/covers/C014.webp"
   },
   "C015": {
     "title": "माँ और बाबूजी (भाग १ एवं संकलित पृष्ठ-अंश)",
@@ -57,25 +66,30 @@
   "C016": {
     "title": "महाभाव-दिनमणि श्रीराधाबाबा — द्वितीय खण्ड",
     "en": "Mahabhav Dinmani II",
-    "author": "Sri Radha Baba"
+    "author": "Sri Radha Baba",
+    "cover": "/covers/C016.webp"
   },
   "C017": {
     "title": "महाभाव-दिनमणि श्रीराधाबाबा — भक्त-महिमा",
     "en": "Mahabhav Dinmani II",
-    "author": "Sri Radha Baba"
+    "author": "Sri Radha Baba",
+    "cover": "/covers/C017.webp"
   },
   "C018": {
     "title": "महाभाव-दिनमणि श्रीराधाबाबा — तृतीय खण्ड (मातृसाधना)",
-    "en": "Mahabhav Dinmani III"
+    "en": "Mahabhav Dinmani III",
+    "cover": "/covers/C018.webp"
   },
   "C019": {
     "title": "महाभाव-दिनमणि श्रीराधाबाबा (चतुर्थ-खण्ड)",
-    "en": "Mahabhav Dinmani IV"
+    "en": "Mahabhav Dinmani IV",
+    "cover": "/covers/C019.webp"
   },
   "C020": {
     "title": "महाभाव-दिनमणि श्रीराधाबाबाके उद्बोधक पत्र (प्रथम एवं द्वितीय खण्ड)",
     "en": "Mahabhav-Dinmani Shri Radhababa ke Udbodhak Patra",
-    "author": "Swami Shri Chakradharji Maharaj"
+    "author": "Swami Shri Chakradharji Maharaj",
+    "cover": "/covers/C020.webp"
   },
   "C021": {
     "title": "Mahabhava Nimagna Incarnation of Love Sri Radha Baba — Part One",
@@ -89,12 +103,14 @@
   "C023": {
     "title": "मीरा चरित",
     "en": "Meera Charit",
-    "author": "Saubhagya Kunwari Ranawat"
+    "author": "Saubhagya Kunwari Ranawat",
+    "cover": "/covers/C023.webp"
   },
   "C024": {
     "title": "मेरे बाबा राम",
     "en": "Mere Baba Ram",
-    "author": "Radheshyam Mishra"
+    "author": "Radheshyam Mishra",
+    "cover": "/covers/C024.webp"
   },
   "C025": {
     "title": "मेरे बाबा : मेरे सर्वस्व / बाबा वचनामृत",
@@ -104,7 +120,8 @@
   "C026": {
     "title": "नरसीजीका माहेरा (राजस्थानी मूल, हिन्दी एवं अंग्रेजी अनुवाद सहित)",
     "en": "Narsiji ka Mahera",
-    "author": "Traditional Rajasthani folk-epic"
+    "author": "Traditional Rajasthani folk-epic",
+    "cover": "/covers/C026.webp"
   },
   "C028": {
     "title": "परम भागवत श्रीहनुमानप्रसादजी पोद्दार",
@@ -117,12 +134,14 @@
   "C031": {
     "title": "परिकर मालिका (महिला प्रसंग — प्रथम भाग)",
     "en": "Parikar Malika: Mahila Prasang, Part 1",
-    "author": "Radheshyam Banka"
+    "author": "Radheshyam Banka",
+    "cover": "/covers/C031.webp"
   },
   "C032": {
     "title": "परिवारके मुखिया : राधा बाबा (श्रीअष्टभुजा प्रसाद मल्लके परिवारके सदस्योंके संस्मरण)",
     "en": "Parivar ke Mukhiya: Radha Baba",
-    "author": "Compiled by Dr. Shailaja Pal"
+    "author": "Compiled by Dr. Shailaja Pal",
+    "cover": "/covers/C032.webp"
   },
   "C033": {
     "title": "परमार्थ सागर की तरंगें (प्रथम भाग) एवं परमार्थ सागर प्रवचन उद्धरण",
@@ -132,17 +151,20 @@
   "C034": {
     "title": "Path to Divinity",
     "en": "Path to Divinity",
-    "author": "Hanuman Prasad Poddar"
+    "author": "Hanuman Prasad Poddar",
+    "cover": "/covers/C034.webp"
   },
   "C035": {
     "title": "प्रीतिरसावतार महाभावनिमग्न श्रीराधा बाबा (प्रथम एवं द्वितीय भाग)",
     "en": "Preeti Rasavatar Mahabhavanimagna Shri Radha Baba",
-    "author": "Radheshyam Banka"
+    "author": "Radheshyam Banka",
+    "cover": "/covers/C035.webp"
   },
   "C036": {
     "title": "प्रीतिरसावतार महाभावनिमग्न श्रीराधा बाबा",
     "en": "Pritirasavatar Mahabhava-nimagna Sri Radha Baba",
-    "author": "Radheshyam Banka"
+    "author": "Radheshyam Banka",
+    "cover": "/covers/C036.webp"
   },
   "C037": {
     "title": "रमाजी सरावगी — राधाबाबा उपदेशामृत / पूज्य नानाजी (भाईजी) एवं बाबा के उपदेश (भाग १ व २)",
@@ -152,12 +174,14 @@
   "C038": {
     "title": "रासपञ्चाध्यायी",
     "en": "Rasa Panchadhyayi",
-    "author": "Hanuman Prasad Poddar"
+    "author": "Hanuman Prasad Poddar",
+    "cover": "/covers/C038.webp"
   },
   "C040": {
     "title": "सखियों के श्याम",
     "en": "Sakhiyon ke Shyam",
-    "author": "Saubhagya Kunwari Ranawat"
+    "author": "Saubhagya Kunwari Ranawat",
+    "cover": "/covers/C040.webp"
   },
   "C041": {
     "title": "संतहृदय श्रीपोद्दारजी",
@@ -170,28 +194,37 @@
   "C043": {
     "title": "शिव महिमा-स्तोत्र एवं स्तुतियाँ",
     "en": "Shiv Mahima-Stotra evam Stutiyan",
-    "author": "Compiled by Natvarlal Khushalram Vora"
+    "author": "Compiled by Natvarlal Khushalram Vora",
+    "cover": "/covers/C043.webp"
   },
-  "C044": { "title": "श्रीभाईजी—एक अलौकिक विभूति", "en": "Sri Bhaiji" },
+  "C044": {
+    "title": "श्रीभाईजी—एक अलौकिक विभूति",
+    "en": "Sri Bhaiji",
+    "cover": "/covers/C044.webp"
+  },
   "C045": {
     "title": "वाटिकाके पत्र-पुष्प (प्रथम भाग)",
     "en": "Vatika ke Patra-Pushpa 1",
-    "author": "Pandit Gaya Prasad Mishra and Radheshyam Banka"
+    "author": "Pandit Gaya Prasad Mishra and Radheshyam Banka",
+    "cover": "/covers/C045.webp"
   },
   "C046": {
     "title": "वाटिकाके पत्र-पुष्प (द्वितीय भाग)",
     "en": "Vatika ke Patra-Pushpa 2",
-    "author": "Pandit Gaya Prasad Mishra and Radheshyam Banka"
+    "author": "Pandit Gaya Prasad Mishra and Radheshyam Banka",
+    "cover": "/covers/C046.webp"
   },
   "C047": {
     "title": "वाटिकाके पत्र-पुष्प (तृतीय भाग)",
     "en": "Vatika ke Patra-Pushpa 3",
-    "author": "Pandit Gaya Prasad Mishra and Radheshyam Banka"
+    "author": "Pandit Gaya Prasad Mishra and Radheshyam Banka",
+    "cover": "/covers/C047.webp"
   },
   "C048": {
     "title": "वाटिकाके पत्र-पुष्प (चतुर्थ भाग)",
     "en": "Vatika ke Patra-Pushpa 4",
-    "author": "Pandit Gaya Prasad Mishra and Radheshyam Banka"
+    "author": "Pandit Gaya Prasad Mishra and Radheshyam Banka",
+    "cover": "/covers/C048.webp"
   },
   "C049": {
     "title": "वाटिकाकी विभूतित्रय (द्वितीय, तृतीय एवं चतुर्थ भाग — शताब्दी संस्करण)",
@@ -203,7 +236,10 @@
     "en": "Vatika Vaibhav",
     "author": "Radheshyam Banka"
   },
-  "C051": { "title": "वाटिका वातायन", "en": "Vatika Vatayan" },
+  "C051": {
+    "title": "वाटिका वातायन",
+    "en": "Vatika Vatayan"
+  },
   "C052": {
     "title": "वाटिका वेणु",
     "en": "Vatika Venu",

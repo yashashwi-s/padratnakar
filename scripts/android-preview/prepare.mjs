@@ -58,7 +58,7 @@ ${bridge}`;
 app = once(
   app,
   "function _e(){i===`menu`||i===`collections`?history.back():K(`menu`)}",
-  "const prUI=useReaderMenu({view:i,route:n,collections:_,resume:key=>Zr(li(),key,$),navigate:K,open:q,first:te,number:b,shodash:T,icon:name=>(0,Z.jsx)(Q,{name})});",
+  "const prUI=useReaderMenu({view:i,route:n,collections:_,resume:key=>Zr(li(),key,$),navigate:K,open:q,first:te,number:b,shodash:T,hymns:f,shodashAudio:$t,streamingCatalogue:Hn,resolveTrack:Dn,icon:name=>(0,Z.jsx)(Q,{name})});",
 );
 app = once(
   app,
@@ -82,19 +82,25 @@ app = once(
 );
 app = once(
   app,
-  "(0,Z.jsx)(`span`,{className:`topline-collection`",
-  "prUI.firstButton||(0,Z.jsx)(`span`,{className:`topline-collection`",
+  "(0,Z.jsx)(`span`,{className:`topline-collection`,children:z?T.title:B?.title||`पद रत्नाकर`})",
+  "prUI.firstButton||(prUI.pageLabel?(0,Z.jsx)(`span`,{className:`topline-collection`,children:prUI.pageLabel}):null)",
 );
 app = once(
   app,
   "backButton`,()=>{F?",
-  "backButton`,()=>{prUI.expanded?prUI.close():F?",
+  "backButton`,()=>{prUI.expanded?prUI.close():prUI.back()?void 0:F?",
 );
-app = once(app, "},[i,F]),", "},[i,F,prUI.expanded,prUI.close]),");
+app = once(app, "},[i,F]),", "},[i,F,prUI.expanded,prUI.close,prUI.back]),");
+app = once(
+  app,
+  "e.key===`Escape`&&history.back()",
+  "e.key===`Escape`&&!prUI.back()&&history.back()",
+);
+app = once(app, "filter(Boolean).join(` · `)", "filter(Boolean).join(` — `)");
 app = once(
   app,
   'onClick:xe,children:(0,Z.jsx)(`span`,{"aria-hidden":`true`,children:`पद रत्नाकर`})',
-  'onClick:xe,children:(0,Z.jsx)(`span`,{"aria-hidden":`true`,className:prUI.firstButton&&i===`reader`&&n.mode!==`pad`?"pr-volume":"",children:prUI.firstButton&&i===`reader`?(z?T.title:B?.title||`पद रत्नाकर`):`पद रत्नाकर`})',
+  'onClick:xe,children:(0,Z.jsx)(`span`,{"aria-hidden":`true`,className:prUI.headerIsVolume?"pr-volume":"",children:prUI.headerTitle})',
 );
 const start = app.indexOf("(i===`menu`||i===`collections`)&&");
 const end = app.indexOf(",(0,Z.jsx)(`div`,{className:`reader-toast ");
@@ -118,6 +124,9 @@ index = once(
   '<link rel="stylesheet" href="/assets/reader-menu.css"></head>',
 );
 cpSync(source, output, { recursive: true });
+cpSync(join(root, "public/covers"), join(output, "covers"), {
+  recursive: true,
+});
 const write = (path, text) => writeFileSync(join(output, path), text);
 write("index.html", index);
 write(
