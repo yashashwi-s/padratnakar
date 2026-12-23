@@ -5,7 +5,7 @@ This folder preserves and indexes the devotional book and document archive from 
 - **Original binaries (PDFs + zipped DOC/DOCX/RTF):** published as pre-release assets on [`library-originals-v1`](https://github.com/yashashwi-s/padratnakar/releases/tag/library-originals-v1) (so git history stays compact and app releases remain unaffected).
 - **Full per-file provenance & SHA-256 index:** [`MANIFEST.csv`](./MANIFEST.csv) (1,757 files).
 - **Book-by-book catalogue:** [`CATALOGUE.md`](./CATALOGUE.md) describes what every book, publication, recording and design job actually contains: author, contents and editions, plus every file of any format with its download link. [`CATALOGUE.csv`](./CATALOGUE.csv) has one row per file. Links for files still uploading to archive.org (original video discs, Bhaiji's writings) will be filled in when those uploads finish.
-- **Converted texts:** [`text/`](./text/): 6 English documents extracted exactly from their PDF text layer. Nothing else is converted; see section 3.
+- **Converted texts:** [`text/`](./text/): 13 documents verified 100% exact against their original sources (6 Unicode English PDFs + 7 Unicode Word documents totalling 94,195 words). Nothing else is converted; see section 3.
 
 ---
 
@@ -55,6 +55,7 @@ The rule for this library: **a converted text is published only when it is a 100
 | Source | Files | Published here | Why |
 |---|---:|---|---|
 | English PDFs with a real Unicode text layer | 6 | `library/text/` (6 Markdown files) | The text is copied straight from the PDF, so it is exact. |
+| Unicode Word documents (`.docx`/`.doc`) verified character-for-character against raw Word XML/HTML | 7 | `library/text/` (7 Markdown files, 94,195 words) | 100% exact match verified against source XML/HTML (*Hanuman Prasad Poddar — An Exalted Divinity*, *Narsiji ka Mahera (English)*, *Dissertation on Respected Bhaijee*, *Purushottam Mas Mahatmya Adhyay 1*, and 3 Hindi Bhaiji essays; the 4 Kruti Dev `।।श्री हरि।।` invocations in *An Exalted Divinity* were individually verified by eye). |
 | Hindi PDFs in legacy fonts (Chanakya, Shree-Dev, AkrutiDev) | 69 | Originals only | Decoding these fonts is a character-mapping guess. Spot checks gave about 99.8% word accuracy, which is not 100%. |
 | Image-only / outlined PDFs (scans, banners, calendars, covers) | 29 | Originals only | These would need OCR, which is not exact. |
 | AkrutiDevPriya / Indica RTF and DOC files (Bhaiji's writings, *Bhaiji Charitaramrut*) | 1,544 | Originals only (zipped) | Legacy fonts, so the same reason as above. |
