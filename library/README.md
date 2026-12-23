@@ -2,9 +2,9 @@
 
 This folder preserves and indexes the devotional book and document archive from **Banka Ji's collection** in the **Gita Vatika / Bhaiji (Shri Hanuman Prasad Poddar) / Shri Radha Baba** tradition, archived read-only from the external drive (`My Passport`).
 
-- **Original binaries (PDFs + zipped DOC/DOCX/RTF):** published as pre-release assets on [`library-originals-v1`](https://github.com/yashashwi-s/padratnakar/releases/tag/library-originals-v1) (so git history stays compact and app releases remain unaffected).
-- **Full per-file provenance & SHA-256 index:** [`MANIFEST.csv`](./MANIFEST.csv) (1,757 files).
-- **Book-by-book catalogue:** [`CATALOGUE.md`](./CATALOGUE.md) describes what every book, publication, recording and design job actually contains: author, contents and editions, plus every file of any format with its download link. [`CATALOGUE.csv`](./CATALOGUE.csv) has one row per file. Links for files still uploading to archive.org (original video discs, Bhaiji's writings) will be filled in when those uploads finish.
+- **Original binaries — 4 focus folders (PDFs + zipped DOC/DOCX/RTF):** published as pre-release assets on [`library-originals-v1`](https://github.com/yashashwi-s/padratnakar/releases/tag/library-originals-v1) (`217` assets, `9.20 GiB`, indexed in [`MANIFEST.csv`](./MANIFEST.csv)).
+- **Original binaries — rest-of-drive books, manuscripts & letters:** published as pre-release assets on [`library-originals-v2`](https://github.com/yashashwi-s/padratnakar/releases/tag/library-originals-v2) (`214` assets, `57.06 GB` across 13 collections, indexed with SHA-256 checksums in [`MANIFEST_V2.csv`](./MANIFEST_V2.csv)).
+- **Book-by-book catalogue:** [`CATALOGUE.md`](./CATALOGUE.md) describes what every book, publication, recording and design job actually contains: author, contents and editions, plus every file of any format with its download link. [`CATALOGUE.csv`](./CATALOGUE.csv) has one row per file. Links for files still uploading (remaining YouTube videos and archive.org audio) will be filled in when those uploads finish.
 - **Converted texts:** [`text/`](./text/): 13 documents verified 100% exact against their original sources (6 Unicode English PDFs + 7 Unicode Word documents totalling 94,195 words). Nothing else is converted; see section 3.
 
 ---
@@ -45,6 +45,20 @@ Key sub-collections inside `Banka Ji Books/Omprakashji/`:
 - **English & bilingual devotional books / institutional profiles:** *Look Beyond the Veil* (Hanumanprasad Poddar, tr. C. L. Goswami), *How to Attain Eternal Happiness*, *Path to Divinity*, *Gopi's Love for Krishna*, *Hanuman Prasad Poddar Cancer Hospital* profile, *Goshala* trust & project documents.
 - **Bhaiji's typed writings (AkrutiDevPriya RTF/DOC):** 1,308 files under `Bhaiji Converted Files/` (*Vatika Vatayan*, *Vatika Venu*, *Preeti Rasavatar I*, *Bhaiji Parichay*, *Vatika Patra Pushpa*, etc.) and 187 files under `Bhaiji Charitaramrut/`.
 - **Calendars, banners, booklets & photo prints:** *Kaag Bhusundi Ramayan*, *Baba Chalisa*, *Bhaiji ke Vachan* 2015 Desk Calendar, *Bhaiji / Baba ke Vachan* banners, and high-resolution print-ready portrait/frame PDFs.
+
+### Rest-of-Drive Books, Manuscripts & Letters (`library-originals-v2`)
+
+All remaining curated books, scanned manuscripts, correspondence, and newsletters from the rest of the drive (`214/214` assets verified on GitHub, `57.06 GB` total) are published on pre-release **[`library-originals-v2`](https://github.com/yashashwi-s/padratnakar/releases/tag/library-originals-v2)** and indexed with per-asset SHA-256 checksums and direct download URLs in [`MANIFEST_V2.csv`](./MANIFEST_V2.csv):
+
+| Release Group | Assets | Included Items | Size |
+|---|---:|---:|---:|
+| Standalone book & scripture PDFs (`1_standalone_pdf`) | 24 | 24 PDFs | 2.61 GB |
+| Book & manuscript Word/PDF bundles (`2_book_bundles`) | 9 | 9 ZIP bundles | 4.18 GB |
+| Loose manuscript & newsletter scans (`3_loose_scans_zipped`) | 50 | 418 scan files | 2.31 GB |
+| Large manuscript scan archives & DTP (`4_manuscript_archives_and_dtp`) | 131 | 131 ZIP archives | 47.97 GB |
+| **Total (`library-originals-v2`, 13 collections)** | **214** | **582 entries** | **57.06 GB** |
+
+Collections covered: *Hast-Likhit Manuscripts* (Final 38 PDFs & Scans Parts 1–2, Uncompiled Rare Book Scans Parts 1–2), *Bhaiji Correspondence Archival Images*, *Bhaiji Pawan Smaran & Commemorative Scans*, *Books, Manuscripts & Letters*, *Priyatam Kavya* (11 Shataks + reading PDFs), *Rasadwait Manjari*, *Rasendu Bhaiya Scripture & Stotra Compilation*, *Satsang Sudha 1968 Newsletters & English Book*, and *Vatika Prakashan 11 Scanned Books*.
 
 ---
 
